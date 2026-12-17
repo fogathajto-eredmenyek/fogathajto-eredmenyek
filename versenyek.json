@@ -1,6 +1,16 @@
 {
   "competitions": [
     {
+      "id": "bucsa-online-teszt-2026",
+      "name": "Online feltöltés TESZT",
+      "location": "Bucsa",
+      "date": "2026-12-17",
+      "data": "versenyek/bucsa-online-teszt-2026/eredmenyek.json",
+      "live": true,
+      "schema": "fogathajto-integrated-test-1.0",
+      "updatedAt": "2026-12-17T11:46:50.385Z"
+    },
+    {
       "id": "2026-11-03-sárrétudvari-fogathajtó-verseny",
       "name": "Sárrétudvari Fogathajtó Verseny",
       "location": "Sárrétudvari",
