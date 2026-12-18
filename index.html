@@ -567,6 +567,8 @@ footer {
   Az eredmények a versenyiroda adatai alapján frissülnek.
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
 <script>
 "use strict";
 
@@ -587,6 +589,89 @@ let requestVersion = 0;
 
 /* Élő eredmények időtartama: 48 óra */
 const LIVE_DURATION = 48 * 60 * 60 * 1000;
+
+// Supabase Realtime – kizárólag publikus projektadatok kerülnek a böngészőbe.
+const SUPABASE_URL = "https://ezbrwwaypsrzkyrfoocv.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_C1cGoW_zj1L_wYBNH-tyIQ_PBBgkPgM";
+const REALTIME_EVENT = "results_updated";
+let realtimeClient = null;
+let realtimeChannel = null;
+let realtimeCompetitionId = null;
+let realtimeRefreshTimeout = null;
+
+function stopRealtimeSubscription() {
+  if (realtimeRefreshTimeout) {
+    clearTimeout(realtimeRefreshTimeout);
+    realtimeRefreshTimeout = null;
+  }
+  if (realtimeChannel && realtimeClient) {
+    const oldChannel = realtimeChannel;
+    realtimeChannel = null;
+    realtimeCompetitionId = null;
+    realtimeClient.removeChannel(oldChannel).catch(error =>
+      console.warn("Realtime leiratkozási hiba:", error)
+    );
+  } else {
+    realtimeChannel = null;
+    realtimeCompetitionId = null;
+  }
+}
+
+function startRealtimeSubscription(competition) {
+  stopRealtimeSubscription();
+  if (!competition || competition.live !== true) return;
+
+  if (!window.supabase || typeof window.supabase.createClient !== "function") {
+    console.warn("A Supabase klienskönyvtár nem érhető el; a 15 másodperces tartalékfrissítés működik.");
+    return;
+  }
+
+  try {
+    if (!realtimeClient) {
+      realtimeClient = window.supabase.createClient(
+        SUPABASE_URL,
+        SUPABASE_PUBLISHABLE_KEY,
+        { realtime: { params: { eventsPerSecond: 10 } } }
+      );
+    }
+
+    const competitionId = String(competition.id || "").trim();
+    if (!competitionId) return;
+
+    realtimeCompetitionId = competitionId;
+    const channel = realtimeClient.channel("competition:" + competitionId, {
+      config: { private: false }
+    });
+
+    channel
+      .on("broadcast", { event: REALTIME_EVENT }, payload => {
+        if (!selectedCompetition ||
+            String(selectedCompetition.id) !== competitionId ||
+            realtimeCompetitionId !== competitionId) return;
+
+        // Rövid összevonás, ha ugyanarra a feltöltésre több jelzés érkezne.
+        if (realtimeRefreshTimeout) clearTimeout(realtimeRefreshTimeout);
+        realtimeRefreshTimeout = setTimeout(() => {
+          realtimeRefreshTimeout = null;
+          if (selectedCompetition &&
+              String(selectedCompetition.id) === competitionId) refresh();
+        }, 200);
+      })
+      .subscribe((status, error) => {
+        if (status === "SUBSCRIBED") {
+          console.info("Supabase Realtime kapcsolat aktív:", competitionId);
+        } else if (status === "CHANNEL_ERROR" || status === "TIMED_OUT" || status === "CLOSED") {
+          console.warn("Supabase Realtime állapot:", status, error || "");
+          // A 15 másodperces polling tartalékként tovább működik.
+        }
+      });
+
+    realtimeChannel = channel;
+  } catch (error) {
+    console.warn("Realtime feliratkozás nem sikerült; marad a tartalékfrissítés:", error);
+    stopRealtimeSubscription();
+  }
+}
 
 /* A feltöltés eredeti időpontja alapján ellenőrzi, hogy élő-e még a verseny */
 function isCompetitionLive(competition, data) {
@@ -1607,9 +1692,12 @@ async function refresh() {
       : "Archivált eredmény – nem frissül automatikusan.";
 
     // A 48 óra letelte után az automatikus frissítés leállítása
-    if (!isLive && refreshTimer) {
-      clearInterval(refreshTimer);
-      refreshTimer = null;
+    if (!isLive) {
+      if (refreshTimer) {
+        clearInterval(refreshTimer);
+        refreshTimer = null;
+      }
+      if (realtimeChannel) stopRealtimeSubscription();
     }
 
   } catch (error) {
@@ -1629,6 +1717,7 @@ async function refresh() {
 
 function selectCompetition(competition) {
 
+  stopRealtimeSubscription();
   selectedCompetition = competition;
 
   requestVersion++;
@@ -1669,7 +1758,12 @@ function selectCompetition(competition) {
 
   refresh();
 
-  /* Élő verseny esetén 15 másodpercenkénti frissítés */
+  /* Élő verseny esetén azonnali Supabase értesítés + tartalék polling */
+  if (competition.live) {
+    startRealtimeSubscription(competition);
+  }
+
+  /* Élő verseny esetén 15 másodpercenkénti tartalékfrissítés */
 
   if (competition.live) {
 
