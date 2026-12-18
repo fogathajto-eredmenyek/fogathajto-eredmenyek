@@ -582,12 +582,14 @@ const LIVE_DURATION = 48 * 60 * 60 * 1000;
 function isCompetitionLive(competition, data) {
   if (!competition || competition.live !== true) return false;
 
-  const uploadedAt = data && data.feltoltve;
+  // A régi Excel-export a feltoltve mezőt használja; az integrált JSON
+  // publishedAt / updatedAt / createdAt mezőket tartalmazhat.
+  const uploadedAt = data && (
+    data.feltoltve || data.publishedAt || data.updatedAt || data.createdAt
+  );
   if (!uploadedAt) return false;
 
-  // A VBA formátuma: yyyy-mm-dd hh:mm:ss
   const startTime = new Date(String(uploadedAt).replace(" ", "T")).getTime();
-
   if (Number.isNaN(startTime)) return false;
 
   return Date.now() - startTime < LIVE_DURATION;
@@ -618,6 +620,26 @@ const liveStatus = document.querySelector(".live-status");
 /* A fülek létrehozása – az összevetéses fülek csak szükség esetén látszanak. */
 
 function renderTabs() {
+  // Az új, integrált JSON négy alapfület használ; a régi Excel-formátum
+  // fülkezelése változatlanul az alábbi ágban marad.
+  if (currentData.schema === "fogathajto-integrated-test-1.0") {
+    tabs.innerHTML = "";
+    if (!baseSheets.some(sheet => sheet.key === active)) active = baseSheets[0].key;
+    baseSheets.forEach(sheet => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "tab" + (sheet.key === active ? " active" : "");
+      button.textContent = sheet.name;
+      button.addEventListener("click", () => {
+        active = sheet.key;
+        renderTabs();
+        render();
+      });
+      tabs.appendChild(button);
+    });
+    return;
+  }
+
   if (currentData.versenyTipus === "vadas") {
     const visibleSheets = [
       { key: "vadasStartlista", name: "Startlista" },
@@ -963,9 +985,156 @@ function renderVadas() {
   resultsRoot.innerHTML = html;
 }
 
+/* INTEGRÁLT JSON – MEGJELENÍTÉS
+   A fogathajto-integrated-test-1.0 szerkezetben az indulók objektumok,
+   nem az Excel-export régi, oszlopindexelt tömbsorai. */
+
+function integratedOrder(roundKey) {
+  const entrants = Array.isArray(currentData.entrants) ? currentData.entrants : [];
+
+  if (roundKey === "round1" && Array.isArray(currentData.startingOrder)) {
+    return currentData.startingOrder.filter(item => item && typeof item === "object");
+  }
+
+  const order = currentData.roundOrders && currentData.roundOrders[roundKey];
+  if (!Array.isArray(order)) return [];
+
+  return order.map(item => {
+    if (item && typeof item === "object") return item;
+    if (Number.isInteger(item)) return entrants[item] || null;
+    return null;
+  }).filter(Boolean);
+}
+
+function integratedCourseHtml() {
+  const courseByCategory = currentData.course && currentData.course.byCategory
+    ? currentData.course.byCategory : {};
+  const categories = Array.isArray(currentData.categoryOrder) && currentData.categoryOrder.length
+    ? currentData.categoryOrder
+    : (Array.isArray(currentData.competition?.categoryList)
+        ? currentData.competition.categoryList : Object.keys(courseByCategory));
+  const rows = categories
+    .filter(category => courseByCategory[category])
+    .map(category => ({ category, data: courseByCategory[category] }));
+
+  if (!rows.length) return "";
+
+  let html = '<div class="startlist-course">' +
+    '<div class="startlist-course-title">Kategóriánkénti pályaadatok</div>' +
+    '<div class="table-wrap"><table><thead><tr>' +
+    '<th>Kategória</th><th>Akadályok száma</th><th>Pályahossz</th>' +
+    '<th>Iram</th><th>Alapidő</th></tr></thead><tbody>';
+
+  rows.forEach(({ category, data }) => {
+    html += '<tr><td>' + esc(category) + '</td>' +
+      '<td>' + esc(data.obstacleCount ?? "") + '</td>' +
+      '<td>' + esc(data.length == null ? "" : data.length + " m") + '</td>' +
+      '<td>' + esc(data.pace ?? "") + '</td>' +
+      '<td>' + esc(data.baseTime == null ? "" : data.baseTime + " mp") + '</td></tr>';
+  });
+
+  html += '</tbody></table></div></div>';
+  return html;
+}
+
+function integratedScoreValue(score) {
+  if (score == null) return "";
+  if (typeof score !== "object") return String(score);
+  const parts = [];
+  const fields = [
+    ["Idő", score.time],
+    ["Hibapont", score.penalty ?? score.faults ?? score.penaltyPoints],
+    ["Helyezés", score.place ?? score.rank],
+    ["Összesen", score.total],
+    ["Státusz", score.status]
+  ];
+  fields.forEach(([label, value]) => {
+    if (value !== undefined && value !== null && String(value).trim() !== "") {
+      parts.push(label + ": " + value);
+    }
+  });
+  return parts.join(" · ");
+}
+
+function renderIntegratedCompetition() {
+  if (active === "startlista1" || active === "startlista2") {
+    const roundKey = active === "startlista1" ? "round1" : "round2";
+    const order = integratedOrder(roundKey);
+
+    if (!order.length) {
+      resultsRoot.innerHTML = '<div class="empty">Ehhez a fordulóhoz még nincs közzétett startlista.</div>';
+      return;
+    }
+
+    let html = (active === "startlista1" ? integratedCourseHtml() : "") +
+      '<div class="table-wrap startlist-wrap"><table><thead><tr>' +
+      '<th>Sorrend</th><th>Rajtszám</th><th class="left">Versenyző neve</th>' +
+      '<th class="left">Egyesülete</th></tr></thead><tbody>';
+
+    let previousCategory = null;
+    order.forEach((entrant, index) => {
+      const category = String(entrant.cat ?? "");
+      if (category && category !== previousCategory) {
+        html += '<tr class="category-row"><td colspan="4">' + esc(category) + '</td></tr>';
+        previousCategory = category;
+      }
+      html += '<tr><td>' + (index + 1) + '</td>' +
+        '<td>' + esc(entrant.no ?? "") + '</td>' +
+        '<td class="left">' + esc(entrant.name ?? "") + '</td>' +
+        '<td class="left">' + esc(entrant.club ?? "") +
+        (entrant.vk ? ' <strong>(VK)</strong>' : '') + '</td></tr>';
+    });
+
+    html += '</tbody></table></div>';
+    resultsRoot.innerHTML = html;
+    return;
+  }
+
+  let records = [];
+  if (active === "eredmeny1") {
+    const scores = currentData.roundScores && currentData.roundScores.round1
+      ? currentData.roundScores.round1 : {};
+    const entrants = Array.isArray(currentData.entrants) ? currentData.entrants : [];
+    records = Object.keys(scores).map(key => {
+      const entrant = entrants[Number(key)];
+      return entrant ? { entrant, score: scores[key] } : null;
+    }).filter(Boolean);
+  } else if (active === "osszetett") {
+    records = Array.isArray(currentData.results) ? currentData.results : [];
+  }
+
+  if (!records.length) {
+    resultsRoot.innerHTML = '<div class="empty">Ehhez a fülhöz még nincs közzétett eredmény.</div>';
+    return;
+  }
+
+  let html = '<div class="table-wrap"><table><thead><tr>' +
+    '<th>Helyezés</th><th>Rajtszám</th><th class="left">Versenyző neve</th>' +
+    '<th class="left">Egyesülete</th><th>Kategória</th><th>Eredmény</th>' +
+    '</tr></thead><tbody>';
+
+  records.forEach((record, index) => {
+    const entrant = record.entrant || record.competitor || {};
+    const score = record.score ?? record;
+    html += '<tr><td>' + esc(record.place ?? record.rank ?? (index + 1)) + '</td>' +
+      '<td>' + esc(entrant.no ?? "") + '</td>' +
+      '<td class="left">' + esc(entrant.name ?? "") + '</td>' +
+      '<td class="left">' + esc(entrant.club ?? "") + '</td>' +
+      '<td>' + esc(entrant.cat ?? "") + '</td>' +
+      '<td>' + esc(integratedScoreValue(score)) + '</td></tr>';
+  });
+
+  html += '</tbody></table></div>';
+  resultsRoot.innerHTML = html;
+}
+
 /* EREDMÉNYEK MEGJELENÍTÉSE */
 
 function render() {
+  if (currentData.schema === "fogathajto-integrated-test-1.0") {
+    renderIntegratedCompetition();
+    return;
+  }
   if (currentData.versenyTipus === "vadas") { renderVadas(); return; }
   const rows = currentData[active] || [];
 
