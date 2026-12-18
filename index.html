@@ -1134,8 +1134,12 @@ function renderIntegratedCompetition() {
       });
 
       if (index < order.length - 1) {
+        // Minden induló saját kategóriájának alapidejét külön kerekítjük
+        // felfelé egész percre, és csak ezután adjuk hozzá a résidőt.
+        if (timedTypes.includes(scheduleType)) {
+          elapsedSeconds += Math.ceil(baseTimeFor(entrant) / 60) * 60;
+        }
         elapsedSeconds += intervalSeconds;
-        if (timedTypes.includes(scheduleType)) elapsedSeconds += baseTimeFor(entrant);
         breaksHere.forEach(item => { elapsedSeconds += Number(item.minutes) * 60; });
       }
     });
