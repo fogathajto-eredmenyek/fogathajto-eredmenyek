@@ -598,6 +598,9 @@ let realtimeClient = null;
 let realtimeChannel = null;
 let realtimeCompetitionId = null;
 let realtimeRefreshTimeout = null;
+// Az utolsó Realtime-eseményben kapott commitot a tartalék frissítés is használja,
+// így egy későbbi, esetleg elavult main-ág válasz nem írhatja felül az új adatot.
+let latestRealtimeCommitSha = "";
 
 function stopRealtimeSubscription() {
   if (realtimeRefreshTimeout) {
@@ -664,6 +667,10 @@ function startRealtimeSubscription(competition) {
           console.error("[Realtime] Hiányzó vagy érvénytelen commit SHA; commit-alapú frissítés nem indítható.", commitSha);
           return;
         }
+
+        // A commit megőrzése: a következő 15 másodperces tartalékfrissítés is
+        // ugyanebből a commitból olvasson, ne egy késleltetett main-ág példányból.
+        latestRealtimeCommitSha = commitSha;
 
         // Rövid összevonás; mindig a legutolsó értesítés commitját használjuk.
         if (realtimeRefreshTimeout) clearTimeout(realtimeRefreshTimeout);
@@ -1663,8 +1670,9 @@ async function refresh(commitSha = "") {
 
   // Élő versenynél a gyökérmappában lévő eredmenyek.json az aktuális adatforrás.
   // Lezárt versenynél a verseny saját archív JSON-fájlját töltjük be.
-  const safeCommitSha = /^[a-f0-9]{40}$/i.test(String(commitSha || "").trim())
-    ? String(commitSha).trim()
+  const preferredCommitSha = String(commitSha || latestRealtimeCommitSha || "").trim();
+  const safeCommitSha = /^[a-f0-9]{40}$/i.test(preferredCommitSha)
+    ? preferredCommitSha
     : "";
 
   const dataUrl = selectedCompetition.live === true
@@ -1752,6 +1760,7 @@ function selectCompetition(competition) {
 
   stopRealtimeSubscription();
   selectedCompetition = competition;
+  latestRealtimeCommitSha = "";
 
   requestVersion++;
 
