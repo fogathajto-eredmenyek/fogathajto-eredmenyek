@@ -1066,23 +1066,57 @@ function renderIntegratedCompetition() {
       return;
     }
 
+    const schedule = currentData.startSchedule || {};
+    const scheduleType = String(schedule.type || currentData.competition?.type || "");
+    const startTimes = schedule.roundStartTimes || {};
+    const startText = String(startTimes[roundKey] || "").trim();
+    const startMatch = startText.match(/^(\d{1,2}):(\d{2})(?::(\d{2}))?$/);
+    const startSeconds = startMatch
+      ? Number(startMatch[1]) * 3600 + Number(startMatch[2]) * 60 + Number(startMatch[3] || 0)
+      : null;
+    const intervalSeconds = Math.max(0, Number(schedule.gapMinutes) || 0) * 60;
+    const breaks = Array.isArray(schedule.breaks) ? schedule.breaks : [];
+    const timedTypes = ["obstacle", "two", "tie"];
+    const byCategory = currentData.course?.byCategory || {};
+    const byRound = currentData.course?.byRound?.[roundKey] || {};
+    let elapsedSeconds = 0;
+
+    const baseTimeFor = entrant => {
+      const roundCourse = byRound[entrant.cat];
+      const baseCourse = byCategory[entrant.cat];
+      const value = roundCourse?.baseTime ?? baseCourse?.baseTime ?? 0;
+      const number = Number(String(value).replace(",", "."));
+      return Number.isFinite(number) && number > 0 ? number : 0;
+    };
+    const formatStart = seconds => {
+      const day = 86400;
+      const value = ((Math.round(seconds) % day) + day) % day;
+      return String(Math.floor(value / 3600)).padStart(2, "0") + ":" +
+        String(Math.floor((value % 3600) / 60)).padStart(2, "0");
+    };
+
     let html = (active === "startlista1" ? integratedCourseHtml() : "") +
       '<div class="table-wrap startlist-wrap"><table><thead><tr>' +
       '<th>Sorrend</th><th>Rajtszám</th><th class="left">Versenyző neve</th>' +
-      '<th class="left">Egyesülete</th></tr></thead><tbody>';
+      '<th class="left">Egyesülete</th><th>Kategória</th><th class="estimated-start">Becsült<br>start</th>' +
+      '</tr></thead><tbody>';
 
-    let previousCategory = null;
     order.forEach((entrant, index) => {
-      const category = String(entrant.cat ?? "");
-      if (category && category !== previousCategory) {
-        html += '<tr class="category-row"><td colspan="4">' + esc(category) + '</td></tr>';
-        previousCategory = category;
-      }
+      const estimated = startSeconds === null ? "" : formatStart(startSeconds + Math.ceil(elapsedSeconds / 60) * 60);
       html += '<tr><td>' + (index + 1) + '</td>' +
         '<td>' + esc(entrant.no ?? "") + '</td>' +
         '<td class="left">' + esc(entrant.name ?? "") + '</td>' +
         '<td class="left">' + esc(entrant.club ?? "") +
-        (entrant.vk ? ' <strong>(VK)</strong>' : '') + '</td></tr>';
+        (entrant.vk ? ' <strong>(VK)</strong>' : '') + '</td>' +
+        '<td>' + esc(entrant.cat ?? "") + '</td>' +
+        '<td class="estimated-start">' + (estimated ? '<strong>' + esc(estimated) + '</strong>' : '') + '</td></tr>';
+
+      if (index < order.length - 1) {
+        elapsedSeconds += intervalSeconds;
+        if (timedTypes.includes(scheduleType)) elapsedSeconds += baseTimeFor(entrant);
+        breaks.filter(item => Number(item.after) === index + 1 && Number(item.minutes) > 0)
+          .forEach(item => { elapsedSeconds += Number(item.minutes) * 60; });
+      }
     });
 
     html += '</tbody></table></div>';
