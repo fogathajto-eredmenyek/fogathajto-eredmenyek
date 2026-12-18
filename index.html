@@ -407,6 +407,16 @@ footer {
   padding: 9px;
 }
 
+.startlist-break-row td {
+  background: #fff4d6 !important;
+  color: #805400;
+  text-align: center;
+  font-weight: 700;
+  border-top: 2px dashed #d97706;
+  border-bottom: 2px dashed #d97706;
+  white-space: normal;
+}
+
 .estimated-start {
   text-align: center !important;
   font-weight: 700;
@@ -1111,11 +1121,22 @@ function renderIntegratedCompetition() {
         '<td>' + esc(entrant.cat ?? "") + '</td>' +
         '<td class="estimated-start">' + (estimated ? '<strong>' + esc(estimated) + '</strong>' : '') + '</td></tr>';
 
+      // A helyi startlistában rögzített szünet külön sorban is jelenjen meg
+      // az online listában, pontosan az előírt induló után.
+      const breaksHere = breaks.filter(item =>
+        Number(item.after) === index + 1 && Number(item.minutes) > 0
+      );
+      breaksHere.forEach(item => {
+        const reason = String(item.reason || '').trim();
+        html += '<tr class="startlist-break-row"><td colspan="6"><strong>SZÜNET – ' +
+          esc(item.minutes) + ' perc</strong>' + (reason ? ' · ' + esc(reason) : '') +
+          '</td></tr>';
+      });
+
       if (index < order.length - 1) {
         elapsedSeconds += intervalSeconds;
         if (timedTypes.includes(scheduleType)) elapsedSeconds += baseTimeFor(entrant);
-        breaks.filter(item => Number(item.after) === index + 1 && Number(item.minutes) > 0)
-          .forEach(item => { elapsedSeconds += Number(item.minutes) * 60; });
+        breaksHere.forEach(item => { elapsedSeconds += Number(item.minutes) * 60; });
       }
     });
 
