@@ -649,12 +649,21 @@ function startRealtimeSubscription(competition) {
             String(selectedCompetition.id) !== competitionId ||
             realtimeCompetitionId !== competitionId) return;
 
-        // Rövid összevonás, ha ugyanarra a feltöltésre több jelzés érkezne.
+        // A Broadcast a GitHub-commit SHA-t is tartalmazza. Ezzel közvetlenül
+        // az adott commitban rögzített JSON-t kérjük le, nem a CDN által
+        // esetleg késleltetve frissített main ágat.
+        const commitSha = String(
+          payload?.payload?.commit || payload?.commit || ""
+        ).trim();
+
+        // Rövid összevonás; mindig a legutolsó értesítés commitját használjuk.
         if (realtimeRefreshTimeout) clearTimeout(realtimeRefreshTimeout);
         realtimeRefreshTimeout = setTimeout(() => {
           realtimeRefreshTimeout = null;
           if (selectedCompetition &&
-              String(selectedCompetition.id) === competitionId) refresh();
+              String(selectedCompetition.id) === competitionId) {
+            refresh(commitSha);
+          }
         }, 200);
       })
       .subscribe((status, error) => {
@@ -1636,7 +1645,7 @@ function render() {
 
 /* A KIVÁLASZTOTT VERSENY ADATAINAK BETÖLTÉSE */
 
-async function refresh() {
+async function refresh(commitSha = "") {
 
   if (!selectedCompetition) return;
 
@@ -1644,8 +1653,14 @@ async function refresh() {
 
   // Élő versenynél a gyökérmappában lévő eredmenyek.json az aktuális adatforrás.
   // Lezárt versenynél a verseny saját archív JSON-fájlját töltjük be.
+  const safeCommitSha = /^[a-f0-9]{40}$/i.test(String(commitSha || "").trim())
+    ? String(commitSha).trim()
+    : "";
+
   const dataUrl = selectedCompetition.live === true
-    ? new URL("eredmenyek.json", REPO_URL).href
+    ? (safeCommitSha
+        ? `https://raw.githubusercontent.com/fogathajto-eredmenyek/fogathajto-eredmenyek/${safeCommitSha}/eredmenyek.json`
+        : new URL("eredmenyek.json", REPO_URL).href)
     : new URL(selectedCompetition.data, REPO_URL).href;
 
   try {
