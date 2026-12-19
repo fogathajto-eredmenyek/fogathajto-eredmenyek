@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-18T14:17:02.297Z",
+  "createdAt": "2026-12-19T10:15:23.102Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -294,15 +294,6 @@
   ],
   "startingOrder": [
     {
-      "no": "6",
-      "name": "Dobó Imre",
-      "ig": "47058",
-      "club": "DHF SE Hajdúbösz.",
-      "cat": "Póni kettesfogat CAN-C (P2)",
-      "vk": false,
-      "trackWidth": null
-    },
-    {
       "no": "7",
       "name": "Páska Nensi",
       "ig": "60315",
@@ -361,6 +352,15 @@
       "name": "Tóth Izabella",
       "ig": "56188",
       "club": "Hajdúsági Hagyományőrző Lovas Klub",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false,
+      "trackWidth": null
+    },
+    {
+      "no": "6",
+      "name": "Dobó Imre",
+      "ig": "47058",
+      "club": "DHF SE Hajdúbösz.",
       "cat": "Póni kettesfogat CAN-C (P2)",
       "vk": false,
       "trackWidth": null
@@ -551,7 +551,6 @@
   },
   "roundOrders": {
     "round1": [
-      5,
       6,
       0,
       2,
@@ -559,6 +558,7 @@
       7,
       3,
       4,
+      5,
       8,
       9,
       10,
@@ -597,6 +597,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-18T14:17:03.278Z",
-  "publishedAt": "2026-12-18T14:17:03.278Z"
+  "updatedAt": "2026-12-19T10:15:24.481Z",
+  "publishedAt": "2026-12-19T10:15:24.481Z"
 }
