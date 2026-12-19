@@ -658,11 +658,6 @@ function startRealtimeSubscription(competition) {
         const commitSha = String(
           payload?.payload?.commit || payload?.commit || ""
         ).trim();
-        console.info("[Realtime] results_updated esemény érkezett:", {
-          competitionId,
-          commitSha,
-          payload
-        });
         if (!/^[a-f0-9]{40}$/i.test(commitSha)) {
           console.error("[Realtime] Hiányzó vagy érvénytelen commit SHA; commit-alapú frissítés nem indítható.", commitSha);
           return;
@@ -678,14 +673,12 @@ function startRealtimeSubscription(competition) {
           realtimeRefreshTimeout = null;
           if (selectedCompetition &&
               String(selectedCompetition.id) === competitionId) {
-            console.info("[Realtime] Commit-alapú frissítés indítása:", commitSha);
             refresh(commitSha);
           }
         }, 200);
       })
       .subscribe((status, error) => {
         if (status === "SUBSCRIBED") {
-          console.info("Supabase Realtime kapcsolat aktív:", competitionId);
         } else if (status === "CHANNEL_ERROR" || status === "TIMED_OUT" || status === "CLOSED") {
           console.warn("Supabase Realtime állapot:", status, error || "");
           // A 15 másodperces polling tartalékként tovább működik.
@@ -1682,18 +1675,12 @@ async function refresh(commitSha = "") {
     : new URL(selectedCompetition.data, REPO_URL).href;
 
   const requestUrl = freshUrl(dataUrl);
-  console.info("[Eredményközlő] JSON-letöltés indul:", {
-    source: safeCommitSha ? "commit" : (selectedCompetition.live === true ? "main" : "archive"),
-    commitSha: safeCommitSha || null,
-    url: requestUrl
-  });
 
   try {
 
     const response = await fetch(requestUrl, {
       cache: "no-store"
     });
-    console.info("[Eredményközlő] JSON-letöltés válasza:", response.status, response.url);
 
     if (!response.ok) {
       throw new Error("HTTP " + response.status);
