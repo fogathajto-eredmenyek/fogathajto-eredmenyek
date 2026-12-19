@@ -1170,6 +1170,31 @@ function integratedScoreValue(score) {
   return parts.join(" · ");
 }
 
+function integratedResultStatus(score) {
+  const raw = String(score?.status ?? score?.state ?? "").trim().toLocaleLowerCase("hu-HU");
+  if (raw.includes("kiz") || raw.includes("disqual")) return "Kizárva";
+  if (raw.includes("felad") || raw.includes("retir") || raw === "ret") return "Feladta";
+  return "";
+}
+
+function integratedResultTime(score) {
+  const value = score && typeof score === "object" ? score.time : null;
+  if (value === undefined || value === null || String(value).trim() === "") return "";
+  const text = String(value).trim();
+  return /\s*s$/i.test(text) ? text : text + " s";
+}
+
+function integratedResultPenalty(score) {
+  const status = integratedResultStatus(score);
+  if (status) return status;
+  const value = score && typeof score === "object"
+    ? (score.penalty ?? score.faults ?? score.penaltyPoints)
+    : null;
+  if (value === undefined || value === null || String(value).trim() === "") return "";
+  const text = String(value).trim();
+  return /\s*hp$/i.test(text) ? text : text + " hp";
+}
+
 function renderIntegratedCompetition() {
   if (active === "startlista1" || active === "startlista2") {
     const roundKey = active === "startlista1" ? "round1" : "round2";
@@ -1277,20 +1302,31 @@ function renderIntegratedCompetition() {
     return;
   }
 
-  let html = '<div class="table-wrap"><table><thead><tr>' +
-    '<th>Helyezés</th><th>Rajtszám</th><th class="left">Versenyző neve</th>' +
-    '<th class="left">Egyesülete</th><th>Kategória</th><th>Eredmény</th>' +
-    '</tr></thead><tbody>';
-
+  // Az eredményeket kategóriánként csoportosítjuk; a kategória csak
+  // szekciófejlécként jelenik meg, nem ismétlődik minden versenyzőnél.
+  const categoryGroups = new Map();
   records.forEach((record, index) => {
     const entrant = record.entrant || record.competitor || {};
-    const score = record.score ?? record;
-    html += '<tr><td>' + esc(record.place ?? record.rank ?? (index + 1)) + '</td>' +
-      '<td>' + esc(entrant.no ?? "") + '</td>' +
-      '<td class="left">' + esc(entrant.name ?? "") + '</td>' +
-      '<td class="left">' + esc(entrant.club ?? "") + '</td>' +
-      '<td>' + esc(entrant.cat ?? "") + '</td>' +
-      '<td>' + esc(integratedScoreValue(score)) + '</td></tr>';
+    const category = String(entrant.cat ?? "").trim() || "Egyéb";
+    if (!categoryGroups.has(category)) categoryGroups.set(category, []);
+    categoryGroups.get(category).push({ record, entrant, score: record.score ?? record, index });
+  });
+
+  let html = '<div class="table-wrap"><table><thead><tr>' +
+    '<th>Hely</th><th class="left">Versenyző neve</th>' +
+    '<th class="left">Egyesülete</th><th>Idő</th><th>HP</th>' +
+    '</tr></thead><tbody>';
+
+  categoryGroups.forEach((items, category) => {
+    html += '<tr class="result-category-header"><th colspan="5" class="left">' +
+      esc(category) + '</th></tr>';
+    items.forEach(({ record, entrant, score, index }) => {
+      html += '<tr><td>' + esc(record.place ?? record.rank ?? score?.place ?? score?.rank ?? (index + 1)) + '</td>' +
+        '<td class="left">' + esc(entrant.name ?? "") + '</td>' +
+        '<td class="left">' + esc(entrant.club ?? "") + '</td>' +
+        '<td>' + esc(integratedResultTime(score)) + '</td>' +
+        '<td>' + esc(integratedResultPenalty(score)) + '</td></tr>';
+    });
   });
 
   html += '</tbody></table></div>';
