@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-19T11:00:46.940Z",
+  "createdAt": "2026-12-19T11:00:54.122Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -595,6 +595,17 @@
       "status": "Normál",
       "total": "9.00 pont"
     },
+    "5": {
+      "hits": [
+        "6",
+        "13"
+      ],
+      "time": "166,23",
+      "base": "173",
+      "other": "0",
+      "status": "Normál",
+      "total": "6.00 pont"
+    },
     "7": {
       "hits": [
         "5",
@@ -659,6 +670,17 @@
         "other": "0",
         "status": "Normál",
         "total": "9.00 pont"
+      },
+      "5": {
+        "hits": [
+          "6",
+          "13"
+        ],
+        "time": "166,23",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "6.00 pont"
       },
       "7": {
         "hits": [
@@ -745,6 +767,28 @@
         "other": "0",
         "status": "Normál",
         "total": "0.00 pont"
+      }
+    },
+    {
+      "entrant": {
+        "no": "6",
+        "name": "Dobó Imre",
+        "ig": "47058",
+        "club": "DHF SE Hajdúbösz.",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null
+      },
+      "score": {
+        "hits": [
+          "6",
+          "13"
+        ],
+        "time": "166,23",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "6.00 pont"
       }
     },
     {
@@ -861,6 +905,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-19T11:00:48.320Z",
-  "publishedAt": "2026-12-19T11:00:48.320Z"
+  "updatedAt": "2026-12-19T11:00:55.528Z",
+  "publishedAt": "2026-12-19T11:00:55.528Z"
 }
