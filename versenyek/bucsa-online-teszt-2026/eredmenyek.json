@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-19T11:09:22.640Z",
+  "createdAt": "2026-12-19T11:10:12.090Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -546,7 +546,23 @@
       "trackWidth": null
     }
   ],
-  "eventEntries": [],
+  "eventEntries": [
+    {
+      "driverId": "",
+      "name": "Gyöngyösi Zsigmond",
+      "identity_number": "65878",
+      "club": "DHF SE Hajdúbösz.",
+      "category_text": "Póni kettesfogat CAN-C (P2)",
+      "competitionCategories": [
+        "Póni kettesfogat CAN-C (P2)"
+      ],
+      "formStatus": "none",
+      "arrived": false,
+      "inStartlist": true,
+      "startlistExisting": true,
+      "enteredAt": "2026-12-19T11:10:01.844Z"
+    }
+  ],
   "categoryOrder": [
     "Póni kettesfogat CAN-C (P2)",
     "Kettesfogat CAN-C (H2)"
@@ -967,6 +983,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-19T11:09:24.054Z",
-  "publishedAt": "2026-12-19T11:09:24.054Z"
+  "updatedAt": "2026-12-19T11:10:13.545Z",
+  "publishedAt": "2026-12-19T11:10:13.545Z"
 }
