@@ -1183,13 +1183,18 @@ function renderIntegratedCompetition() {
     const schedule = currentData.startSchedule || {};
     const scheduleType = String(schedule.type || currentData.competition?.type || "");
     const startTimes = schedule.roundStartTimes || {};
-    const startText = String(startTimes[roundKey] || "").trim();
+    const approvedRounds = schedule.roundStartlistApproved || {};
+    const plannedRound2 = roundKey === "round2" && approvedRounds.round2 !== true;
+    const startText = plannedRound2 ? "" : String(startTimes[roundKey] || "").trim();
     const startMatch = startText.match(/^(\d{1,2}):(\d{2})(?::(\d{2}))?$/);
     const startSeconds = startMatch
       ? Number(startMatch[1]) * 3600 + Number(startMatch[2]) * 60 + Number(startMatch[3] || 0)
       : null;
     const intervalSeconds = Math.max(0, Number(schedule.gapMinutes) || 0) * 60;
-    const breaks = Array.isArray(schedule.breaks) ? schedule.breaks : [];
+    const roundBreaks = schedule.breaksByRound && Array.isArray(schedule.breaksByRound[roundKey])
+      ? schedule.breaksByRound[roundKey]
+      : (roundKey === "round1" && Array.isArray(schedule.breaks) ? schedule.breaks : []);
+    const breaks = roundBreaks;
     const timedTypes = ["obstacle", "two", "tie"];
     const byCategory = currentData.course?.byCategory || {};
     const byRound = currentData.course?.byRound?.[roundKey] || {};
@@ -1210,6 +1215,7 @@ function renderIntegratedCompetition() {
     };
 
     let html = (active === "startlista1" ? integratedCourseHtml() : "") +
+      (plannedRound2 ? '<div class="notice"><strong>Tervezett startlista</strong> – a II. forduló startlistáját a versenyiroda még nem hagyta jóvá. A becsült startidők a jóváhagyásig nem jelennek meg.</div>' : '') +
       '<div class="table-wrap startlist-wrap"><table><thead><tr>' +
       '<th>Sorrend</th><th>Rajtszám</th><th class="left">Versenyző neve</th>' +
       '<th class="left">Egyesülete</th><th>Kategória</th><th class="estimated-start">Becsült<br>start</th>' +
