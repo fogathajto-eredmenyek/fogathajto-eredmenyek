@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-19T10:48:52.125Z",
+  "createdAt": "2026-12-19T10:51:04.458Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -692,7 +692,13 @@
       "tie": "09:00"
     },
     "gapMinutes": 3,
-    "breaks": []
+    "breaks": [
+      {
+        "after": 1,
+        "minutes": 10,
+        "reason": "Csak úgy! :)"
+      }
+    ]
   },
   "results": [
     {
@@ -805,6 +811,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-19T10:48:53.557Z",
-  "publishedAt": "2026-12-19T10:48:53.557Z"
+  "updatedAt": "2026-12-19T10:51:05.859Z",
+  "publishedAt": "2026-12-19T10:51:05.859Z"
 }
