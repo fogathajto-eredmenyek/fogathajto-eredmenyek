@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-19T11:00:54.122Z",
+  "createdAt": "2026-12-19T11:01:07.957Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -606,6 +606,17 @@
       "status": "Normál",
       "total": "6.00 pont"
     },
+    "6": {
+      "hits": [
+        "6",
+        "8"
+      ],
+      "time": "156,58",
+      "base": "173",
+      "other": "0",
+      "status": "Normál",
+      "total": "6.00 pont"
+    },
     "7": {
       "hits": [
         "5",
@@ -682,6 +693,17 @@
         "status": "Normál",
         "total": "6.00 pont"
       },
+      "6": {
+        "hits": [
+          "6",
+          "8"
+        ],
+        "time": "156,58",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "6.00 pont"
+      },
       "7": {
         "hits": [
           "5",
@@ -727,7 +749,16 @@
       25,
       26
     ],
-    "round2": [],
+    "round2": [
+      3,
+      1,
+      0,
+      4,
+      7,
+      5,
+      6,
+      2
+    ],
     "tie": []
   },
   "startSchedule": {
@@ -767,6 +798,28 @@
         "other": "0",
         "status": "Normál",
         "total": "0.00 pont"
+      }
+    },
+    {
+      "entrant": {
+        "no": "7",
+        "name": "Páska Nensi",
+        "ig": "60315",
+        "club": "Hajdúszováti Lovasbarátok E",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null
+      },
+      "score": {
+        "hits": [
+          "6",
+          "8"
+        ],
+        "time": "156,58",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "6.00 pont"
       }
     },
     {
@@ -905,6 +958,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-19T11:00:55.528Z",
-  "publishedAt": "2026-12-19T11:00:55.528Z"
+  "updatedAt": "2026-12-19T11:01:09.364Z",
+  "publishedAt": "2026-12-19T11:01:09.364Z"
 }
