@@ -1304,11 +1304,20 @@ function renderIntegratedCombinedResults() {
     const p2 = integratedCombinedPenalty(second), t2 = integratedCombinedTime(second);
     const combinedStatus = status1 || status2;
     const hasBoth = !!first && !!second && !combinedStatus && Number.isFinite(p1) && Number.isFinite(p2) && Number.isFinite(t1) && Number.isFinite(t2);
+    // Az összetett eredményben kizárólag azok szerepelhetnek,
+    // akik mindkét fordulót érvényes idővel és hibaponttal teljesítették.
+    if (!hasBoth) return;
     byCategory.get(category).push({index, entrant, first, second, status1, status2,
-      p1, t1, p2, t2, status: combinedStatus,
-      totalPenalty: hasBoth ? p1 + p2 : Number.POSITIVE_INFINITY,
-      totalTime: hasBoth ? t1 + t2 : Number.POSITIVE_INFINITY});
+      p1, t1, p2, t2, status: "",
+      totalPenalty: p1 + p2,
+      totalTime: t1 + t2});
   });
+
+  const completedCount = [...byCategory.values()].reduce((sum, items) => sum + items.length, 0);
+  if (completedCount === 0) {
+    resultsRoot.innerHTML = '<div class="empty">Még nem állnak rendelkezésre két fordulós eredmények!</div>';
+    return;
+  }
 
   let html = '<div class="table-wrap combined-wrap"><table><thead>' +
     '<tr><th rowspan="2">Hely</th><th rowspan="2" class="left">Versenyző neve</th>' +
@@ -1325,14 +1334,14 @@ function renderIntegratedCombinedResults() {
     integratedCombinedRank(items, "p1", "t1");
     integratedCombinedRank(items, "p2", "t2");
     integratedCombinedRank(items, "totalPenalty", "totalTime");
-    html += '<tr class="category-row"><td colspan="12">' + esc(category) + '</td></tr>';
+    html += '<tr class="category-row"><td colspan="12">' + esc(integratedCategoryHeading(category)) + '</td></tr>';
     items.sort((a, b) => {
       const aRank = Number.isFinite(a.totalPenalty) ? a.totalPenalty : Number.POSITIVE_INFINITY;
       const bRank = Number.isFinite(b.totalPenalty) ? b.totalPenalty : Number.POSITIVE_INFINITY;
       return aRank - bRank || a.totalTime - b.totalTime || a.index - b.index;
     });
     items.forEach(item => {
-      const combinedStatus = item.status || (!item.first ? "Nincs I. fordulós eredmény" : !item.second ? "Nincs II. fordulós eredmény" : "");
+      const combinedStatus = "";
       const firstPenalty = item.status1 ? item.status1 : integratedFormatCombinedPenalty(item.p1);
       const secondPenalty = item.status2 ? item.status2 : integratedFormatCombinedPenalty(item.p2);
       const overallPenalty = combinedStatus ? combinedStatus : integratedFormatCombinedPenalty(item.totalPenalty);
