@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-20T10:57:06.205Z",
+  "createdAt": "2026-12-20T10:57:12.611Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -47,16 +47,16 @@
         "Póni kettesfogat CAN-C (P2)": {
           "obstacleCount": 20,
           "length": 660,
-          "pace": "",
-          "baseTime": "",
+          "pace": 230,
+          "baseTime": 173,
           "round": "round2",
           "combinations": {}
         },
         "Kettesfogat CAN-C (H2)": {
           "obstacleCount": 20,
-          "length": "",
-          "pace": "",
-          "baseTime": "",
+          "length": 680,
+          "pace": 230,
+          "baseTime": 178,
           "round": "round2",
           "combinations": {}
         }
@@ -585,6 +585,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-20T10:57:06.958Z",
-  "publishedAt": "2026-12-20T10:57:06.958Z"
+  "updatedAt": "2026-12-20T10:57:13.320Z",
+  "publishedAt": "2026-12-20T10:57:13.320Z"
 }
