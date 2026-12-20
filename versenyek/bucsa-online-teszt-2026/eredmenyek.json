@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-20T10:57:12.611Z",
+  "createdAt": "2026-12-20T10:57:23.734Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -405,7 +405,16 @@
     "Kettesfogat CAN-C (H2)"
   ],
   "relations": [],
-  "scores": {},
+  "scores": {
+    "3": {
+      "hits": [],
+      "time": "177,88",
+      "base": "173",
+      "other": "0",
+      "status": "Normál",
+      "total": "2.44 pont"
+    }
+  },
   "roundScores": {
     "round1": {
       "0": {
@@ -504,7 +513,16 @@
         "total": "10.78 pont"
       }
     },
-    "round2": {},
+    "round2": {
+      "3": {
+        "hits": [],
+        "time": "177,88",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "2.44 pont"
+      }
+    },
     "tie": {}
   },
   "roundOrders": {
@@ -580,11 +598,31 @@
     "round2StartlistStatus": "Tervezett startlista"
   },
   "round2StartlistStatus": "Tervezett startlista",
-  "results": [],
+  "results": [
+    {
+      "entrant": {
+        "no": "4",
+        "name": "Péter Boglárka",
+        "ig": "63354",
+        "club": "DHF SE Hajdúbösz.",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null
+      },
+      "score": {
+        "hits": [],
+        "time": "177,88",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "2.44 pont"
+      }
+    }
+  ],
   "online": {
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-20T10:57:13.320Z",
-  "publishedAt": "2026-12-20T10:57:13.320Z"
+  "updatedAt": "2026-12-20T10:57:24.542Z",
+  "publishedAt": "2026-12-20T10:57:24.542Z"
 }
