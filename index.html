@@ -1174,6 +1174,8 @@ function integratedResultStatus(score) {
   const raw = String(score?.status ?? score?.state ?? "").trim().toLocaleLowerCase("hu-HU");
   if (raw.includes("kiz") || raw.includes("disqual")) return "Kizárva";
   if (raw.includes("felad") || raw.includes("retir") || raw === "ret") return "Feladta";
+  if (raw.includes("visszalép") || raw.includes("visszalep") || raw.includes("withdraw") || raw === "wd") return "Visszalépett";
+  if (raw.includes("nem indult") || raw.includes("nemindult") || raw.includes("not started") || raw === "dns") return "Nem indult";
   return "";
 }
 
@@ -1193,6 +1195,25 @@ function integratedResultPenalty(score) {
   if (value === undefined || value === null || String(value).trim() === "") return "";
   const text = String(value).trim();
   return /\s*hp$/i.test(text) ? text : text + " hp";
+}
+
+function integratedPlaceValue(record, score) {
+  return record?.place ?? record?.rank ?? score?.place ?? score?.rank ?? score?.position ?? null;
+}
+
+function integratedPlaceSortValue(value) {
+  if (value === null || value === undefined || String(value).trim() === "") return Number.POSITIVE_INFINITY;
+  const match = String(value).trim().match(/-?\d+(?:[.,]\d+)?/);
+  return match ? Number(match[0].replace(",", ".")) : Number.POSITIVE_INFINITY;
+}
+
+function integratedCategoryHeading(category) {
+  const course = currentData.course?.byCategory?.[category] || {};
+  const details = [];
+  if (course.pace !== undefined && String(course.pace).trim() !== "") details.push("Iram: " + course.pace);
+  if (course.length !== undefined && String(course.length).trim() !== "") details.push("Pályahossz: " + course.length + " méter");
+  if (course.baseTime !== undefined && String(course.baseTime).trim() !== "") details.push("Alapidő: " + course.baseTime + " mp.");
+  return category + (details.length ? " | " + details.join(" | ") : "");
 }
 
 function renderIntegratedCompetition() {
@@ -1302,14 +1323,22 @@ function renderIntegratedCompetition() {
     return;
   }
 
-  // Az eredményeket kategóriánként csoportosítjuk; a kategória csak
-  // szekciófejlécként jelenik meg, nem ismétlődik minden versenyzőnél.
+  // Az eredményeket kategóriánként csoportosítjuk, majd a programban
+  // rögzített helyezés szerint növekvő sorrendbe rendezzük.
   const categoryGroups = new Map();
   records.forEach((record, index) => {
     const entrant = record.entrant || record.competitor || {};
     const category = String(entrant.cat ?? "").trim() || "Egyéb";
+    const score = record.score ?? record;
     if (!categoryGroups.has(category)) categoryGroups.set(category, []);
-    categoryGroups.get(category).push({ record, entrant, score: record.score ?? record, index });
+    categoryGroups.get(category).push({ record, entrant, score, index });
+  });
+
+  const configuredOrder = Array.isArray(currentData.categoryOrder) ? currentData.categoryOrder : [];
+  const categories = [...categoryGroups.keys()].sort((a, b) => {
+    const ai = configuredOrder.indexOf(a), bi = configuredOrder.indexOf(b);
+    if (ai >= 0 || bi >= 0) return (ai < 0 ? 9999 : ai) - (bi < 0 ? 9999 : bi);
+    return a.localeCompare(b, "hu");
   });
 
   let html = '<div class="table-wrap"><table><thead><tr>' +
@@ -1317,11 +1346,18 @@ function renderIntegratedCompetition() {
     '<th class="left">Egyesülete</th><th>Idő</th><th>HP</th>' +
     '</tr></thead><tbody>';
 
-  categoryGroups.forEach((items, category) => {
-    html += '<tr class="result-category-header"><th colspan="5" class="left">' +
-      esc(category) + '</th></tr>';
-    items.forEach(({ record, entrant, score, index }) => {
-      html += '<tr><td>' + esc(record.place ?? record.rank ?? score?.place ?? score?.rank ?? (index + 1)) + '</td>' +
+  categories.forEach(category => {
+    const items = categoryGroups.get(category);
+    items.sort((a, b) => {
+      const pa = integratedPlaceSortValue(integratedPlaceValue(a.record, a.score));
+      const pb = integratedPlaceSortValue(integratedPlaceValue(b.record, b.score));
+      return pa - pb || a.index - b.index;
+    });
+    html += '<tr class="category-row"><td colspan="5">' +
+      esc(integratedCategoryHeading(category)) + '</td></tr>';
+    items.forEach(({ record, entrant, score }) => {
+      const place = integratedPlaceValue(record, score);
+      html += '<tr><td>' + esc(place ?? "") + '</td>' +
         '<td class="left">' + esc(entrant.name ?? "") + '</td>' +
         '<td class="left">' + esc(entrant.club ?? "") + '</td>' +
         '<td>' + esc(integratedResultTime(score)) + '</td>' +
