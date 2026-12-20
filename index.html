@@ -1269,8 +1269,8 @@ function integratedFormatCombinedPenalty(value) {
   return value.toFixed(2).replace(".", ",") + " hp";
 }
 
-function integratedCombinedRank(items, penaltyKey, timeKey) {
-  const eligible = items.filter(item => !item.status && Number.isFinite(item[penaltyKey]) && Number.isFinite(item[timeKey]));
+function integratedCombinedRank(items, penaltyKey, timeKey, statusKey) {
+  const eligible = items.filter(item => !(item[statusKey] || "") && Number.isFinite(item[penaltyKey]) && Number.isFinite(item[timeKey]));
   eligible.sort((a, b) => a[penaltyKey] - b[penaltyKey] || a[timeKey] - b[timeKey] || a.index - b.index);
   let previousPenalty = null, previousTime = null, place = 0;
   eligible.forEach((item, index) => {
@@ -1302,22 +1302,28 @@ function renderIntegratedCombinedResults() {
     const status2 = integratedResultStatus(second);
     const p1 = integratedCombinedPenalty(first), t1 = integratedCombinedTime(first);
     const p2 = integratedCombinedPenalty(second), t2 = integratedCombinedTime(second);
-    const combinedStatus = status1 || status2;
-    const hasBoth = !!first && !!second && !combinedStatus && Number.isFinite(p1) && Number.isFinite(p2) && Number.isFinite(t1) && Number.isFinite(t2);
-    // Az összetett eredményben kizárólag azok szerepelhetnek,
-    // akik mindkét fordulót érvényes idővel és hibaponttal teljesítették.
-    if (!hasBoth) return;
+    const valid1 = !!first && !status1 && Number.isFinite(p1) && Number.isFinite(t1);
+    const valid2 = !!second && !status2 && Number.isFinite(p2) && Number.isFinite(t2);
+    const hasBoth = valid1 && valid2;
+    // Minden normál nevező szerepel az összetett táblában akkor is,
+    // ha valamelyik fordulóban státusza van vagy még nincs eredménye.
+    // Összetett helyezést kizárólag két érvényesen teljesített forduló adhat.
+    const combinedStatus = status1 || status2 || (!hasBoth ? "Nincs teljes összetett eredmény" : "");
     byCategory.get(category).push({index, entrant, first, second, status1, status2,
-      p1, t1, p2, t2, status: "",
-      totalPenalty: p1 + p2,
-      totalTime: t1 + t2});
+      p1, t1, p2, t2, status: combinedStatus, hasBoth,
+      totalPenalty: hasBoth ? p1 + p2 : Number.POSITIVE_INFINITY,
+      totalTime: hasBoth ? t1 + t2 : Number.POSITIVE_INFINITY});
   });
 
-  const completedCount = [...byCategory.values()].reduce((sum, items) => sum + items.length, 0);
-  if (completedCount === 0) {
-    resultsRoot.innerHTML = '<div class="empty">Még nem állnak rendelkezésre két fordulós eredmények!</div>';
+  const completedCount = [...byCategory.values()].reduce((sum, items) => sum + items.filter(item => item.hasBoth).length, 0);
+  const entrantCount = [...byCategory.values()].reduce((sum, items) => sum + items.length, 0);
+  if (entrantCount === 0) {
+    resultsRoot.innerHTML = '<div class="empty">Ehhez a fülhöz még nincs közzétett összetett eredmény.</div>';
     return;
   }
+  const waitingMessage = completedCount === 0
+    ? '<div class="empty">Még nem állnak rendelkezésre két fordulós eredmények!</div>'
+    : '';
 
   let html = '<div class="table-wrap combined-wrap"><table><thead>' +
     '<tr><th rowspan="2">Hely</th><th rowspan="2" class="left">Versenyző neve</th>' +
@@ -1331,36 +1337,36 @@ function renderIntegratedCombinedResults() {
   categories.forEach(category => {
     const items = byCategory.get(category) || [];
     if (!items.length) return;
-    integratedCombinedRank(items, "p1", "t1");
-    integratedCombinedRank(items, "p2", "t2");
-    integratedCombinedRank(items, "totalPenalty", "totalTime");
+    integratedCombinedRank(items, "p1", "t1", "status1");
+    integratedCombinedRank(items, "p2", "t2", "status2");
+    integratedCombinedRank(items, "totalPenalty", "totalTime", "status");
     html += '<tr class="category-row"><td colspan="12">' + esc(integratedCategoryHeading(category)) + '</td></tr>';
     items.sort((a, b) => {
-      const aRank = Number.isFinite(a.totalPenalty) ? a.totalPenalty : Number.POSITIVE_INFINITY;
-      const bRank = Number.isFinite(b.totalPenalty) ? b.totalPenalty : Number.POSITIVE_INFINITY;
+      const aRank = a.hasBoth ? a.totalPenalty : Number.POSITIVE_INFINITY;
+      const bRank = b.hasBoth ? b.totalPenalty : Number.POSITIVE_INFINITY;
       return aRank - bRank || a.totalTime - b.totalTime || a.index - b.index;
     });
     items.forEach(item => {
-      const combinedStatus = "";
-      const firstPenalty = item.status1 ? item.status1 : integratedFormatCombinedPenalty(item.p1);
-      const secondPenalty = item.status2 ? item.status2 : integratedFormatCombinedPenalty(item.p2);
+      const combinedStatus = item.status || "";
+      const firstPenalty = item.status1 ? item.status1 : (Number.isFinite(item.p1) ? integratedFormatCombinedPenalty(item.p1) : "");
+      const secondPenalty = item.status2 ? item.status2 : (Number.isFinite(item.p2) ? integratedFormatCombinedPenalty(item.p2) : "");
       const overallPenalty = combinedStatus ? combinedStatus : integratedFormatCombinedPenalty(item.totalPenalty);
-      const firstPlace = item.status1 ? "" : (item._p1Place || "");
-      const secondPlace = item.status2 ? "" : (item._p2Place || "");
+      const firstPlace = item.status1 || !Number.isFinite(item.p1) || !Number.isFinite(item.t1) ? "" : (item._p1Place || "");
+      const secondPlace = item.status2 || !Number.isFinite(item.p2) || !Number.isFinite(item.t2) ? "" : (item._p2Place || "");
       const overallPlace = combinedStatus ? "" : (item._totalPenaltyPlace || "");
       html += '<tr><td>' + esc(overallPlace) + '</td>' +
         '<td class="left">' + esc(item.entrant.name || "") + '</td>' +
         '<td class="left">' + esc(item.entrant.club || "") + '</td>' +
-        '<td>' + esc(integratedFormatRoundTime(item.first)) + '</td>' +
+        '<td>' + esc(item.status1 ? '' : integratedFormatRoundTime(item.first)) + '</td>' +
         '<td>' + esc(firstPenalty) + '</td><td class="first-round-place">' + esc(firstPlace) + '</td>' +
-        '<td>' + esc(integratedFormatRoundTime(item.second)) + '</td>' +
+        '<td>' + esc(item.status2 ? '' : integratedFormatRoundTime(item.second)) + '</td>' +
         '<td>' + esc(secondPenalty) + '</td><td>' + esc(secondPlace) + '</td>' +
         '<td>' + esc(combinedStatus ? "" : integratedFormatCombinedTime(item.totalTime)) + '</td>' +
         '<td>' + esc(overallPenalty) + '</td><td>' + esc(overallPlace) + '</td></tr>';
     });
   });
   html += '</tbody></table></div>';
-  resultsRoot.innerHTML = html;
+  resultsRoot.innerHTML = waitingMessage + html;
 }
 
 function renderIntegratedCompetition() {
