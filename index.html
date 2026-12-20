@@ -1186,15 +1186,35 @@ function integratedResultTime(score) {
   return /\s*s$/i.test(text) ? text : text + " s";
 }
 
+function integratedNumericValue(value) {
+  if (value === undefined || value === null) return Number.POSITIVE_INFINITY;
+  const match = String(value).trim().replace(/\s/g, "").match(/-?\d+(?:[.,]\d+)?/);
+  if (!match) return Number.POSITIVE_INFINITY;
+  const number = Number(match[0].replace(",", "."));
+  return Number.isFinite(number) ? number : Number.POSITIVE_INFINITY;
+}
+
+function integratedResultPenaltyValue(score) {
+  if (!score || typeof score !== "object") return Number.POSITIVE_INFINITY;
+  // Az integrált versenyadatban a tényleges hibapont a total mezőben van
+  // (például: "10.61 pont"), nem penalty/faults néven.
+  const value = score.penalty ?? score.faults ?? score.penaltyPoints ?? score.total;
+  return integratedNumericValue(value);
+}
+
 function integratedResultPenalty(score) {
   const status = integratedResultStatus(score);
   if (status) return status;
   const value = score && typeof score === "object"
-    ? (score.penalty ?? score.faults ?? score.penaltyPoints)
+    ? (score.penalty ?? score.faults ?? score.penaltyPoints ?? score.total)
     : null;
-  if (value === undefined || value === null || String(value).trim() === "") return "";
-  const text = String(value).trim();
-  return /\s*hp$/i.test(text) ? text : text + " hp";
+  const numeric = integratedNumericValue(value);
+  if (!Number.isFinite(numeric)) return "";
+  return numeric.toFixed(2).replace(".", ",") + " hp";
+}
+
+function integratedResultTimeValue(score) {
+  return integratedNumericValue(score && typeof score === "object" ? score.time : null);
 }
 
 function integratedPlaceValue(record, score) {
@@ -1349,15 +1369,37 @@ function renderIntegratedCompetition() {
   categories.forEach(category => {
     const items = categoryGroups.get(category);
     items.sort((a, b) => {
-      const pa = integratedPlaceSortValue(integratedPlaceValue(a.record, a.score));
-      const pb = integratedPlaceSortValue(integratedPlaceValue(b.record, b.score));
-      return pa - pb || a.index - b.index;
+      const statusA = integratedResultStatus(a.score);
+      const statusB = integratedResultStatus(b.score);
+      // A normál eredmények mindig a státuszos versenyzők előtt állnak.
+      if (Boolean(statusA) !== Boolean(statusB)) return statusA ? 1 : -1;
+      if (statusA && statusB) return a.index - b.index;
+      // Elsődleges szempont a hibapont, holtversenynél a jobb (kisebb) idő.
+      const penaltyDiff = integratedResultPenaltyValue(a.score) - integratedResultPenaltyValue(b.score);
+      if (Number.isFinite(penaltyDiff) && penaltyDiff !== 0) return penaltyDiff;
+      const timeDiff = integratedResultTimeValue(a.score) - integratedResultTimeValue(b.score);
+      if (Number.isFinite(timeDiff) && timeDiff !== 0) return timeDiff;
+      return a.index - b.index;
     });
     html += '<tr class="category-row"><td colspan="5">' +
       esc(integratedCategoryHeading(category)) + '</td></tr>';
-    items.forEach(({ record, entrant, score }) => {
-      const place = integratedPlaceValue(record, score);
-      html += '<tr><td>' + esc(place ?? "") + '</td>' +
+    let previousPenalty = null;
+    let previousTime = null;
+    let currentPlace = 0;
+    let validCount = 0;
+    items.forEach(({ record, entrant, score }, itemIndex) => {
+      const status = integratedResultStatus(score);
+      let place = "";
+      if (!status) {
+        const penalty = integratedResultPenaltyValue(score);
+        const time = integratedResultTimeValue(score);
+        validCount++;
+        if (penalty !== previousPenalty || time !== previousTime) currentPlace = validCount;
+        place = currentPlace;
+        previousPenalty = penalty;
+        previousTime = time;
+      }
+      html += '<tr><td>' + esc(place) + '</td>' +
         '<td class="left">' + esc(entrant.name ?? "") + '</td>' +
         '<td class="left">' + esc(entrant.club ?? "") + '</td>' +
         '<td>' + esc(integratedResultTime(score)) + '</td>' +
