@@ -2,13 +2,13 @@
   "competitions": [
     {
       "id": "bucsa-online-teszt-2026",
-      "name": "Online feltöltés TESZT",
+      "name": "Pocsaji Fogathajtó Verseny",
       "location": "Bucsa",
-      "date": "2026-12-17",
+      "date": "2026-06-27",
       "data": "versenyek/bucsa-online-teszt-2026/eredmenyek.json",
       "live": true,
       "schema": "fogathajto-integrated-test-1.0",
-      "updatedAt": "2026-12-20T11:07:39.433Z"
+      "updatedAt": "2026-12-20T11:09:09.285Z"
     },
     {
       "id": "2026-11-03-sárrétudvari-fogathajtó-verseny",
