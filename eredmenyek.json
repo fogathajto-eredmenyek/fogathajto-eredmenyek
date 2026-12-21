@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-20T11:10:03.874Z",
+  "createdAt": "2026-12-21T09:18:28.382Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -406,6 +406,17 @@
   ],
   "relations": [],
   "scores": {
+    "0": {
+      "hits": [
+        "3",
+        "4"
+      ],
+      "time": "167,23",
+      "base": "173",
+      "other": "0",
+      "status": "Normál",
+      "total": "6.00 pont"
+    },
     "1": {
       "hits": [],
       "time": "174,55",
@@ -522,6 +533,17 @@
       }
     },
     "round2": {
+      "0": {
+        "hits": [
+          "3",
+          "4"
+        ],
+        "time": "167,23",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "6.00 pont"
+      },
       "1": {
         "hits": [],
         "time": "174,55",
@@ -652,12 +674,34 @@
         "status": "Normál",
         "total": "2.44 pont"
       }
+    },
+    {
+      "entrant": {
+        "no": "1",
+        "name": "Gyöngyösi Zsigmond",
+        "ig": "65878",
+        "club": "DHF SE Hajdúbösz.",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null
+      },
+      "score": {
+        "hits": [
+          "3",
+          "4"
+        ],
+        "time": "167,23",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "6.00 pont"
+      }
     }
   ],
   "online": {
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-20T11:10:07.023Z",
-  "publishedAt": "2026-12-20T11:10:07.023Z"
+  "updatedAt": "2026-12-21T09:18:30.026Z",
+  "publishedAt": "2026-12-21T09:18:30.026Z"
 }
