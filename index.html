@@ -327,12 +327,12 @@ footer {
 }
 
 /* A három „Hely” oszlop maradjon keskeny, a többi oszlop természetes szélességű. */
-.table-wrap.combined-wrap th:nth-child(8),
-.table-wrap.combined-wrap td:nth-child(8),
-.table-wrap.combined-wrap th:nth-child(11),
-.table-wrap.combined-wrap td:nth-child(11),
-.table-wrap.combined-wrap th:nth-child(14),
-.table-wrap.combined-wrap td:nth-child(14) {
+.table-wrap.combined-wrap th:nth-child(6),
+.table-wrap.combined-wrap td:nth-child(6),
+.table-wrap.combined-wrap th:nth-child(9),
+.table-wrap.combined-wrap td:nth-child(9),
+.table-wrap.combined-wrap th:nth-child(12),
+.table-wrap.combined-wrap td:nth-child(12) {
   width: 40px;
   min-width: 40px;
   padding-left: 4px;
@@ -388,7 +388,7 @@ footer {
 }
 
 /* Az első forduló „Hely” fejléc- és adatcellája – korábbi bevált javítás. */
-.table-wrap.combined-wrap .combined-subheader th:nth-of-type(3),
+.table-wrap.combined-wrap thead tr:nth-child(2) th:nth-child(3),
 .table-wrap.combined-wrap td.first-round-place {
   width: 35px !important;
   min-width: 35px !important;
@@ -1174,6 +1174,8 @@ function integratedResultStatus(score) {
   const raw = String(score?.status ?? score?.state ?? "").trim().toLocaleLowerCase("hu-HU");
   if (raw.includes("kiz") || raw.includes("disqual")) return "Kizárva";
   if (raw.includes("felad") || raw.includes("retir") || raw === "ret") return "Feladta";
+  if (raw.includes("visszalép") || raw.includes("visszalep") || raw.includes("withdraw") || raw === "wd") return "Visszalépett";
+  if (raw.includes("nem indult") || raw.includes("nemindult") || raw.includes("not started") || raw === "dns") return "Nem indult";
   return "";
 }
 
@@ -1184,18 +1186,201 @@ function integratedResultTime(score) {
   return /\s*s$/i.test(text) ? text : text + " s";
 }
 
+function integratedNumericValue(value) {
+  if (value === undefined || value === null) return Number.POSITIVE_INFINITY;
+  const match = String(value).trim().replace(/\s/g, "").match(/-?\d+(?:[.,]\d+)?/);
+  if (!match) return Number.POSITIVE_INFINITY;
+  const number = Number(match[0].replace(",", "."));
+  return Number.isFinite(number) ? number : Number.POSITIVE_INFINITY;
+}
+
+function integratedResultPenaltyValue(score) {
+  if (!score || typeof score !== "object") return Number.POSITIVE_INFINITY;
+  // Az integrált versenyadatban a tényleges hibapont a total mezőben van
+  // (például: "10.61 pont"), nem penalty/faults néven.
+  const value = score.penalty ?? score.faults ?? score.penaltyPoints ?? score.total;
+  return integratedNumericValue(value);
+}
+
 function integratedResultPenalty(score) {
   const status = integratedResultStatus(score);
   if (status) return status;
   const value = score && typeof score === "object"
-    ? (score.penalty ?? score.faults ?? score.penaltyPoints)
+    ? (score.penalty ?? score.faults ?? score.penaltyPoints ?? score.total)
     : null;
-  if (value === undefined || value === null || String(value).trim() === "") return "";
-  const text = String(value).trim();
-  return /\s*hp$/i.test(text) ? text : text + " hp";
+  const numeric = integratedNumericValue(value);
+  if (!Number.isFinite(numeric)) return "";
+  return numeric.toFixed(2).replace(".", ",") + " hp";
+}
+
+function integratedResultTimeValue(score) {
+  return integratedNumericValue(score && typeof score === "object" ? score.time : null);
+}
+
+function integratedPlaceValue(record, score) {
+  return record?.place ?? record?.rank ?? score?.place ?? score?.rank ?? score?.position ?? null;
+}
+
+function integratedPlaceSortValue(value) {
+  if (value === null || value === undefined || String(value).trim() === "") return Number.POSITIVE_INFINITY;
+  const match = String(value).trim().match(/-?\d+(?:[.,]\d+)?/);
+  return match ? Number(match[0].replace(",", ".")) : Number.POSITIVE_INFINITY;
+}
+
+function integratedCategoryHeading(category) {
+  const course = currentData.course?.byCategory?.[category] || {};
+  const details = [];
+  if (course.pace !== undefined && String(course.pace).trim() !== "") details.push("Iram: " + course.pace);
+  if (course.length !== undefined && String(course.length).trim() !== "") details.push("Pályahossz: " + course.length + " méter");
+  if (course.baseTime !== undefined && String(course.baseTime).trim() !== "") details.push("Alapidő: " + course.baseTime + " mp.");
+  return category + (details.length ? " | " + details.join(" | ") : "");
+}
+
+function integratedCombinedRoundEntry(entrantIndex, roundKey) {
+  const store = currentData.roundScores && currentData.roundScores[roundKey]
+    ? currentData.roundScores[roundKey] : {};
+  const score = store[String(entrantIndex)] ?? store[entrantIndex] ?? null;
+  if (!score || typeof score !== "object") return null;
+  return score;
+}
+
+function integratedCombinedPenalty(score) {
+  if (!score) return Number.POSITIVE_INFINITY;
+  return integratedNumericValue(score.penalty ?? score.faults ?? score.penaltyPoints ?? score.total);
+}
+
+function integratedCombinedTime(score) {
+  if (!score) return Number.POSITIVE_INFINITY;
+  return integratedNumericValue(score.time);
+}
+
+function integratedFormatCombinedTime(value) {
+  if (!Number.isFinite(value)) return "";
+  return value.toFixed(2).replace(".", ",") + " s";
+}
+
+function integratedFormatRoundTime(score) {
+  const value = integratedCombinedTime(score);
+  return integratedFormatCombinedTime(value);
+}
+
+function integratedFormatCombinedPenalty(value) {
+  if (!Number.isFinite(value)) return "";
+  return value.toFixed(2).replace(".", ",") + " hp";
+}
+
+function integratedCombinedRank(items, penaltyKey, timeKey, statusKey) {
+  const eligible = items.filter(item => !(item[statusKey] || "") && Number.isFinite(item[penaltyKey]) && Number.isFinite(item[timeKey]));
+  eligible.sort((a, b) => a[penaltyKey] - b[penaltyKey] || a[timeKey] - b[timeKey] || a.index - b.index);
+  let previousPenalty = null, previousTime = null, place = 0;
+  eligible.forEach((item, index) => {
+    if (item[penaltyKey] !== previousPenalty || item[timeKey] !== previousTime) place = index + 1;
+    item["_" + penaltyKey + "Place"] = place;
+    previousPenalty = item[penaltyKey];
+    previousTime = item[timeKey];
+  });
+}
+
+function renderIntegratedCombinedResults() {
+  const entrants = Array.isArray(currentData.entrants) ? currentData.entrants : [];
+  if (!entrants.length) {
+    resultsRoot.innerHTML = '<div class="empty">Ehhez a fülhöz még nincs közzétett összetett eredmény.</div>';
+    return;
+  }
+  const categories = Array.isArray(currentData.categoryOrder) && currentData.categoryOrder.length
+    ? currentData.categoryOrder
+    : [...new Set(entrants.map(e => String(e?.cat || "Egyéb").trim()))];
+  const byCategory = new Map();
+  categories.forEach(category => byCategory.set(category, []));
+  entrants.forEach((entrant, index) => {
+    if (!entrant || entrant.vk) return;
+    const category = String(entrant.cat || "Egyéb").trim() || "Egyéb";
+    if (!byCategory.has(category)) byCategory.set(category, []);
+    const first = integratedCombinedRoundEntry(index, "round1");
+    const second = integratedCombinedRoundEntry(index, "round2");
+
+    // Csak akkor jelenjen meg az összesítőben, ha mindkét fordulóhoz
+    // már rögzítettek eredményt vagy lezáró státuszt. A kizárás, feladás,
+    // visszalépés és nem indult státusz is lezárt fordulónak számít.
+    // Az érvényes eredmény megléte NEM feltétel.
+    if (!first || !second) return;
+
+    const status1 = integratedResultStatus(first);
+    const status2 = integratedResultStatus(second);
+    const p1 = integratedCombinedPenalty(first), t1 = integratedCombinedTime(first);
+    const p2 = integratedCombinedPenalty(second), t2 = integratedCombinedTime(second);
+    const valid1 = !!first && !status1 && Number.isFinite(p1) && Number.isFinite(t1);
+    const valid2 = !!second && !status2 && Number.isFinite(p2) && Number.isFinite(t2);
+    const hasBoth = valid1 && valid2;
+    // Minden normál nevező szerepel az összetett táblában akkor is,
+    // ha valamelyik fordulóban státusza van vagy még nincs eredménye.
+    // Összetett helyezést kizárólag két érvényesen teljesített forduló adhat.
+    const combinedStatus = status1 || status2 || (!hasBoth ? "Nincs teljes összetett eredmény" : "");
+    byCategory.get(category).push({index, entrant, first, second, status1, status2,
+      p1, t1, p2, t2, status: combinedStatus, hasBoth,
+      totalPenalty: hasBoth ? p1 + p2 : Number.POSITIVE_INFINITY,
+      totalTime: hasBoth ? t1 + t2 : Number.POSITIVE_INFINITY});
+  });
+
+  const completedCount = [...byCategory.values()].reduce((sum, items) => sum + items.filter(item => item.hasBoth).length, 0);
+  const entrantCount = [...byCategory.values()].reduce((sum, items) => sum + items.length, 0);
+  if (entrantCount === 0) {
+    resultsRoot.innerHTML = '<div class="empty">Ehhez a fülhöz még nincs közzétett összetett eredmény.</div>';
+    return;
+  }
+  const waitingMessage = completedCount === 0
+    ? '<div class="empty">Még nem állnak rendelkezésre két fordulós eredmények!</div>'
+    : '';
+
+  let html = '<div class="table-wrap combined-wrap"><table><thead>' +
+    '<tr><th rowspan="2">Hely</th><th rowspan="2" class="left">Versenyző neve</th>' +
+    '<th rowspan="2" class="left">Egyesülete</th>' +
+    '<th colspan="3">I. forduló eredménye</th><th colspan="3">II. forduló eredménye</th>' +
+    '<th colspan="3">Összetett eredmény</th></tr><tr>' +
+    '<th>Idő</th><th>Hibapont</th><th>Hely</th>' +
+    '<th>Idő</th><th>Hibapont</th><th>Hely</th>' +
+    '<th>Idő</th><th>Hibapont</th><th>Hely</th></tr></thead><tbody>';
+
+  categories.forEach(category => {
+    const items = byCategory.get(category) || [];
+    if (!items.length) return;
+    integratedCombinedRank(items, "p1", "t1", "status1");
+    integratedCombinedRank(items, "p2", "t2", "status2");
+    integratedCombinedRank(items, "totalPenalty", "totalTime", "status");
+    html += '<tr class="category-row"><td colspan="12">' + esc(integratedCategoryHeading(category)) + '</td></tr>';
+    items.sort((a, b) => {
+      const aRank = a.hasBoth ? a.totalPenalty : Number.POSITIVE_INFINITY;
+      const bRank = b.hasBoth ? b.totalPenalty : Number.POSITIVE_INFINITY;
+      return aRank - bRank || a.totalTime - b.totalTime || a.index - b.index;
+    });
+    items.forEach(item => {
+      const combinedStatus = item.status || "";
+      const firstPenalty = item.status1 ? item.status1 : (Number.isFinite(item.p1) ? integratedFormatCombinedPenalty(item.p1) : "");
+      const secondPenalty = item.status2 ? item.status2 : (Number.isFinite(item.p2) ? integratedFormatCombinedPenalty(item.p2) : "");
+      const overallPenalty = combinedStatus ? combinedStatus : integratedFormatCombinedPenalty(item.totalPenalty);
+      const firstPlace = item.status1 || !Number.isFinite(item.p1) || !Number.isFinite(item.t1) ? "" : (item._p1Place || "");
+      const secondPlace = item.status2 || !Number.isFinite(item.p2) || !Number.isFinite(item.t2) ? "" : (item._p2Place || "");
+      const overallPlace = combinedStatus ? "" : (item._totalPenaltyPlace || "");
+      html += '<tr><td>' + esc(overallPlace) + '</td>' +
+        '<td class="left">' + esc(item.entrant.name || "") + '</td>' +
+        '<td class="left">' + esc(item.entrant.club || "") + '</td>' +
+        '<td>' + esc(item.status1 ? '' : integratedFormatRoundTime(item.first)) + '</td>' +
+        '<td>' + esc(firstPenalty) + '</td><td class="first-round-place">' + esc(firstPlace) + '</td>' +
+        '<td>' + esc(item.status2 ? '' : integratedFormatRoundTime(item.second)) + '</td>' +
+        '<td>' + esc(secondPenalty) + '</td><td>' + esc(secondPlace) + '</td>' +
+        '<td>' + esc(combinedStatus ? "" : integratedFormatCombinedTime(item.totalTime)) + '</td>' +
+        '<td>' + esc(overallPenalty) + '</td><td>' + esc(overallPlace) + '</td></tr>';
+    });
+  });
+  html += '</tbody></table></div>';
+  resultsRoot.innerHTML = waitingMessage + html;
 }
 
 function renderIntegratedCompetition() {
+  if (active === "osszetett") {
+    renderIntegratedCombinedResults();
+    return;
+  }
   if (active === "startlista1" || active === "startlista2") {
     const roundKey = active === "startlista1" ? "round1" : "round2";
     const order = integratedOrder(roundKey);
@@ -1302,14 +1487,22 @@ function renderIntegratedCompetition() {
     return;
   }
 
-  // Az eredményeket kategóriánként csoportosítjuk; a kategória csak
-  // szekciófejlécként jelenik meg, nem ismétlődik minden versenyzőnél.
+  // Az eredményeket kategóriánként csoportosítjuk, majd a programban
+  // rögzített helyezés szerint növekvő sorrendbe rendezzük.
   const categoryGroups = new Map();
   records.forEach((record, index) => {
     const entrant = record.entrant || record.competitor || {};
     const category = String(entrant.cat ?? "").trim() || "Egyéb";
+    const score = record.score ?? record;
     if (!categoryGroups.has(category)) categoryGroups.set(category, []);
-    categoryGroups.get(category).push({ record, entrant, score: record.score ?? record, index });
+    categoryGroups.get(category).push({ record, entrant, score, index });
+  });
+
+  const configuredOrder = Array.isArray(currentData.categoryOrder) ? currentData.categoryOrder : [];
+  const categories = [...categoryGroups.keys()].sort((a, b) => {
+    const ai = configuredOrder.indexOf(a), bi = configuredOrder.indexOf(b);
+    if (ai >= 0 || bi >= 0) return (ai < 0 ? 9999 : ai) - (bi < 0 ? 9999 : bi);
+    return a.localeCompare(b, "hu");
   });
 
   let html = '<div class="table-wrap"><table><thead><tr>' +
@@ -1317,11 +1510,40 @@ function renderIntegratedCompetition() {
     '<th class="left">Egyesülete</th><th>Idő</th><th>HP</th>' +
     '</tr></thead><tbody>';
 
-  categoryGroups.forEach((items, category) => {
-    html += '<tr class="result-category-header"><th colspan="5" class="left">' +
-      esc(category) + '</th></tr>';
-    items.forEach(({ record, entrant, score, index }) => {
-      html += '<tr><td>' + esc(record.place ?? record.rank ?? score?.place ?? score?.rank ?? (index + 1)) + '</td>' +
+  categories.forEach(category => {
+    const items = categoryGroups.get(category);
+    items.sort((a, b) => {
+      const statusA = integratedResultStatus(a.score);
+      const statusB = integratedResultStatus(b.score);
+      // A normál eredmények mindig a státuszos versenyzők előtt állnak.
+      if (Boolean(statusA) !== Boolean(statusB)) return statusA ? 1 : -1;
+      if (statusA && statusB) return a.index - b.index;
+      // Elsődleges szempont a hibapont, holtversenynél a jobb (kisebb) idő.
+      const penaltyDiff = integratedResultPenaltyValue(a.score) - integratedResultPenaltyValue(b.score);
+      if (Number.isFinite(penaltyDiff) && penaltyDiff !== 0) return penaltyDiff;
+      const timeDiff = integratedResultTimeValue(a.score) - integratedResultTimeValue(b.score);
+      if (Number.isFinite(timeDiff) && timeDiff !== 0) return timeDiff;
+      return a.index - b.index;
+    });
+    html += '<tr class="category-row"><td colspan="5">' +
+      esc(integratedCategoryHeading(category)) + '</td></tr>';
+    let previousPenalty = null;
+    let previousTime = null;
+    let currentPlace = 0;
+    let validCount = 0;
+    items.forEach(({ record, entrant, score }, itemIndex) => {
+      const status = integratedResultStatus(score);
+      let place = "";
+      if (!status) {
+        const penalty = integratedResultPenaltyValue(score);
+        const time = integratedResultTimeValue(score);
+        validCount++;
+        if (penalty !== previousPenalty || time !== previousTime) currentPlace = validCount;
+        place = currentPlace;
+        previousPenalty = penalty;
+        previousTime = time;
+      }
+      html += '<tr><td>' + esc(place) + '</td>' +
         '<td class="left">' + esc(entrant.name ?? "") + '</td>' +
         '<td class="left">' + esc(entrant.club ?? "") + '</td>' +
         '<td>' + esc(integratedResultTime(score)) + '</td>' +
@@ -1575,40 +1797,12 @@ function render() {
         String(row[2] ?? "").trim() === "Nr."
       ) return;
 
-      /* VERSENYZŐI SOR ELLENŐRZÉSE
-         Az összesítő alapja az I. forduló startlistája: minden ott szereplő,
-         nem versenyen kívüli induló jogosult az összesítőre. A megjelenítés
-         azonban csak akkor történik meg, ha MINDKÉT forduló le van zárva.
-         A lezárás nem azonos az érvényes eredménnyel: a kizárás, feladás,
-         visszalépés és a nem indult státusz is lezárt fordulónak számít.
-
-         Az oszlopok a kétfordulós Excel-exportban:
-         I. forduló: 7=Idő, 8=Hibapont/státusz, 9=Hely
-         II. forduló: 10=Idő, 11=Hibapont/státusz, 12=Hely
-      */
+      /* VERSENYZŐI SOR ELLENŐRZÉSE */
 
       const nr = String(row[2] ?? "").trim();
       const name = String(row[5] ?? "").trim();
 
       if (!/^\d+$/.test(nr) || name === "") return;
-
-      // VK induló nem kerülhet be az összetett eredménybe.
-      const isOutOfCompetition = row.some(value =>
-        /^(?:VK|\(VK\)|VERSENYEN KÍVÜLI)$/i.test(String(value ?? "").trim())
-      );
-      if (isOutOfCompetition) return;
-
-      // Bármelyik fordulómező kitöltése jelzi, hogy az adott fordulóban
-      // eredményt vagy státuszt rögzítettek. Mindkét fordulónak lezártnak
-      // kell lennie; két érvényes eredmény nem feltétel.
-      const round1Completed = [7, 8, 9].some(index =>
-        String(row[index] ?? "").trim() !== ""
-      );
-      const round2Completed = [10, 11, 12].some(index =>
-        String(row[index] ?? "").trim() !== ""
-      );
-
-      if (!round1Completed || !round2Completed) return;
 
       html += "<tr>";
       html += createCells(row, selectedColumns);
