@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-22T07:01:55.131Z",
+  "createdAt": "2026-12-22T07:02:11.904Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -432,6 +432,16 @@
       "other": "0",
       "status": "Normál",
       "total": "2.44 pont"
+    },
+    "4": {
+      "hits": [
+        "6"
+      ],
+      "time": "184,55",
+      "base": "173",
+      "other": "0",
+      "status": "Normál",
+      "total": "8.78 pont"
     }
   },
   "roundScores": {
@@ -553,6 +563,16 @@
         "other": "0",
         "status": "Normál",
         "total": "2.44 pont"
+      },
+      "4": {
+        "hits": [
+          "6"
+        ],
+        "time": "184,55",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "8.78 pont"
       }
     },
     "tie": {}
@@ -690,12 +710,33 @@
         "status": "Normál",
         "total": "6.00 pont"
       }
+    },
+    {
+      "entrant": {
+        "no": "5",
+        "name": "Tóth Izabella",
+        "ig": "56188",
+        "club": "Hajdúsági Hagyományőrző Lovas Klub",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null
+      },
+      "score": {
+        "hits": [
+          "6"
+        ],
+        "time": "184,55",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "8.78 pont"
+      }
     }
   ],
   "online": {
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-22T07:01:55.345Z",
-  "publishedAt": "2026-12-22T07:01:55.345Z"
+  "updatedAt": "2026-12-22T07:02:12.111Z",
+  "publishedAt": "2026-12-22T07:02:12.111Z"
 }
