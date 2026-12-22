@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-22T08:34:53.525Z",
+  "createdAt": "2026-12-22T08:36:23.047Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -328,6 +328,51 @@
   ],
   "startingOrder": [
     {
+      "no": "4",
+      "name": "Péter Boglárka",
+      "ig": "63354",
+      "club": "DHF SE Hajdúbösz.",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false,
+      "trackWidth": null
+    },
+    {
+      "no": "2",
+      "name": "Lakatos Raymond",
+      "ig": "K20538",
+      "club": "ROU",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false,
+      "trackWidth": null
+    },
+    {
+      "no": "1",
+      "name": "Gyöngyösi Zsigmond",
+      "ig": "65878",
+      "club": "DHF SE Hajdúbösz.",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false,
+      "trackWidth": null
+    },
+    {
+      "no": "5",
+      "name": "Tóth Izabella",
+      "ig": "56188",
+      "club": "Hajdúsági Hagyományőrző Lovas Klub",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false,
+      "trackWidth": null
+    },
+    {
+      "no": "8",
+      "name": "Gáti Csende",
+      "ig": "60624",
+      "club": "Hajdúszováti Lovasbarátok E",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false,
+      "trackWidth": null
+    },
+    {
       "no": "3",
       "name": "Kádár Ádám",
       "ig": "65283",
@@ -378,33 +423,74 @@
   ],
   "relations": [],
   "scores": {
+    "0": {
+      "hits": [
+        "3",
+        "4"
+      ],
+      "time": "167,23",
+      "base": "173",
+      "other": "0",
+      "status": "Normál",
+      "total": "6.00 pont"
+    },
+    "1": {
+      "hits": [],
+      "time": "174,55",
+      "base": "173",
+      "other": "0",
+      "status": "Normál",
+      "total": "0.78 pont"
+    },
     "2": {
       "hits": [],
-      "time": "132,55",
-      "base": "144",
+      "time": "172,87",
+      "base": "173",
       "other": "0",
       "status": "Normál",
       "total": "0.00 pont"
     },
-    "5": {
+    "3": {
+      "hits": [],
+      "time": "177,88",
+      "base": "173",
+      "other": "0",
+      "status": "Normál",
+      "total": "2.44 pont"
+    },
+    "4": {
       "hits": [
         "6"
       ],
-      "time": "125,85",
-      "base": "144",
+      "time": "184,55",
+      "base": "173",
       "other": "0",
       "status": "Normál",
-      "total": "3.00 pont"
+      "total": "8.78 pont"
+    },
+    "5": {
+      "hits": [],
+      "time": "166,58",
+      "base": "173",
+      "other": "0",
+      "status": "Normál",
+      "total": "0.00 pont"
     },
     "6": {
-      "hits": [
-        "5"
-      ],
-      "time": "",
-      "base": "144",
+      "hits": [],
+      "time": "172,65",
+      "base": "173",
       "other": "0",
-      "status": "Kizárt",
-      "total": "Kizárt"
+      "status": "Normál",
+      "total": "0.00 pont"
+    },
+    "7": {
+      "hits": [],
+      "time": "170,84",
+      "base": "173",
+      "other": "0",
+      "status": "Normál",
+      "total": "0.00 pont"
     }
   },
   "roundScores": {
@@ -681,25 +767,6 @@
   "results": [
     {
       "entrant": {
-        "no": "3",
-        "name": "Kádár Ádám",
-        "ig": "65283",
-        "club": "Hajdúszováti Lovasbarátok E",
-        "cat": "Póni kettesfogat CAN-C (P2)",
-        "vk": false,
-        "trackWidth": null
-      },
-      "score": {
-        "hits": [],
-        "time": "132,55",
-        "base": "144",
-        "other": "0",
-        "status": "Normál",
-        "total": "0.00 pont"
-      }
-    },
-    {
-      "entrant": {
         "no": "6",
         "name": "Dobó Imre",
         "ig": "47058",
@@ -709,14 +776,31 @@
         "trackWidth": null
       },
       "score": {
-        "hits": [
-          "6"
-        ],
-        "time": "125,85",
-        "base": "144",
+        "hits": [],
+        "time": "166,58",
+        "base": "173",
         "other": "0",
         "status": "Normál",
-        "total": "3.00 pont"
+        "total": "0.00 pont"
+      }
+    },
+    {
+      "entrant": {
+        "no": "8",
+        "name": "Gáti Csende",
+        "ig": "60624",
+        "club": "Hajdúszováti Lovasbarátok E",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null
+      },
+      "score": {
+        "hits": [],
+        "time": "170,84",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "0.00 pont"
       }
     },
     {
@@ -730,18 +814,116 @@
         "trackWidth": null
       },
       "score": {
-        "hits": [
-          "5"
-        ],
-        "time": "",
-        "base": "144",
+        "hits": [],
+        "time": "172,65",
+        "base": "173",
         "other": "0",
-        "status": "Kizárt",
-        "total": "Kizárt"
+        "status": "Normál",
+        "total": "0.00 pont"
+      }
+    },
+    {
+      "entrant": {
+        "no": "3",
+        "name": "Kádár Ádám",
+        "ig": "65283",
+        "club": "Hajdúszováti Lovasbarátok E",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null
+      },
+      "score": {
+        "hits": [],
+        "time": "172,87",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "0.00 pont"
+      }
+    },
+    {
+      "entrant": {
+        "no": "2",
+        "name": "Lakatos Raymond",
+        "ig": "K20538",
+        "club": "ROU",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null
+      },
+      "score": {
+        "hits": [],
+        "time": "174,55",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "0.78 pont"
+      }
+    },
+    {
+      "entrant": {
+        "no": "4",
+        "name": "Péter Boglárka",
+        "ig": "63354",
+        "club": "DHF SE Hajdúbösz.",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null
+      },
+      "score": {
+        "hits": [],
+        "time": "177,88",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "2.44 pont"
+      }
+    },
+    {
+      "entrant": {
+        "no": "1",
+        "name": "Gyöngyösi Zsigmond",
+        "ig": "65878",
+        "club": "DHF SE Hajdúbösz.",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null
+      },
+      "score": {
+        "hits": [
+          "3",
+          "4"
+        ],
+        "time": "167,23",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "6.00 pont"
+      }
+    },
+    {
+      "entrant": {
+        "no": "5",
+        "name": "Tóth Izabella",
+        "ig": "56188",
+        "club": "Hajdúsági Hagyományőrző Lovas Klub",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null
+      },
+      "score": {
+        "hits": [
+          "6"
+        ],
+        "time": "184,55",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "8.78 pont"
       }
     }
   ],
-  "selectedResultStage": "tie",
+  "selectedResultStage": "round2",
   "onlineFinalResults": {
     "source": "program-eredmeny-osszevetes-vegeredmeny",
     "categories": [
@@ -980,6 +1162,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-22T08:34:53.781Z",
-  "publishedAt": "2026-12-22T08:34:53.781Z"
+  "updatedAt": "2026-12-22T08:36:23.354Z",
+  "publishedAt": "2026-12-22T08:36:23.354Z"
 }
