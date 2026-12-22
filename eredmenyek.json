@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-22T08:52:08.130Z",
+  "createdAt": "2026-12-22T09:09:00.138Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -586,6 +586,63 @@
       "inStartlist": true,
       "startlistExisting": true,
       "enteredAt": "2026-12-19T11:10:01.844Z"
+    },
+    {
+      "driverId": "646fba49-046e-4903-9a3e-67502003405a",
+      "name": "Nagy Sándor",
+      "identity_number": "48799",
+      "club": "Pocsaji Lovasbarátok SE",
+      "category_text": "C",
+      "assistant_driver": "Boros Boróka Anna",
+      "track_width": "140",
+      "vk": false,
+      "flags": {
+        "pony_single": false,
+        "pony_pair": false,
+        "pony_four": false,
+        "single": false,
+        "pair": true,
+        "four": false
+      },
+      "horses": [
+        {
+          "name": "Frappáns",
+          "passport_number": "",
+          "birth_year": "2016",
+          "color": "Sárga",
+          "breed": "Magyar félvér",
+          "sex": "Herélt"
+        },
+        {
+          "name": "Foltos",
+          "passport_number": "",
+          "birth_year": "2017",
+          "color": "Sárga",
+          "breed": "Magyar félvér",
+          "sex": "Herélt"
+        }
+      ],
+      "cart_type": "Gavallér",
+      "cart_manufacturer": "Danka Gyula",
+      "harness_type": "KMDH sallangos",
+      "harness_manufacturer": "Nagy Zsolt",
+      "owner": "Nagy család",
+      "sponsor": "Boros Család, Gaál Gyula",
+      "entryKey": "[\"name:nagy sándor|ig:48799|club:pocsaji lovasbarátok se\",[\"kettesfogat can-c (h2)\"],\"name:foltos|name:frappáns\"]",
+      "formStatus": "printed",
+      "arrived": true,
+      "inStartlist": true,
+      "enteredAt": "2026-12-22T09:08:17.299Z",
+      "competitionCategories": [
+        "Kettesfogat CAN-C (H2)"
+      ],
+      "categoryError": "",
+      "startlistExisting": false,
+      "startlistNo": "28",
+      "startlistCategories": [
+        "Kettesfogat CAN-C (H2)"
+      ],
+      "rosterError": ""
     }
   ],
   "categoryOrder": [
@@ -1393,6 +1450,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-22T08:52:08.417Z",
-  "publishedAt": "2026-12-22T08:52:08.417Z"
+  "updatedAt": "2026-12-22T09:09:01.863Z",
+  "publishedAt": "2026-12-22T09:09:01.863Z"
 }
