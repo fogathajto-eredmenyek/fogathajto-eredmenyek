@@ -1584,7 +1584,8 @@ function renderIntegratedCompetition() {
     const approvedRounds = schedule.roundStartlistApproved || {};
     const plannedRound2 = roundKey === "round2" && approvedRounds.round2 !== true;
     const plannedTie = roundKey === "tie" && approvedRounds.tie !== true;
-    const startText = (plannedRound2 || plannedTie) ? "" : String(startTimes[roundKey] || "").trim();
+    // Az összevetés startlistáján már nincs becsült startidő.
+    const startText = (roundKey === "tie" || plannedRound2 || plannedTie) ? "" : String(startTimes[roundKey] || "").trim();
     const startMatch = startText.match(/^(\d{1,2}):(\d{2})(?::(\d{2}))?$/);
     const startSeconds = startMatch
       ? Number(startMatch[1]) * 3600 + Number(startMatch[2]) * 60 + Number(startMatch[3] || 0)
@@ -1618,18 +1619,19 @@ function renderIntegratedCompetition() {
       (plannedTie ? '<div class="notice"><strong>Összevetés startlista</strong></div>' : '') +
       '<div class="table-wrap startlist-wrap"><table><thead><tr>' +
       '<th>Sorrend</th><th>Rajtszám</th><th class="left">Versenyző neve</th>' +
-      '<th class="left">Egyesülete</th><th>Kategória</th><th class="estimated-start">Becsült<br>start</th>' +
+      '<th class="left">Egyesülete</th><th>Kategória</th>' +
+      (roundKey === "tie" ? "" : '<th class="estimated-start">Becsült<br>start</th>') +
       '</tr></thead><tbody>';
 
     order.forEach((entrant, index) => {
-      const estimated = startSeconds === null ? "" : formatStart(startSeconds + Math.ceil(elapsedSeconds / 60) * 60);
+      const estimated = roundKey === "tie" || startSeconds === null ? "" : formatStart(startSeconds + Math.ceil(elapsedSeconds / 60) * 60);
       html += '<tr><td>' + (index + 1) + '</td>' +
         '<td>' + esc(entrant.no ?? "") + '</td>' +
         '<td class="left">' + esc(entrant.name ?? "") + '</td>' +
         '<td class="left">' + esc(entrant.club ?? "") +
         (entrant.vk ? ' <strong>(VK)</strong>' : '') + '</td>' +
         '<td>' + esc(entrant.cat ?? "") + '</td>' +
-        '<td class="estimated-start">' + (estimated ? '<strong>' + esc(estimated) + '</strong>' : '') + '</td></tr>';
+        (roundKey === "tie" ? "" : '<td class="estimated-start">' + (estimated ? '<strong>' + esc(estimated) + '</strong>' : '') + '</td>') + '</tr>';
 
       // A helyi startlistában rögzített szünet külön sorban is jelenjen meg
       // az online listában, pontosan az előírt induló után.
@@ -1638,7 +1640,7 @@ function renderIntegratedCompetition() {
       );
       breaksHere.forEach(item => {
         const reason = String(item.reason || '').trim();
-        html += '<tr class="startlist-break-row"><td colspan="6"><strong>SZÜNET – ' +
+        html += '<tr class="startlist-break-row"><td colspan="' + (roundKey === "tie" ? '5' : '6') + '"><strong>SZÜNET – ' +
           esc(item.minutes) + ' perc</strong>' + (reason ? ' · ' + esc(reason) : '') +
           '</td></tr>';
       });
