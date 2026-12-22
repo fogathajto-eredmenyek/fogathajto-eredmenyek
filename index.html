@@ -154,6 +154,17 @@ select:focus-visible {
   position: relative;
 }
 
+/* A helyi program Összevetés / Végeredmény nézetének online megfelelője. */
+.final-wrap:has(.program-final-table) { overflow-x: hidden; }
+.program-final-table { table-layout: fixed; min-width: 0; width: 100%; font-size: 12px; }
+.program-final-table th, .program-final-table td { white-space: nowrap; padding: 7px 4px; }
+.program-final-table .left { text-align: left; }
+@media (max-width: 760px) {
+  .final-wrap:has(.program-final-table) { overflow-x: auto; }
+  .program-final-table { min-width: 900px; }
+}
+
+
 table {
   border-collapse: collapse;
   width: 100%;
@@ -794,7 +805,7 @@ function renderTabs() {
       ? currentData.roundScores.tie : {};
     const hasTie = tieOrder.length > 0 || Object.keys(tieScores).length > 0;
     const visibleSheets = hasTie
-      ? baseSheets.slice(0, 3).concat(optionalSheets)
+      ? baseSheets.concat(optionalSheets)
       : baseSheets;
     if (!visibleSheets.some(sheet => sheet.key === active)) active = visibleSheets[0].key;
     visibleSheets.forEach(sheet => {
@@ -831,7 +842,7 @@ function renderTabs() {
   }
   const hasTie = currentData.vanOsszevetes === true;
   const visibleSheets = hasTie
-    ? baseSheets.slice(0, 3).concat(optionalSheets)
+    ? baseSheets.concat(optionalSheets)
     : baseSheets;
 
   tabs.innerHTML = "";
@@ -1439,7 +1450,54 @@ function renderIntegratedCombinedResults() {
   resultsRoot.innerHTML = waitingMessage + html;
 }
 
+
+function renderIntegratedFinalResultsFromProgram() {
+  const view = currentData.onlineFinalResults;
+  if (!view || !Array.isArray(view.categories)) return false;
+  const categories = view.categories;
+  if (!categories.length) {
+    resultsRoot.innerHTML = '<div class="empty">A végeredmény még nem áll rendelkezésre.</div>';
+    return true;
+  }
+  const scoreTime = score => {
+    if (!score || score.status !== "Normál" || score.time === null || score.time === undefined || String(score.time).trim() === "") return "";
+    const value = integratedNumericValue(score.time);
+    return Number.isFinite(value) ? integratedFormatCombinedTime(value) : String(score.time) + " s";
+  };
+  const scoreHp = score => {
+    if (!score) return "";
+    if (score.status !== "Normál") return String(score.status || "");
+    const value = integratedNumericValue(score.total);
+    return Number.isFinite(value) ? integratedFormatCombinedPenalty(value) : String(score.total ?? "");
+  };
+  let html = '<div class="table-wrap final-wrap"><table class="program-final-table"><colgroup>' +
+    '<col style="width:4%"><col style="width:14%"><col style="width:18%">' +
+    '<col style="width:6.4%"><col style="width:6.4%"><col style="width:6.4%"><col style="width:6.4%">' +
+    '<col style="width:6.4%"><col style="width:6.4%"><col style="width:6.4%">' +
+    '<col style="width:6.4%"><col style="width:6.4%"><col style="width:6.4%"></colgroup><thead>' +
+    '<tr><th rowspan="2">Hely</th><th rowspan="2" class="left">Versenyző neve</th><th rowspan="2" class="left">Egyesülete</th>' +
+    '<th colspan="2">I. forduló</th><th colspan="2">II. forduló</th><th colspan="3">I.+II. eredmény</th><th colspan="3">Összevetés</th></tr>' +
+    '<tr><th>Idő</th><th>Hibapont</th><th>Idő</th><th>Hibapont</th><th>Idő</th><th>Hibapont</th><th>Hely</th><th>Idő</th><th>Hibapont</th><th>Végső hely</th></tr></thead><tbody>';
+  categories.forEach(category => {
+    const rows = Array.isArray(category.rows) ? category.rows : [];
+    html += '<tr class="category-row"><td colspan="13">' + esc(category.category || "") + '</td></tr>';
+    rows.forEach(row => {
+      const combined = row.combined || null;
+      html += '<tr><td>' + esc(row.overallPlace ?? "—") + '</td>' +
+        '<td class="left">' + esc(row.name || "") + '</td><td class="left">' + esc(row.club || "") + '</td>' +
+        '<td>' + esc(scoreTime(row.round1)) + '</td><td>' + esc(scoreHp(row.round1)) + '</td>' +
+        '<td>' + esc(scoreTime(row.round2)) + '</td><td>' + esc(scoreHp(row.round2)) + '</td>' +
+        '<td>' + esc(scoreTime(combined)) + '</td><td>' + esc(scoreHp(combined)) + '</td><td>' + esc(row.combinedPlace ?? "—") + '</td>' +
+        '<td>' + esc(scoreTime(row.tie)) + '</td><td>' + esc(scoreHp(row.tie)) + '</td><td>' + esc(row.finalPlace ?? "—") + '</td></tr>';
+    });
+  });
+  html += '</tbody></table></div>';
+  resultsRoot.innerHTML = html;
+  return true;
+}
+
 function renderIntegratedFinalResults() {
+  if (renderIntegratedFinalResultsFromProgram()) return;
   const entrants = Array.isArray(currentData.entrants) ? currentData.entrants : [];
   const round1 = currentData.roundScores?.round1 || {};
   const round2 = currentData.roundScores?.round2 || {};
