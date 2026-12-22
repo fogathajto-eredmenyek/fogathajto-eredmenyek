@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-22T09:09:00.138Z",
+  "createdAt": "2026-12-22T09:14:05.869Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -315,32 +315,23 @@
       "cat": "Kettesfogat CAN-C (H2)",
       "vk": false,
       "trackWidth": null
-    },
-    {
-      "no": "27",
-      "name": "Domokos Sándor",
-      "ig": "47054",
-      "club": "Pocsaji Lovasbarátok SE",
-      "cat": "Kettesfogat CAN-C (H2)",
-      "vk": false,
-      "trackWidth": null
     }
   ],
   "startingOrder": [
     {
-      "no": "5",
-      "name": "Tóth Izabella",
-      "ig": "56188",
-      "club": "Hajdúsági Hagyományőrző Lovas Klub",
+      "no": "1",
+      "name": "Gyöngyösi Zsigmond",
+      "ig": "65878",
+      "club": "DHF SE Hajdúbösz.",
       "cat": "Póni kettesfogat CAN-C (P2)",
       "vk": false,
       "trackWidth": null
     },
     {
-      "no": "8",
-      "name": "Gáti Csende",
-      "ig": "60624",
-      "club": "Hajdúszováti Lovasbarátok E",
+      "no": "2",
+      "name": "Lakatos Raymond",
+      "ig": "K20538",
+      "club": "ROU",
       "cat": "Póni kettesfogat CAN-C (P2)",
       "vk": false,
       "trackWidth": null
@@ -364,10 +355,10 @@
       "trackWidth": null
     },
     {
-      "no": "2",
-      "name": "Lakatos Raymond",
-      "ig": "K20538",
-      "club": "ROU",
+      "no": "5",
+      "name": "Tóth Izabella",
+      "ig": "56188",
+      "club": "Hajdúsági Hagyományőrző Lovas Klub",
       "cat": "Póni kettesfogat CAN-C (P2)",
       "vk": false,
       "trackWidth": null
@@ -391,10 +382,10 @@
       "trackWidth": null
     },
     {
-      "no": "1",
-      "name": "Gyöngyösi Zsigmond",
-      "ig": "65878",
-      "club": "DHF SE Hajdúbösz.",
+      "no": "8",
+      "name": "Gáti Csende",
+      "ig": "60624",
+      "club": "Hajdúszováti Lovasbarátok E",
       "cat": "Póni kettesfogat CAN-C (P2)",
       "vk": false,
       "trackWidth": null
@@ -557,15 +548,6 @@
       "name": "Dudits Irma Luca",
       "ig": "52463",
       "club": "Carmen Lovas SE",
-      "cat": "Kettesfogat CAN-C (H2)",
-      "vk": false,
-      "trackWidth": null
-    },
-    {
-      "no": "27",
-      "name": "Domokos Sándor",
-      "ig": "47054",
-      "club": "Pocsaji Lovasbarátok SE",
       "cat": "Kettesfogat CAN-C (H2)",
       "vk": false,
       "trackWidth": null
@@ -937,14 +919,14 @@
   },
   "roundOrders": {
     "round1": [
-      4,
-      7,
+      0,
+      1,
       2,
       3,
-      1,
+      4,
       5,
       6,
-      0,
+      7,
       8,
       9,
       10,
@@ -962,8 +944,7 @@
       22,
       23,
       24,
-      25,
-      26
+      25
     ],
     "round2": [
       3,
@@ -1450,6 +1431,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-22T09:09:01.863Z",
-  "publishedAt": "2026-12-22T09:09:01.863Z"
+  "updatedAt": "2026-12-22T09:14:06.179Z",
+  "publishedAt": "2026-12-22T09:14:06.179Z"
 }
