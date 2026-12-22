@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-22T07:01:04.616Z",
+  "createdAt": "2026-12-22T07:01:43.985Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -629,26 +629,20 @@
       "total": "9.00 pont"
     },
     "5": {
-      "hits": [
-        "6",
-        "13"
-      ],
+      "hits": [],
       "time": "166,23",
       "base": "173",
       "other": "0",
       "status": "Normál",
-      "total": "6.00 pont"
+      "total": "0.00 pont"
     },
     "6": {
-      "hits": [
-        "6",
-        "8"
-      ],
+      "hits": [],
       "time": "156,58",
       "base": "173",
       "other": "0",
       "status": "Normál",
-      "total": "6.00 pont"
+      "total": "0.00 pont"
     },
     "7": {
       "hits": [
@@ -727,26 +721,20 @@
         "total": "9.00 pont"
       },
       "5": {
-        "hits": [
-          "6",
-          "13"
-        ],
+        "hits": [],
         "time": "166,23",
         "base": "173",
         "other": "0",
         "status": "Normál",
-        "total": "6.00 pont"
+        "total": "0.00 pont"
       },
       "6": {
-        "hits": [
-          "6",
-          "8"
-        ],
+        "hits": [],
         "time": "156,58",
         "base": "173",
         "other": "0",
         "status": "Normál",
-        "total": "6.00 pont"
+        "total": "0.00 pont"
       },
       "7": {
         "hits": [
@@ -838,9 +826,9 @@
       0,
       4,
       7,
+      2,
       5,
-      6,
-      2
+      6
     ],
     "tie": []
   },
@@ -887,6 +875,44 @@
   "results": [
     {
       "entrant": {
+        "no": "7",
+        "name": "Páska Nensi",
+        "ig": "60315",
+        "club": "Hajdúszováti Lovasbarátok E",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null
+      },
+      "score": {
+        "hits": [],
+        "time": "156,58",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "0.00 pont"
+      }
+    },
+    {
+      "entrant": {
+        "no": "6",
+        "name": "Dobó Imre",
+        "ig": "47058",
+        "club": "DHF SE Hajdúbösz.",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null
+      },
+      "score": {
+        "hits": [],
+        "time": "166,23",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "0.00 pont"
+      }
+    },
+    {
+      "entrant": {
         "no": "3",
         "name": "Kádár Ádám",
         "ig": "65283",
@@ -902,50 +928,6 @@
         "other": "0",
         "status": "Normál",
         "total": "0.00 pont"
-      }
-    },
-    {
-      "entrant": {
-        "no": "7",
-        "name": "Páska Nensi",
-        "ig": "60315",
-        "club": "Hajdúszováti Lovasbarátok E",
-        "cat": "Póni kettesfogat CAN-C (P2)",
-        "vk": false,
-        "trackWidth": null
-      },
-      "score": {
-        "hits": [
-          "6",
-          "8"
-        ],
-        "time": "156,58",
-        "base": "173",
-        "other": "0",
-        "status": "Normál",
-        "total": "6.00 pont"
-      }
-    },
-    {
-      "entrant": {
-        "no": "6",
-        "name": "Dobó Imre",
-        "ig": "47058",
-        "club": "DHF SE Hajdúbösz.",
-        "cat": "Póni kettesfogat CAN-C (P2)",
-        "vk": false,
-        "trackWidth": null
-      },
-      "score": {
-        "hits": [
-          "6",
-          "13"
-        ],
-        "time": "166,23",
-        "base": "173",
-        "other": "0",
-        "status": "Normál",
-        "total": "6.00 pont"
       }
     },
     {
@@ -1084,6 +1066,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-22T07:01:04.866Z",
-  "publishedAt": "2026-12-22T07:01:04.866Z"
+  "updatedAt": "2026-12-22T07:01:44.282Z",
+  "publishedAt": "2026-12-22T07:01:44.282Z"
 }
