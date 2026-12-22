@@ -399,15 +399,19 @@ footer {
   position: static !important;
 }
 
-/* Az első forduló „Hely” fejléc- és adatcellája – korábbi bevált javítás. */
-.table-wrap.combined-wrap thead tr:nth-child(2) th:nth-child(3),
-.table-wrap.combined-wrap td.first-round-place {
-  width: 35px !important;
-  min-width: 35px !important;
-  max-width: 35px !important;
+/* A három eredménycsoport azonos oszlopszerkezetű és szélességű. */
+.table-wrap.combined-wrap td:nth-child(6),
+.table-wrap.combined-wrap td:nth-child(9),
+.table-wrap.combined-wrap td:nth-child(12),
+.table-wrap.combined-wrap th:nth-child(6),
+.table-wrap.combined-wrap th:nth-child(9),
+.table-wrap.combined-wrap th:nth-child(12) {
+  width: 4% !important;
+  min-width: 0 !important;
+  max-width: none !important;
   padding-left: 3px !important;
   padding-right: 3px !important;
-  white-space: nowrap;
+  white-space: nowrap !important;
 }
 
 /* KATEGÓRIASOROK */
@@ -456,6 +460,40 @@ footer {
 }
 .table-wrap.startlist-wrap tbody tr:nth-child(even) .estimated-start {
   background: #fafbfd;
+}
+
+/* PC: nincs vízszintes görgetés és nincs sortörés.
+   A három eredménycsoport oszlopai azonos szélességűek; a név és az egyesület
+   egy sorban marad. A mobilnézet külön szabályai változatlanok. */
+@media (min-width: 601px) {
+  .table-wrap.combined-wrap {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+  }
+  .table-wrap.combined-wrap table {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    table-layout: fixed !important;
+    font-size: 11px;
+  }
+  .table-wrap.combined-wrap th,
+  .table-wrap.combined-wrap td {
+    box-sizing: border-box;
+    white-space: nowrap !important;
+    overflow: hidden;
+    text-overflow: clip;
+    padding-left: 4px;
+    padding-right: 4px;
+  }
+  .table-wrap.combined-wrap th:nth-child(2),
+  .table-wrap.combined-wrap td:nth-child(2),
+  .table-wrap.combined-wrap th:nth-child(3),
+  .table-wrap.combined-wrap td:nth-child(3) {
+    position: static !important;
+    box-shadow: none !important;
+  }
 }
 
 /* MOBILNÉZET */
@@ -750,8 +788,16 @@ function renderTabs() {
   // fülkezelése változatlanul az alábbi ágban marad.
   if (currentData.schema === "fogathajto-integrated-test-1.0") {
     tabs.innerHTML = "";
-    if (!baseSheets.some(sheet => sheet.key === active)) active = baseSheets[0].key;
-    baseSheets.forEach(sheet => {
+    const tieOrder = currentData.roundOrders && Array.isArray(currentData.roundOrders.tie)
+      ? currentData.roundOrders.tie : [];
+    const tieScores = currentData.roundScores && currentData.roundScores.tie
+      ? currentData.roundScores.tie : {};
+    const hasTie = tieOrder.length > 0 || Object.keys(tieScores).length > 0;
+    const visibleSheets = hasTie
+      ? baseSheets.slice(0, 3).concat(optionalSheets)
+      : baseSheets;
+    if (!visibleSheets.some(sheet => sheet.key === active)) active = visibleSheets[0].key;
+    visibleSheets.forEach(sheet => {
       const button = document.createElement("button");
       button.type = "button";
       button.className = "tab" + (sheet.key === active ? " active" : "");
@@ -1341,10 +1387,10 @@ function renderIntegratedCombinedResults() {
     : '';
 
   let html = '<div class="table-wrap combined-wrap"><table><colgroup>' +
-    '<col style="width:48px"><col style="width:180px"><col style="width:170px">' +
-    '<col style="width:82px"><col style="width:88px"><col style="width:48px">' +
-    '<col style="width:82px"><col style="width:88px"><col style="width:48px">' +
-    '<col style="width:82px"><col style="width:88px"><col style="width:48px">' +
+    '<col style="width:4%"><col style="width:18%"><col style="width:24%">' +
+    '<col style="width:6%"><col style="width:8%"><col style="width:4%">' +
+    '<col style="width:6%"><col style="width:8%"><col style="width:4%">' +
+    '<col style="width:6%"><col style="width:8%"><col style="width:4%">' +
     '</colgroup><tbody>';
 
   categories.forEach(category => {
@@ -1393,13 +1439,80 @@ function renderIntegratedCombinedResults() {
   resultsRoot.innerHTML = waitingMessage + html;
 }
 
+function renderIntegratedFinalResults() {
+  const entrants = Array.isArray(currentData.entrants) ? currentData.entrants : [];
+  const round1 = currentData.roundScores?.round1 || {};
+  const round2 = currentData.roundScores?.round2 || {};
+  const tieScores = currentData.roundScores?.tie || {};
+  const get = (store, index) => store[String(index)] ?? store[index] ?? null;
+  const statusText = score => integratedResultStatus(score);
+  const timeValue = score => integratedCombinedTime(score);
+  const hpValue = score => integratedCombinedPenalty(score);
+  const fmtTime = score => Number.isFinite(timeValue(score)) ? integratedFormatCombinedTime(timeValue(score)) : (statusText(score) || "");
+  const fmtHp = score => statusText(score) || (Number.isFinite(hpValue(score)) ? integratedFormatCombinedPenalty(hpValue(score)) : "");
+  const groups = new Map();
+  entrants.forEach((entrant, index) => {
+    if (!entrant || entrant.vk) return;
+    const one = get(round1, index), two = get(round2, index), tie = get(tieScores, index);
+    if (!one && !two && !tie) return;
+    const validOne = !!one && !statusText(one) && Number.isFinite(timeValue(one)) && Number.isFinite(hpValue(one));
+    const validTwo = !!two && !statusText(two) && Number.isFinite(timeValue(two)) && Number.isFinite(hpValue(two));
+    const both = validOne && validTwo;
+    const totalTime = both ? timeValue(one) + timeValue(two) : Number.POSITIVE_INFINITY;
+    const totalHp = both ? hpValue(one) + hpValue(two) : Number.POSITIVE_INFINITY;
+    const tieValid = !!tie && !statusText(tie) && Number.isFinite(timeValue(tie)) && Number.isFinite(hpValue(tie));
+    const category = String(entrant.cat || "Egyéb").trim();
+    if (!groups.has(category)) groups.set(category, []);
+    groups.get(category).push({index, entrant, one, two, tie, both, totalTime, totalHp, tieValid});
+  });
+  if (!groups.size) {
+    resultsRoot.innerHTML = '<div class="empty">A végeredmény még nem áll rendelkezésre.</div>';
+    return;
+  }
+  const configured = Array.isArray(currentData.categoryOrder) ? currentData.categoryOrder : [];
+  const categories = [...groups.keys()].sort((a,b) => {
+    const ai=configured.indexOf(a), bi=configured.indexOf(b);
+    if (ai>=0 || bi>=0) return (ai<0?9999:ai)-(bi<0?9999:bi);
+    return a.localeCompare(b,"hu");
+  });
+  let html = '<div class="table-wrap final-wrap"><table><thead><tr>' +
+    '<th>Hely</th><th>Rajtszám</th><th class="left">Versenyző</th><th class="left">Egyesület</th>' +
+    '<th>I. forduló</th><th>Hibapont</th><th>II. forduló</th><th>Hibapont</th>' +
+    '<th>I.+II. eredmény</th><th>Hibapont</th><th>Összevetés</th><th>Hibapont</th></tr></thead><tbody>';
+  categories.forEach(category => {
+    const items = groups.get(category);
+    const tieFirst = items.filter(x=>x.tieValid).sort((a,b)=>hpValue(a.tie)-hpValue(b.tie)||timeValue(a.tie)-timeValue(b.tie)||a.index-b.index);
+    const rest = items.filter(x=>!x.tieValid).sort((a,b)=>a.totalHp-b.totalHp||a.totalTime-b.totalTime||a.index-b.index);
+    const ordered = [...tieFirst,...rest];
+    const ranked = ordered.filter(x=>x.both);
+    const rank = new Map(ranked.map((x,i)=>[x.index,i+1]));
+    html += '<tr class="category-row"><td colspan="12">'+esc(category)+'</td></tr>';
+    ordered.forEach(x=>{
+      const overallStatus = !x.both ? (statusText(x.one)||statusText(x.two)||"Nincs teljes összetett eredmény") : "";
+      html += '<tr><td>'+esc(rank.get(x.index)??'')+'</td><td>'+esc(x.entrant.no??'')+'</td>'+
+        '<td class="left">'+esc(x.entrant.name||'')+'</td><td class="left">'+esc(x.entrant.club||'')+'</td>'+
+        '<td>'+esc(fmtTime(x.one))+'</td><td>'+esc(fmtHp(x.one))+'</td>'+
+        '<td>'+esc(fmtTime(x.two))+'</td><td>'+esc(fmtHp(x.two))+'</td>'+
+        '<td>'+esc(x.both?integratedFormatCombinedTime(x.totalTime):overallStatus)+'</td>'+
+        '<td>'+esc(x.both?integratedFormatCombinedPenalty(x.totalHp):overallStatus)+'</td>'+
+        '<td>'+esc(x.tieValid?fmtTime(x.tie):'')+'</td><td>'+esc(x.tieValid?fmtHp(x.tie):'')+'</td></tr>';
+    });
+  });
+  html += '</tbody></table></div>';
+  resultsRoot.innerHTML = html;
+}
+
 function renderIntegratedCompetition() {
   if (active === "osszetett") {
     renderIntegratedCombinedResults();
     return;
   }
-  if (active === "startlista1" || active === "startlista2") {
-    const roundKey = active === "startlista1" ? "round1" : "round2";
+  if (active === "vegso") {
+    renderIntegratedFinalResults();
+    return;
+  }
+  if (active === "startlista1" || active === "startlista2" || active === "osszevetesStart") {
+    const roundKey = active === "startlista1" ? "round1" : active === "startlista2" ? "round2" : "tie";
     const order = integratedOrder(roundKey);
 
     if (!order.length) {
@@ -1412,7 +1525,8 @@ function renderIntegratedCompetition() {
     const startTimes = schedule.roundStartTimes || {};
     const approvedRounds = schedule.roundStartlistApproved || {};
     const plannedRound2 = roundKey === "round2" && approvedRounds.round2 !== true;
-    const startText = plannedRound2 ? "" : String(startTimes[roundKey] || "").trim();
+    const plannedTie = roundKey === "tie" && approvedRounds.tie !== true;
+    const startText = (plannedRound2 || plannedTie) ? "" : String(startTimes[roundKey] || "").trim();
     const startMatch = startText.match(/^(\d{1,2}):(\d{2})(?::(\d{2}))?$/);
     const startSeconds = startMatch
       ? Number(startMatch[1]) * 3600 + Number(startMatch[2]) * 60 + Number(startMatch[3] || 0)
@@ -1443,6 +1557,7 @@ function renderIntegratedCompetition() {
 
     let html = (active === "startlista1" ? integratedCourseHtml() : "") +
       (plannedRound2 ? '<div class="notice"><strong>Tervezett startlista</strong> – a II. forduló startlistáját a versenyiroda még nem hagyta jóvá. A becsült startidők a jóváhagyásig nem jelennek meg.</div>' : '') +
+      (plannedTie ? '<div class="notice"><strong>Összevetés startlista</strong></div>' : '') +
       '<div class="table-wrap startlist-wrap"><table><thead><tr>' +
       '<th>Sorrend</th><th>Rajtszám</th><th class="left">Versenyző neve</th>' +
       '<th class="left">Egyesülete</th><th>Kategória</th><th class="estimated-start">Becsült<br>start</th>' +
