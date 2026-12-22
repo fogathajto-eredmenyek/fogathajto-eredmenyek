@@ -4,11 +4,11 @@
       "id": "bucsa-online-teszt-2026",
       "name": "Integrált tesztverseny",
       "location": "Bucsa",
-      "date": "",
+      "date": "2026-12-05",
       "data": "versenyek/bucsa-online-teszt-2026/eredmenyek.json",
       "live": true,
       "schema": "fogathajto-integrated-test-1.0",
-      "updatedAt": "2026-12-22T12:25:07.451Z"
+      "updatedAt": "2026-12-22T12:26:55.667Z"
     },
     {
       "id": "2026-11-03-sárrétudvari-fogathajtó-verseny",

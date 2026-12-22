@@ -1,32 +1,83 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-22T12:25:06.996Z",
+  "createdAt": "2026-12-22T12:26:55.244Z",
   "competition": {
     "competition": "Integrált tesztverseny",
-    "venue": "Füzesgyarmat",
-    "date": "",
-    "organizer": "",
-    "director": "",
-    "juryPresident": "",
-    "juryMembers": "",
+    "venue": "Szakoly",
+    "date": "2026-12-05",
+    "organizer": "Szakács Róbert",
+    "director": "Szakács Róbert",
+    "juryPresident": "Huszár Róbert",
+    "juryMembers": "Kovács Dóra",
     "courseDesigner": "",
-    "courseBuilder": "",
-    "office": "",
-    "type": "obstacle",
-    "eventName": "Akadályhajtás",
+    "courseBuilder": "Bégányi Csaba",
+    "office": "Bojti Dóra Noémi",
+    "type": "hunt",
+    "eventName": "Vadászhajtás",
     "categoryList": [
-      "H2-C",
-      "P2-C"
+      "Póni kettesfogat CAN-C (P2)",
+      "Egyesfogat CAN-C (H1)",
+      "Kettesfogat CAN-C (H2)"
     ],
     "combinedKind": "outdoor",
     "combinedFinalKind": "tie",
     "level": "Minősítő",
-    "events": []
+    "events": [
+      {
+        "type": "tie",
+        "name": "Akadályhajtás összevetéssel",
+        "categories": [
+          "Póni kettesfogat CAN-C (P2)",
+          "Egyesfogat CAN-C (H1)",
+          "Kettesfogat CAN-C (H2)"
+        ],
+        "source": "pdf",
+        "needsReview": true,
+        "id": "pdf-event-1797942412668-0"
+      },
+      {
+        "type": "hunt",
+        "name": "Vadászhajtás",
+        "categories": [
+          "Póni kettesfogat CAN-C (P2)",
+          "Egyesfogat CAN-C (H1)",
+          "Kettesfogat CAN-C (H2)"
+        ],
+        "source": "pdf",
+        "needsReview": true,
+        "id": "pdf-event-1797942412668-1"
+      }
+    ]
   },
-  "events": [],
+  "events": [
+    {
+      "type": "tie",
+      "name": "Akadályhajtás összevetéssel",
+      "categories": [
+        "Póni kettesfogat CAN-C (P2)",
+        "Egyesfogat CAN-C (H1)",
+        "Kettesfogat CAN-C (H2)"
+      ],
+      "source": "pdf",
+      "needsReview": true,
+      "id": "pdf-event-1797942412668-0"
+    },
+    {
+      "type": "hunt",
+      "name": "Vadászhajtás",
+      "categories": [
+        "Póni kettesfogat CAN-C (P2)",
+        "Egyesfogat CAN-C (H1)",
+        "Kettesfogat CAN-C (H2)"
+      ],
+      "source": "pdf",
+      "needsReview": true,
+      "id": "pdf-event-1797942412668-1"
+    }
+  ],
   "course": {
     "byCategory": {
-      "H2-C": {
+      "Póni kettesfogat CAN-C (P2)": {
         "obstacleCount": 20,
         "length": "",
         "pace": 230,
@@ -34,7 +85,15 @@
         "round": "round1",
         "combinations": {}
       },
-      "P2-C": {
+      "Egyesfogat CAN-C (H1)": {
+        "obstacleCount": 20,
+        "length": "",
+        "pace": 230,
+        "baseTime": "",
+        "round": "round1",
+        "combinations": {}
+      },
+      "Kettesfogat CAN-C (H2)": {
         "obstacleCount": 20,
         "length": "",
         "pace": 230,
@@ -66,7 +125,7 @@
     "tie": []
   },
   "startSchedule": {
-    "type": "obstacle",
+    "type": "hunt",
     "roundStartTimes": {
       "round1": "09:00",
       "round2": "09:00",
@@ -97,6 +156,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-22T12:25:07.451Z",
-  "publishedAt": "2026-12-22T12:25:07.451Z"
+  "updatedAt": "2026-12-22T12:26:55.667Z",
+  "publishedAt": "2026-12-22T12:26:55.667Z"
 }
