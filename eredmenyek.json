@@ -1,22 +1,24 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-22T13:15:20.578Z",
+  "createdAt": "2026-12-22T13:17:03.667Z",
   "competition": {
-    "competition": "Integrált tesztverseny",
-    "venue": "Füzesgyarmat",
-    "date": "",
-    "organizer": "",
-    "director": "",
-    "juryPresident": "",
-    "juryMembers": "",
+    "competition": "Pocsaji Fogathajtó Verseny",
+    "venue": "Pocsaj",
+    "date": "2026-06-27",
+    "organizer": "Pocsaj Község Önkormányzata",
+    "director": "Fodor István",
+    "juryPresident": "Huszár Róbert",
+    "juryMembers": "Hati István",
     "courseDesigner": "",
-    "courseBuilder": "",
-    "office": "",
-    "type": "obstacle",
-    "eventName": "Akadályhajtás",
+    "courseBuilder": "Hati István",
+    "office": "Bojti Dóra Noémi",
+    "type": "two",
+    "eventName": "Kétfordulós akadályhajtás, összevetéssel",
     "categoryList": [
-      "H2-C",
-      "P2-C"
+      "Póni kettesfogat CAN-C (P2)",
+      "Kettesfogat CAN-C (H2)",
+      "Póni kettesfogat CAN-D (P2)",
+      "Kettesfogat CAN-D (H2)"
     ],
     "combinedKind": "outdoor",
     "combinedFinalKind": "tie",
@@ -26,47 +28,3929 @@
   "events": [],
   "course": {
     "byCategory": {
-      "H2-C": {
+      "Póni kettesfogat CAN-C (P2)": {
         "obstacleCount": 20,
-        "length": "",
+        "length": 670,
         "pace": 230,
-        "baseTime": "",
+        "baseTime": 175,
+        "round": "round1",
+        "combinations": {
+          "15": 4,
+          "19": 4
+        }
+      },
+      "Kettesfogat CAN-C (H2)": {
+        "obstacleCount": 20,
+        "length": 690,
+        "pace": 230,
+        "baseTime": 180,
+        "round": "round1",
+        "combinations": {
+          "15": 4,
+          "19": 4
+        }
+      },
+      "Póni kettesfogat CAN-D (P2)": {
+        "obstacleCount": 16,
+        "length": 430,
+        "pace": 210,
+        "baseTime": 123,
         "round": "round1",
         "combinations": {}
       },
-      "P2-C": {
-        "obstacleCount": 20,
-        "length": "",
-        "pace": 230,
-        "baseTime": "",
+      "Kettesfogat CAN-D (H2)": {
+        "obstacleCount": 16,
+        "length": 450,
+        "pace": 210,
+        "baseTime": 129,
         "round": "round1",
         "combinations": {}
       }
     },
     "byRound": {
       "round1": {},
-      "round2": {},
-      "tie": {}
+      "round2": {
+        "Póni kettesfogat CAN-C (P2)": {
+          "obstacleCount": 20,
+          "length": 670,
+          "pace": 230,
+          "baseTime": 175,
+          "round": "round2",
+          "combinations": {
+            "15": 4,
+            "19": 4
+          }
+        },
+        "Kettesfogat CAN-C (H2)": {
+          "obstacleCount": 20,
+          "length": 690,
+          "pace": 230,
+          "baseTime": 180,
+          "round": "round2",
+          "combinations": {
+            "15": 4,
+            "19": 4
+          }
+        },
+        "Póni kettesfogat CAN-D (P2)": {
+          "obstacleCount": 14,
+          "length": 430,
+          "pace": 210,
+          "baseTime": 123,
+          "round": "round2",
+          "combinations": {}
+        },
+        "Kettesfogat CAN-D (H2)": {
+          "obstacleCount": 14,
+          "length": 450,
+          "pace": 210,
+          "baseTime": 129,
+          "round": "round2",
+          "combinations": {}
+        }
+      },
+      "tie": {
+        "Póni kettesfogat CAN-C (P2)": {
+          "obstacleCount": "",
+          "length": "",
+          "pace": "",
+          "baseTime": "",
+          "round": "tie",
+          "combinations": {}
+        },
+        "Kettesfogat CAN-C (H2)": {
+          "obstacleCount": 14,
+          "length": 450,
+          "pace": 230,
+          "baseTime": 118,
+          "round": "tie",
+          "combinations": {}
+        },
+        "Póni kettesfogat CAN-D (P2)": {
+          "obstacleCount": "",
+          "length": "",
+          "pace": "",
+          "baseTime": "",
+          "round": "tie",
+          "combinations": {}
+        },
+        "Kettesfogat CAN-D (H2)": {
+          "obstacleCount": "",
+          "length": "",
+          "pace": "",
+          "baseTime": "",
+          "round": "tie",
+          "combinations": {}
+        }
+      }
     }
   },
-  "entrants": [],
-  "startingOrder": [],
+  "entrants": [
+    {
+      "no": "1",
+      "name": "Gyöngyösi Zsigmond",
+      "club": "DHF SE Hajdúbösz.",
+      "ig": "65878",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "2",
+      "name": "Lakatos Raymond",
+      "club": "ROU",
+      "ig": "K20538",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "3",
+      "name": "Kádár Ádám",
+      "club": "Hajdúszováti Lovasbarátok E",
+      "ig": "65283",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "4",
+      "name": "Péter Boglárka",
+      "club": "DHF SE Hajdúbösz.",
+      "ig": "63354",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "5",
+      "name": "Tóth Izabella",
+      "club": "Hajdúsági Hagyományőrző Lovas Klub",
+      "ig": "56188",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "6",
+      "name": "Dobó Imre",
+      "club": "DHF SE Hajdúbösz.",
+      "ig": "47058",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "7",
+      "name": "Páska Nensi",
+      "club": "Hajdúszováti Lovasbarátok E",
+      "ig": "60315",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "8",
+      "name": "Gáti Csende",
+      "club": "Hajdúszováti Lovasbarátok E",
+      "ig": "60624",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "10",
+      "name": "Balogh Ferenc",
+      "club": "Nyírbátori Lovas E.",
+      "ig": "60783",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "11",
+      "name": "Lévai Zsombor",
+      "club": "ROU",
+      "ig": "K20513",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "12",
+      "name": "Papcsák András",
+      "club": "Napkori Hagyományőrző LK",
+      "ig": "46338",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "13",
+      "name": "ifj. Hegyesi Zoltán",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "50549",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "14",
+      "name": "Fórizs István",
+      "club": "Tisza-Menti Lovas Sportkör",
+      "ig": "47429",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "15",
+      "name": "Fabók Péter Béla",
+      "club": "Gyula Farm Miskolc LSK",
+      "ig": "60794",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "16",
+      "name": "Bálega Sándor",
+      "club": "Fülöpi HLE",
+      "ig": "58514",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "17",
+      "name": "Dudits Pál",
+      "club": "Carmen Lovas SE",
+      "ig": "43950",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "18",
+      "name": "Sziki Sándor",
+      "club": "Lovas- és Fogat SZI SE",
+      "ig": "60771",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "19",
+      "name": "Beri Tibor",
+      "club": "Tiszatardosi Hagyományőrző LSE",
+      "ig": "47797",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "20",
+      "name": "Antal Máté",
+      "club": "Hajdúsági Hagyományőrző Lovas Klub",
+      "ig": "47753",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "21",
+      "name": "Kovács Bálint",
+      "club": "Tiszaföldvári Lovas Klub SE",
+      "ig": "52127",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "22",
+      "name": "Czirják Imre",
+      "club": "Arany Zabla LE",
+      "ig": "63181",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "23",
+      "name": "Kalmár Péter",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "48363",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "24",
+      "name": "Fridel Balázs Norbert",
+      "club": "Boldizsár Lovastanya Egyesület",
+      "ig": "50969",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "25",
+      "name": "Hevesi Sándor",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "50021",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "26",
+      "name": "Dudits Irma Luca",
+      "club": "Carmen Lovas SE",
+      "ig": "52463",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "27",
+      "name": "Domokos Sándor",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "47054",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "28",
+      "name": "Bede István Mihály",
+      "club": "ROU",
+      "ig": "K20215",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "29",
+      "name": "Verdes Gábor",
+      "club": "Tiszatardosi Hagyományőrző LSE",
+      "ig": "67511",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "31",
+      "name": "Futó Lara Dóra",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "65576",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "32",
+      "name": "Kovács Lénárd",
+      "club": "Besenyőtelki LHE",
+      "ig": "50259",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "33",
+      "name": "Molnár Lajos",
+      "club": "DHF SE Hajdúbösz.",
+      "ig": "47697",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "34",
+      "name": "Gulyás Zsolt Tamás",
+      "club": "Guido Lovaspark Egyesület",
+      "ig": "50750",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "35",
+      "name": "Buta Attila",
+      "club": "ROU",
+      "ig": "K20548",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "36",
+      "name": "Kiss Sándor",
+      "club": "Vámosgyörki SE",
+      "ig": "41506",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "37",
+      "name": "Fróna Antal",
+      "club": "DHF SE Hajdúbösz.",
+      "ig": "46358",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "38",
+      "name": "Antal Sándor",
+      "club": "Hajdúsági Hagyományőrző Lovas Klub",
+      "ig": "47101",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "39",
+      "name": "Tóth Zoltán",
+      "club": "Boldizsár Lovastanya Egyesület",
+      "ig": "69663",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "40",
+      "name": "Fodor István",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "50017",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "41",
+      "name": "Pazurik István",
+      "club": "Fülöpi HLE",
+      "ig": "50377",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "42",
+      "name": "Borsi Tamás",
+      "club": "Kovács-Major Sportegyesület",
+      "ig": "41656",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "43",
+      "name": "Rácz József",
+      "club": "Hajdúszováti Lovasbarátok E",
+      "ig": "68031",
+      "cat": "Póni kettesfogat CAN-D (P2)",
+      "vk": false
+    },
+    {
+      "no": "44",
+      "name": "Juhász Judit",
+      "club": "Hajdúszováti Lovasbarátok E",
+      "ig": "47009",
+      "cat": "Póni kettesfogat CAN-D (P2)",
+      "vk": false
+    },
+    {
+      "no": "45",
+      "name": "Gáti István",
+      "club": "Hajdúszováti Lovasbarátok E",
+      "ig": "68017",
+      "cat": "Póni kettesfogat CAN-D (P2)",
+      "vk": false
+    },
+    {
+      "no": "46",
+      "name": "Nagy Alexandra",
+      "club": "DHF SE Hajdúbösz.",
+      "ig": "68504",
+      "cat": "Póni kettesfogat CAN-D (P2)",
+      "vk": false
+    },
+    {
+      "no": "47",
+      "name": "Oláh Gyula",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "50018",
+      "cat": "Póni kettesfogat CAN-D (P2)",
+      "vk": false
+    },
+    {
+      "no": "48",
+      "name": "Futó András",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "56024",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "50",
+      "name": "Tóth József",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "52107",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "51",
+      "name": "Pazurik Csilla",
+      "club": "Fülöpi HLE",
+      "ig": "68052",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "52",
+      "name": "Hegyesi Zoltán",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "49747",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "53",
+      "name": "Buta Manuela",
+      "club": "ROU",
+      "ig": "K20549",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "54",
+      "name": "Fróna Jázmin",
+      "club": "DHF SE Hajdúbösz.",
+      "ig": "68357",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "55",
+      "name": "Kolozsvári Dániel",
+      "club": "ROU",
+      "ig": "K20539",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "56",
+      "name": "Sziki Anna Alíz",
+      "club": "ROU",
+      "ig": "K20546",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "57",
+      "name": "Bálega Fanni",
+      "club": "Fülöpi HLE",
+      "ig": "58546",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "58",
+      "name": "Borsi Bendegúz Tibor",
+      "club": "Kovács-Major Sportegyesület",
+      "ig": "65613",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    }
+  ],
+  "startingOrder": [
+    {
+      "no": "1",
+      "name": "Gyöngyösi Zsigmond",
+      "club": "DHF SE Hajdúbösz.",
+      "ig": "65878",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "2",
+      "name": "Lakatos Raymond",
+      "club": "ROU",
+      "ig": "K20538",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "3",
+      "name": "Kádár Ádám",
+      "club": "Hajdúszováti Lovasbarátok E",
+      "ig": "65283",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "4",
+      "name": "Péter Boglárka",
+      "club": "DHF SE Hajdúbösz.",
+      "ig": "63354",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "5",
+      "name": "Tóth Izabella",
+      "club": "Hajdúsági Hagyományőrző Lovas Klub",
+      "ig": "56188",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "6",
+      "name": "Dobó Imre",
+      "club": "DHF SE Hajdúbösz.",
+      "ig": "47058",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "7",
+      "name": "Páska Nensi",
+      "club": "Hajdúszováti Lovasbarátok E",
+      "ig": "60315",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "8",
+      "name": "Gáti Csende",
+      "club": "Hajdúszováti Lovasbarátok E",
+      "ig": "60624",
+      "cat": "Póni kettesfogat CAN-C (P2)",
+      "vk": false
+    },
+    {
+      "no": "10",
+      "name": "Balogh Ferenc",
+      "club": "Nyírbátori Lovas E.",
+      "ig": "60783",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "11",
+      "name": "Lévai Zsombor",
+      "club": "ROU",
+      "ig": "K20513",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "12",
+      "name": "Papcsák András",
+      "club": "Napkori Hagyományőrző LK",
+      "ig": "46338",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "13",
+      "name": "ifj. Hegyesi Zoltán",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "50549",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "14",
+      "name": "Fórizs István",
+      "club": "Tisza-Menti Lovas Sportkör",
+      "ig": "47429",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "15",
+      "name": "Fabók Péter Béla",
+      "club": "Gyula Farm Miskolc LSK",
+      "ig": "60794",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "16",
+      "name": "Bálega Sándor",
+      "club": "Fülöpi HLE",
+      "ig": "58514",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "17",
+      "name": "Dudits Pál",
+      "club": "Carmen Lovas SE",
+      "ig": "43950",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "18",
+      "name": "Sziki Sándor",
+      "club": "Lovas- és Fogat SZI SE",
+      "ig": "60771",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "19",
+      "name": "Beri Tibor",
+      "club": "Tiszatardosi Hagyományőrző LSE",
+      "ig": "47797",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "20",
+      "name": "Antal Máté",
+      "club": "Hajdúsági Hagyományőrző Lovas Klub",
+      "ig": "47753",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "21",
+      "name": "Kovács Bálint",
+      "club": "Tiszaföldvári Lovas Klub SE",
+      "ig": "52127",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "22",
+      "name": "Czirják Imre",
+      "club": "Arany Zabla LE",
+      "ig": "63181",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "23",
+      "name": "Kalmár Péter",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "48363",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "24",
+      "name": "Fridel Balázs Norbert",
+      "club": "Boldizsár Lovastanya Egyesület",
+      "ig": "50969",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "25",
+      "name": "Hevesi Sándor",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "50021",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "26",
+      "name": "Dudits Irma Luca",
+      "club": "Carmen Lovas SE",
+      "ig": "52463",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "27",
+      "name": "Domokos Sándor",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "47054",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "28",
+      "name": "Bede István Mihály",
+      "club": "ROU",
+      "ig": "K20215",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "29",
+      "name": "Verdes Gábor",
+      "club": "Tiszatardosi Hagyományőrző LSE",
+      "ig": "67511",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "31",
+      "name": "Futó Lara Dóra",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "65576",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "32",
+      "name": "Kovács Lénárd",
+      "club": "Besenyőtelki LHE",
+      "ig": "50259",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "33",
+      "name": "Molnár Lajos",
+      "club": "DHF SE Hajdúbösz.",
+      "ig": "47697",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "34",
+      "name": "Gulyás Zsolt Tamás",
+      "club": "Guido Lovaspark Egyesület",
+      "ig": "50750",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "35",
+      "name": "Buta Attila",
+      "club": "ROU",
+      "ig": "K20548",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "36",
+      "name": "Kiss Sándor",
+      "club": "Vámosgyörki SE",
+      "ig": "41506",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "37",
+      "name": "Fróna Antal",
+      "club": "DHF SE Hajdúbösz.",
+      "ig": "46358",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "38",
+      "name": "Antal Sándor",
+      "club": "Hajdúsági Hagyományőrző Lovas Klub",
+      "ig": "47101",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "39",
+      "name": "Tóth Zoltán",
+      "club": "Boldizsár Lovastanya Egyesület",
+      "ig": "69663",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "40",
+      "name": "Fodor István",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "50017",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "41",
+      "name": "Pazurik István",
+      "club": "Fülöpi HLE",
+      "ig": "50377",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "42",
+      "name": "Borsi Tamás",
+      "club": "Kovács-Major Sportegyesület",
+      "ig": "41656",
+      "cat": "Kettesfogat CAN-C (H2)",
+      "vk": false
+    },
+    {
+      "no": "43",
+      "name": "Rácz József",
+      "club": "Hajdúszováti Lovasbarátok E",
+      "ig": "68031",
+      "cat": "Póni kettesfogat CAN-D (P2)",
+      "vk": false
+    },
+    {
+      "no": "44",
+      "name": "Juhász Judit",
+      "club": "Hajdúszováti Lovasbarátok E",
+      "ig": "47009",
+      "cat": "Póni kettesfogat CAN-D (P2)",
+      "vk": false
+    },
+    {
+      "no": "45",
+      "name": "Gáti István",
+      "club": "Hajdúszováti Lovasbarátok E",
+      "ig": "68017",
+      "cat": "Póni kettesfogat CAN-D (P2)",
+      "vk": false
+    },
+    {
+      "no": "46",
+      "name": "Nagy Alexandra",
+      "club": "DHF SE Hajdúbösz.",
+      "ig": "68504",
+      "cat": "Póni kettesfogat CAN-D (P2)",
+      "vk": false
+    },
+    {
+      "no": "47",
+      "name": "Oláh Gyula",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "50018",
+      "cat": "Póni kettesfogat CAN-D (P2)",
+      "vk": false
+    },
+    {
+      "no": "48",
+      "name": "Futó András",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "56024",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "50",
+      "name": "Tóth József",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "52107",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "51",
+      "name": "Pazurik Csilla",
+      "club": "Fülöpi HLE",
+      "ig": "68052",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "52",
+      "name": "Hegyesi Zoltán",
+      "club": "Pocsaji Lovasbarátok SE",
+      "ig": "49747",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "53",
+      "name": "Buta Manuela",
+      "club": "ROU",
+      "ig": "K20549",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "54",
+      "name": "Fróna Jázmin",
+      "club": "DHF SE Hajdúbösz.",
+      "ig": "68357",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "55",
+      "name": "Kolozsvári Dániel",
+      "club": "ROU",
+      "ig": "K20539",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "56",
+      "name": "Sziki Anna Alíz",
+      "club": "ROU",
+      "ig": "K20546",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "57",
+      "name": "Bálega Fanni",
+      "club": "Fülöpi HLE",
+      "ig": "58546",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    },
+    {
+      "no": "58",
+      "name": "Borsi Bendegúz Tibor",
+      "club": "Kovács-Major Sportegyesület",
+      "ig": "65613",
+      "cat": "Kettesfogat CAN-D (H2)",
+      "vk": false
+    }
+  ],
   "eventEntries": [],
-  "categoryOrder": [],
+  "categoryOrder": [
+    "Póni kettesfogat CAN-C (P2)",
+    "Kettesfogat CAN-C (H2)",
+    "Póni kettesfogat CAN-D (P2)",
+    "Kettesfogat CAN-D (H2)"
+  ],
   "relations": [],
-  "scores": {},
+  "scores": {
+    "0": {
+      "hits": [],
+      "time": "186,48",
+      "base": 175,
+      "other": 0,
+      "status": "Normál",
+      "total": "5.74",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 1,
+      "pdfNr": "1",
+      "pdfCarNo": "1",
+      "pdfUnmappedHits": []
+    },
+    "1": {
+      "hits": [],
+      "time": "",
+      "base": 175,
+      "other": 0,
+      "status": "Feladta",
+      "total": "Feladta",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": null,
+      "pdfNr": "2",
+      "pdfCarNo": "2",
+      "pdfUnmappedHits": []
+    },
+    "2": {
+      "hits": [],
+      "time": "190,44",
+      "base": 175,
+      "other": 0,
+      "status": "Normál",
+      "total": "7.72",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 3,
+      "pdfNr": "3",
+      "pdfCarNo": "3",
+      "pdfUnmappedHits": []
+    },
+    "3": {
+      "hits": [
+        "8",
+        "9"
+      ],
+      "time": "192,74",
+      "base": 175,
+      "other": 0,
+      "status": "Normál",
+      "total": "14.87",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 6,
+      "pdfNr": "4",
+      "pdfCarNo": "4",
+      "pdfUnmappedHits": []
+    },
+    "4": {
+      "hits": [
+        "8"
+      ],
+      "time": "181,4",
+      "base": 175,
+      "other": 0,
+      "status": "Normál",
+      "total": "6.2",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 2,
+      "pdfNr": "5",
+      "pdfCarNo": "5",
+      "pdfUnmappedHits": []
+    },
+    "5": {
+      "hits": [
+        "8",
+        "13",
+        "19B"
+      ],
+      "time": "178,49",
+      "base": 175,
+      "other": 0,
+      "status": "Normál",
+      "total": "10.75",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 5,
+      "pdfNr": "6",
+      "pdfCarNo": "6",
+      "pdfUnmappedHits": []
+    },
+    "6": {
+      "hits": [],
+      "time": "",
+      "base": 175,
+      "other": 0,
+      "status": "Kizárt",
+      "total": "Kizárt",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": null,
+      "pdfNr": "7",
+      "pdfCarNo": "7",
+      "pdfUnmappedHits": []
+    },
+    "7": {
+      "hits": [
+        "14"
+      ],
+      "time": "186,36",
+      "base": 175,
+      "other": 0,
+      "status": "Normál",
+      "total": "8.68",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 4,
+      "pdfNr": "8",
+      "pdfCarNo": "8",
+      "pdfUnmappedHits": []
+    },
+    "8": {
+      "hits": [
+        "10",
+        "11",
+        "15D",
+        "18",
+        "20"
+      ],
+      "time": "183,28",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "16.64",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 24,
+      "pdfNr": "13",
+      "pdfCarNo": "10",
+      "pdfUnmappedHits": []
+    },
+    "9": {
+      "hits": [
+        "4",
+        "15A"
+      ],
+      "time": "189,18",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "10.59",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 14,
+      "pdfNr": "14",
+      "pdfCarNo": "11",
+      "pdfUnmappedHits": []
+    },
+    "10": {
+      "hits": [
+        "9"
+      ],
+      "time": "183,58",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "4.79",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 4,
+      "pdfNr": "15",
+      "pdfCarNo": "12",
+      "pdfUnmappedHits": []
+    },
+    "11": {
+      "hits": [
+        "1",
+        "14",
+        "16"
+      ],
+      "time": "207,82",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "22.91",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 28,
+      "pdfNr": "16",
+      "pdfCarNo": "13",
+      "pdfUnmappedHits": []
+    },
+    "12": {
+      "hits": [
+        "11",
+        "19B"
+      ],
+      "time": "179,86",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "11",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 15,
+      "pdfNr": "17",
+      "pdfCarNo": "14",
+      "pdfUnmappedHits": []
+    },
+    "13": {
+      "hits": [
+        "9",
+        "10",
+        "17",
+        "18"
+      ],
+      "time": "183,64",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "13.82",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 19,
+      "pdfNr": "18",
+      "pdfCarNo": "15",
+      "pdfUnmappedHits": []
+    },
+    "14": {
+      "hits": [
+        "2",
+        "4",
+        "8",
+        "10",
+        "18"
+      ],
+      "time": "209,25",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "29.63",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 30,
+      "pdfNr": "19",
+      "pdfCarNo": "16",
+      "pdfUnmappedHits": []
+    },
+    "15": {
+      "hits": [
+        "1",
+        "19B"
+      ],
+      "time": "177,16",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "6",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 6,
+      "pdfNr": "20",
+      "pdfCarNo": "17",
+      "pdfUnmappedHits": []
+    },
+    "16": {
+      "hits": [
+        "11",
+        "15A",
+        "15D",
+        "19B"
+      ],
+      "time": "180,72",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "12.36",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 17,
+      "pdfNr": "21",
+      "pdfCarNo": "18",
+      "pdfUnmappedHits": []
+    },
+    "17": {
+      "hits": [
+        "8",
+        "10",
+        "13",
+        "19C"
+      ],
+      "time": "183,66",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "13.83",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 20,
+      "pdfNr": "22",
+      "pdfCarNo": "19",
+      "pdfUnmappedHits": []
+    },
+    "18": {
+      "hits": [
+        "11",
+        "19D"
+      ],
+      "time": "183,43",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "7.72",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 8,
+      "pdfNr": "23",
+      "pdfCarNo": "20",
+      "pdfUnmappedHits": []
+    },
+    "19": {
+      "hits": [
+        "7",
+        "11"
+      ],
+      "time": "197,92",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "14.96",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 23,
+      "pdfNr": "24",
+      "pdfCarNo": "21",
+      "pdfUnmappedHits": []
+    },
+    "20": {
+      "hits": [
+        "9",
+        "13",
+        "15A"
+      ],
+      "time": "180,63",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "9.31",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.185Z",
+      "pdfPlace": 12,
+      "pdfNr": "25",
+      "pdfCarNo": "22",
+      "pdfUnmappedHits": []
+    },
+    "21": {
+      "hits": [
+        "3"
+      ],
+      "time": "198,5",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "12.25",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 16,
+      "pdfNr": "26",
+      "pdfCarNo": "23",
+      "pdfUnmappedHits": []
+    },
+    "22": {
+      "hits": [
+        "13",
+        "16",
+        "20"
+      ],
+      "time": "178,1",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "9",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 10,
+      "pdfNr": "27",
+      "pdfCarNo": "24",
+      "pdfUnmappedHits": []
+    },
+    "23": {
+      "hits": [
+        "6",
+        "15B"
+      ],
+      "time": "196,16",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "14.08",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 21,
+      "pdfNr": "28",
+      "pdfCarNo": "25",
+      "pdfUnmappedHits": []
+    },
+    "24": {
+      "hits": [
+        "5",
+        "10"
+      ],
+      "time": "183,79",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "7.9",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 9,
+      "pdfNr": "29",
+      "pdfCarNo": "26",
+      "pdfUnmappedHits": []
+    },
+    "25": {
+      "hits": [
+        "3",
+        "6",
+        "10",
+        "15A",
+        "15D"
+      ],
+      "time": "184,76",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "17.38",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 26,
+      "pdfNr": "30",
+      "pdfCarNo": "27",
+      "pdfUnmappedHits": []
+    },
+    "26": {
+      "hits": [
+        "9",
+        "10",
+        "19B"
+      ],
+      "time": "203,64",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "20.82",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 27,
+      "pdfNr": "31",
+      "pdfCarNo": "28",
+      "pdfUnmappedHits": []
+    },
+    "27": {
+      "hits": [
+        "10",
+        "18",
+        "19D"
+      ],
+      "time": "181,88",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "9.94",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 13,
+      "pdfNr": "32",
+      "pdfCarNo": "29",
+      "pdfUnmappedHits": []
+    },
+    "28": {
+      "hits": [
+        "19C"
+      ],
+      "time": "183,04",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "4.52",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 3,
+      "pdfNr": "33",
+      "pdfCarNo": "31",
+      "pdfUnmappedHits": []
+    },
+    "29": {
+      "hits": [],
+      "time": "178,98",
+      "base": "180",
+      "other": "0",
+      "status": "Normál",
+      "total": "0.00 pont",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 2,
+      "pdfNr": "34",
+      "pdfCarNo": "32",
+      "pdfUnmappedHits": []
+    },
+    "30": {
+      "hits": [
+        "8",
+        "19B",
+        "19C"
+      ],
+      "time": "196,34",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "17.17",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 25,
+      "pdfNr": "35",
+      "pdfCarNo": "33",
+      "pdfUnmappedHits": []
+    },
+    "31": {
+      "hits": [
+        "10",
+        "15D"
+      ],
+      "time": "186,52",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "9.26",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 11,
+      "pdfNr": "36",
+      "pdfCarNo": "34",
+      "pdfUnmappedHits": []
+    },
+    "32": {
+      "hits": [
+        "4",
+        "9",
+        "11"
+      ],
+      "time": "189,34",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "13.67",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 18,
+      "pdfNr": "37",
+      "pdfCarNo": "35",
+      "pdfUnmappedHits": []
+    },
+    "33": {
+      "hits": [],
+      "time": "167,98",
+      "base": "180",
+      "other": "0",
+      "status": "Normál",
+      "total": "0.00 pont",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 1,
+      "pdfNr": "38",
+      "pdfCarNo": "36",
+      "pdfUnmappedHits": []
+    },
+    "34": {
+      "hits": [
+        "3",
+        "8",
+        "12"
+      ],
+      "time": "190,37",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "14.19",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 22,
+      "pdfNr": "39",
+      "pdfCarNo": "37",
+      "pdfUnmappedHits": []
+    },
+    "35": {
+      "hits": [
+        "15D"
+      ],
+      "time": "188,46",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "7.23",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 7,
+      "pdfNr": "40",
+      "pdfCarNo": "38",
+      "pdfUnmappedHits": []
+    },
+    "36": {
+      "hits": [],
+      "time": "",
+      "base": 180,
+      "other": 0,
+      "status": "Feladta",
+      "total": "Feladta",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": null,
+      "pdfNr": "41",
+      "pdfCarNo": "39",
+      "pdfUnmappedHits": []
+    },
+    "37": {
+      "hits": [
+        "3",
+        "8",
+        "9",
+        "14",
+        "15B",
+        "15D",
+        "19B",
+        "20"
+      ],
+      "time": "168,1",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "24",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 29,
+      "pdfNr": "42",
+      "pdfCarNo": "40",
+      "pdfUnmappedHits": []
+    },
+    "38": {
+      "hits": [
+        "3",
+        "10"
+      ],
+      "time": "173,67",
+      "base": 180,
+      "other": 0,
+      "status": "Normál",
+      "total": "6",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 5,
+      "pdfNr": "43",
+      "pdfCarNo": "41",
+      "pdfUnmappedHits": []
+    },
+    "39": {
+      "hits": [
+        "11",
+        "19B",
+        "19C"
+      ],
+      "time": "",
+      "base": 180,
+      "other": 0,
+      "status": "Feladta",
+      "total": "Feladta",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": null,
+      "pdfNr": "44",
+      "pdfCarNo": "42",
+      "pdfUnmappedHits": []
+    },
+    "40": {
+      "hits": [
+        "10"
+      ],
+      "time": "118,86",
+      "base": 123,
+      "other": 0,
+      "status": "Normál",
+      "total": "3",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 3,
+      "pdfNr": "45",
+      "pdfCarNo": "43",
+      "pdfUnmappedHits": [
+        "19B",
+        "19C"
+      ]
+    },
+    "41": {
+      "hits": [],
+      "time": "130,14",
+      "base": 123,
+      "other": 0,
+      "status": "Normál",
+      "total": "3.57",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 4,
+      "pdfNr": "46",
+      "pdfCarNo": "44",
+      "pdfUnmappedHits": [
+        "19B",
+        "19C"
+      ]
+    },
+    "42": {
+      "hits": [],
+      "time": "117,3",
+      "base": 123,
+      "other": 0,
+      "status": "Normál",
+      "total": "0",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 2,
+      "pdfNr": "47",
+      "pdfCarNo": "45",
+      "pdfUnmappedHits": [
+        "19B",
+        "19C"
+      ]
+    },
+    "43": {
+      "hits": [],
+      "time": "114,7",
+      "base": 123,
+      "other": 0,
+      "status": "Normál",
+      "total": "0",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 1,
+      "pdfNr": "48",
+      "pdfCarNo": "46",
+      "pdfUnmappedHits": [
+        "19B",
+        "19C"
+      ]
+    },
+    "44": {
+      "hits": [
+        "8",
+        "10"
+      ],
+      "time": "112,1",
+      "base": 123,
+      "other": 0,
+      "status": "Normál",
+      "total": "6",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 5,
+      "pdfNr": "49",
+      "pdfCarNo": "47",
+      "pdfUnmappedHits": [
+        "19B",
+        "19C"
+      ]
+    },
+    "45": {
+      "hits": [],
+      "time": "110,98",
+      "base": 129,
+      "other": 0,
+      "status": "Normál",
+      "total": "0",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 1,
+      "pdfNr": "51",
+      "pdfCarNo": "48",
+      "pdfUnmappedHits": [
+        "19B",
+        "19C"
+      ]
+    },
+    "46": {
+      "hits": [
+        "5",
+        "9",
+        "10",
+        "13"
+      ],
+      "time": "118,01",
+      "base": 129,
+      "other": 0,
+      "status": "Normál",
+      "total": "12",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 7,
+      "pdfNr": "52",
+      "pdfCarNo": "50",
+      "pdfUnmappedHits": []
+    },
+    "47": {
+      "hits": [
+        "8"
+      ],
+      "time": "115,88",
+      "base": 129,
+      "other": 0,
+      "status": "Normál",
+      "total": "3",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 3,
+      "pdfNr": "53",
+      "pdfCarNo": "51",
+      "pdfUnmappedHits": []
+    },
+    "48": {
+      "hits": [
+        "11"
+      ],
+      "time": "124,48",
+      "base": 129,
+      "other": 0,
+      "status": "Normál",
+      "total": "3",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 5,
+      "pdfNr": "54",
+      "pdfCarNo": "52",
+      "pdfUnmappedHits": []
+    },
+    "49": {
+      "hits": [
+        "1",
+        "2",
+        "3",
+        "8"
+      ],
+      "time": "120,2",
+      "base": 129,
+      "other": 0,
+      "status": "Normál",
+      "total": "12",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 8,
+      "pdfNr": "55",
+      "pdfCarNo": "53",
+      "pdfUnmappedHits": []
+    },
+    "50": {
+      "hits": [
+        "13"
+      ],
+      "time": "123,68",
+      "base": 129,
+      "other": 0,
+      "status": "Normál",
+      "total": "3",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 4,
+      "pdfNr": "56",
+      "pdfCarNo": "54",
+      "pdfUnmappedHits": []
+    },
+    "51": {
+      "hits": [
+        "5",
+        "8",
+        "10",
+        "11"
+      ],
+      "time": "132,97",
+      "base": 129,
+      "other": 0,
+      "status": "Normál",
+      "total": "13.99",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 9,
+      "pdfNr": "57",
+      "pdfCarNo": "55",
+      "pdfUnmappedHits": []
+    },
+    "52": {
+      "hits": [
+        "8",
+        "9"
+      ],
+      "time": "146,78",
+      "base": 129,
+      "other": 0,
+      "status": "Normál",
+      "total": "14.89",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 10,
+      "pdfNr": "58",
+      "pdfCarNo": "56",
+      "pdfUnmappedHits": []
+    },
+    "53": {
+      "hits": [
+        "11"
+      ],
+      "time": "134,42",
+      "base": 129,
+      "other": 0,
+      "status": "Normál",
+      "total": "5.71",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 6,
+      "pdfNr": "59",
+      "pdfCarNo": "57",
+      "pdfUnmappedHits": []
+    },
+    "54": {
+      "hits": [],
+      "time": "114,16",
+      "base": 129,
+      "other": 0,
+      "status": "Normál",
+      "total": "0",
+      "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+      "importedAt": "2026-12-14T11:42:13.186Z",
+      "pdfPlace": 2,
+      "pdfNr": "60",
+      "pdfCarNo": "58",
+      "pdfUnmappedHits": []
+    }
+  },
   "roundScores": {
-    "round1": {},
-    "round2": {},
-    "tie": {}
+    "round1": {
+      "0": {
+        "hits": [],
+        "time": "186,48",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "5.74",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 1,
+        "pdfNr": "1",
+        "pdfCarNo": "1",
+        "pdfUnmappedHits": []
+      },
+      "1": {
+        "hits": [],
+        "time": "",
+        "base": 175,
+        "other": 0,
+        "status": "Feladta",
+        "total": "Feladta",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": null,
+        "pdfNr": "2",
+        "pdfCarNo": "2",
+        "pdfUnmappedHits": []
+      },
+      "2": {
+        "hits": [],
+        "time": "190,44",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "7.72",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 3,
+        "pdfNr": "3",
+        "pdfCarNo": "3",
+        "pdfUnmappedHits": []
+      },
+      "3": {
+        "hits": [
+          "8",
+          "9"
+        ],
+        "time": "192,74",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "14.87",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 6,
+        "pdfNr": "4",
+        "pdfCarNo": "4",
+        "pdfUnmappedHits": []
+      },
+      "4": {
+        "hits": [
+          "8"
+        ],
+        "time": "181,4",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "6.2",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 2,
+        "pdfNr": "5",
+        "pdfCarNo": "5",
+        "pdfUnmappedHits": []
+      },
+      "5": {
+        "hits": [
+          "8",
+          "13",
+          "19B"
+        ],
+        "time": "178,49",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "10.75",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 5,
+        "pdfNr": "6",
+        "pdfCarNo": "6",
+        "pdfUnmappedHits": []
+      },
+      "6": {
+        "hits": [],
+        "time": "",
+        "base": 175,
+        "other": 0,
+        "status": "Kizárt",
+        "total": "Kizárt",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": null,
+        "pdfNr": "7",
+        "pdfCarNo": "7",
+        "pdfUnmappedHits": []
+      },
+      "7": {
+        "hits": [
+          "14"
+        ],
+        "time": "186,36",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "8.68",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 4,
+        "pdfNr": "8",
+        "pdfCarNo": "8",
+        "pdfUnmappedHits": []
+      },
+      "8": {
+        "hits": [
+          "10",
+          "11",
+          "15D",
+          "18",
+          "20"
+        ],
+        "time": "183,28",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "16.64",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 24,
+        "pdfNr": "13",
+        "pdfCarNo": "10",
+        "pdfUnmappedHits": []
+      },
+      "9": {
+        "hits": [
+          "4",
+          "15A"
+        ],
+        "time": "189,18",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "10.59",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 14,
+        "pdfNr": "14",
+        "pdfCarNo": "11",
+        "pdfUnmappedHits": []
+      },
+      "10": {
+        "hits": [
+          "9"
+        ],
+        "time": "183,58",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "4.79",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 4,
+        "pdfNr": "15",
+        "pdfCarNo": "12",
+        "pdfUnmappedHits": []
+      },
+      "11": {
+        "hits": [
+          "1",
+          "14",
+          "16"
+        ],
+        "time": "207,82",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "22.91",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 28,
+        "pdfNr": "16",
+        "pdfCarNo": "13",
+        "pdfUnmappedHits": []
+      },
+      "12": {
+        "hits": [
+          "11",
+          "19B"
+        ],
+        "time": "179,86",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "11",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 15,
+        "pdfNr": "17",
+        "pdfCarNo": "14",
+        "pdfUnmappedHits": []
+      },
+      "13": {
+        "hits": [
+          "9",
+          "10",
+          "17",
+          "18"
+        ],
+        "time": "183,64",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "13.82",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 19,
+        "pdfNr": "18",
+        "pdfCarNo": "15",
+        "pdfUnmappedHits": []
+      },
+      "14": {
+        "hits": [
+          "2",
+          "4",
+          "8",
+          "10",
+          "18"
+        ],
+        "time": "209,25",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "29.63",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 30,
+        "pdfNr": "19",
+        "pdfCarNo": "16",
+        "pdfUnmappedHits": []
+      },
+      "15": {
+        "hits": [
+          "1",
+          "19B"
+        ],
+        "time": "177,16",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "6",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 6,
+        "pdfNr": "20",
+        "pdfCarNo": "17",
+        "pdfUnmappedHits": []
+      },
+      "16": {
+        "hits": [
+          "11",
+          "15A",
+          "15D",
+          "19B"
+        ],
+        "time": "180,72",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "12.36",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 17,
+        "pdfNr": "21",
+        "pdfCarNo": "18",
+        "pdfUnmappedHits": []
+      },
+      "17": {
+        "hits": [
+          "8",
+          "10",
+          "13",
+          "19C"
+        ],
+        "time": "183,66",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "13.83",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 20,
+        "pdfNr": "22",
+        "pdfCarNo": "19",
+        "pdfUnmappedHits": []
+      },
+      "18": {
+        "hits": [
+          "11",
+          "19D"
+        ],
+        "time": "183,43",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "7.72",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 8,
+        "pdfNr": "23",
+        "pdfCarNo": "20",
+        "pdfUnmappedHits": []
+      },
+      "19": {
+        "hits": [
+          "7",
+          "11"
+        ],
+        "time": "197,92",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "14.96",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 23,
+        "pdfNr": "24",
+        "pdfCarNo": "21",
+        "pdfUnmappedHits": []
+      },
+      "20": {
+        "hits": [
+          "9",
+          "13",
+          "15A"
+        ],
+        "time": "180,63",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "9.31",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 12,
+        "pdfNr": "25",
+        "pdfCarNo": "22",
+        "pdfUnmappedHits": []
+      },
+      "21": {
+        "hits": [
+          "3"
+        ],
+        "time": "198,5",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "12.25",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 16,
+        "pdfNr": "26",
+        "pdfCarNo": "23",
+        "pdfUnmappedHits": []
+      },
+      "22": {
+        "hits": [
+          "13",
+          "16",
+          "20"
+        ],
+        "time": "178,1",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "9",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 10,
+        "pdfNr": "27",
+        "pdfCarNo": "24",
+        "pdfUnmappedHits": []
+      },
+      "23": {
+        "hits": [
+          "6",
+          "15B"
+        ],
+        "time": "196,16",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "14.08",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 21,
+        "pdfNr": "28",
+        "pdfCarNo": "25",
+        "pdfUnmappedHits": []
+      },
+      "24": {
+        "hits": [
+          "5",
+          "10"
+        ],
+        "time": "183,79",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "7.9",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 9,
+        "pdfNr": "29",
+        "pdfCarNo": "26",
+        "pdfUnmappedHits": []
+      },
+      "25": {
+        "hits": [
+          "3",
+          "6",
+          "10",
+          "15A",
+          "15D"
+        ],
+        "time": "184,76",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "17.38",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 26,
+        "pdfNr": "30",
+        "pdfCarNo": "27",
+        "pdfUnmappedHits": []
+      },
+      "26": {
+        "hits": [
+          "9",
+          "10",
+          "19B"
+        ],
+        "time": "203,64",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "20.82",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 27,
+        "pdfNr": "31",
+        "pdfCarNo": "28",
+        "pdfUnmappedHits": []
+      },
+      "27": {
+        "hits": [
+          "10",
+          "18",
+          "19D"
+        ],
+        "time": "181,88",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "9.94",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 13,
+        "pdfNr": "32",
+        "pdfCarNo": "29",
+        "pdfUnmappedHits": []
+      },
+      "28": {
+        "hits": [
+          "19C"
+        ],
+        "time": "183,04",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "4.52",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 3,
+        "pdfNr": "33",
+        "pdfCarNo": "31",
+        "pdfUnmappedHits": []
+      },
+      "29": {
+        "hits": [],
+        "time": "178,98",
+        "base": "180",
+        "other": "0",
+        "status": "Normál",
+        "total": "0.00 pont",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 2,
+        "pdfNr": "34",
+        "pdfCarNo": "32",
+        "pdfUnmappedHits": []
+      },
+      "30": {
+        "hits": [
+          "8",
+          "19B",
+          "19C"
+        ],
+        "time": "196,34",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "17.17",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 25,
+        "pdfNr": "35",
+        "pdfCarNo": "33",
+        "pdfUnmappedHits": []
+      },
+      "31": {
+        "hits": [
+          "10",
+          "15D"
+        ],
+        "time": "186,52",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "9.26",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 11,
+        "pdfNr": "36",
+        "pdfCarNo": "34",
+        "pdfUnmappedHits": []
+      },
+      "32": {
+        "hits": [
+          "4",
+          "9",
+          "11"
+        ],
+        "time": "189,34",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "13.67",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 18,
+        "pdfNr": "37",
+        "pdfCarNo": "35",
+        "pdfUnmappedHits": []
+      },
+      "33": {
+        "hits": [],
+        "time": "167,98",
+        "base": "180",
+        "other": "0",
+        "status": "Normál",
+        "total": "0.00 pont",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 1,
+        "pdfNr": "38",
+        "pdfCarNo": "36",
+        "pdfUnmappedHits": []
+      },
+      "34": {
+        "hits": [
+          "3",
+          "8",
+          "12"
+        ],
+        "time": "190,37",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "14.19",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 22,
+        "pdfNr": "39",
+        "pdfCarNo": "37",
+        "pdfUnmappedHits": []
+      },
+      "35": {
+        "hits": [
+          "15D"
+        ],
+        "time": "188,46",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "7.23",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 7,
+        "pdfNr": "40",
+        "pdfCarNo": "38",
+        "pdfUnmappedHits": []
+      },
+      "36": {
+        "hits": [],
+        "time": "",
+        "base": 180,
+        "other": 0,
+        "status": "Feladta",
+        "total": "Feladta",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": null,
+        "pdfNr": "41",
+        "pdfCarNo": "39",
+        "pdfUnmappedHits": []
+      },
+      "37": {
+        "hits": [
+          "3",
+          "8",
+          "9",
+          "14",
+          "15B",
+          "15D",
+          "19B",
+          "20"
+        ],
+        "time": "168,1",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "24",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 29,
+        "pdfNr": "42",
+        "pdfCarNo": "40",
+        "pdfUnmappedHits": []
+      },
+      "38": {
+        "hits": [
+          "3",
+          "10"
+        ],
+        "time": "173,67",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "6",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 5,
+        "pdfNr": "43",
+        "pdfCarNo": "41",
+        "pdfUnmappedHits": []
+      },
+      "39": {
+        "hits": [
+          "11",
+          "19B",
+          "19C"
+        ],
+        "time": "",
+        "base": 180,
+        "other": 0,
+        "status": "Feladta",
+        "total": "Feladta",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": null,
+        "pdfNr": "44",
+        "pdfCarNo": "42",
+        "pdfUnmappedHits": []
+      },
+      "40": {
+        "hits": [
+          "10"
+        ],
+        "time": "118,86",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 3,
+        "pdfNr": "45",
+        "pdfCarNo": "43",
+        "pdfUnmappedHits": [
+          "19B",
+          "19C"
+        ]
+      },
+      "41": {
+        "hits": [],
+        "time": "130,14",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "3.57",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 4,
+        "pdfNr": "46",
+        "pdfCarNo": "44",
+        "pdfUnmappedHits": [
+          "19B",
+          "19C"
+        ]
+      },
+      "42": {
+        "hits": [],
+        "time": "117,3",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "0",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 2,
+        "pdfNr": "47",
+        "pdfCarNo": "45",
+        "pdfUnmappedHits": [
+          "19B",
+          "19C"
+        ]
+      },
+      "43": {
+        "hits": [],
+        "time": "114,7",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "0",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 1,
+        "pdfNr": "48",
+        "pdfCarNo": "46",
+        "pdfUnmappedHits": [
+          "19B",
+          "19C"
+        ]
+      },
+      "44": {
+        "hits": [
+          "8",
+          "10"
+        ],
+        "time": "112,1",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "6",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 5,
+        "pdfNr": "49",
+        "pdfCarNo": "47",
+        "pdfUnmappedHits": [
+          "19B",
+          "19C"
+        ]
+      },
+      "45": {
+        "hits": [],
+        "time": "110,98",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "0",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 1,
+        "pdfNr": "51",
+        "pdfCarNo": "48",
+        "pdfUnmappedHits": [
+          "19B",
+          "19C"
+        ]
+      },
+      "46": {
+        "hits": [
+          "5",
+          "9",
+          "10",
+          "13"
+        ],
+        "time": "118,01",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "12",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 7,
+        "pdfNr": "52",
+        "pdfCarNo": "50",
+        "pdfUnmappedHits": []
+      },
+      "47": {
+        "hits": [
+          "8"
+        ],
+        "time": "115,88",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 3,
+        "pdfNr": "53",
+        "pdfCarNo": "51",
+        "pdfUnmappedHits": []
+      },
+      "48": {
+        "hits": [
+          "11"
+        ],
+        "time": "124,48",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 5,
+        "pdfNr": "54",
+        "pdfCarNo": "52",
+        "pdfUnmappedHits": []
+      },
+      "49": {
+        "hits": [
+          "1",
+          "2",
+          "3",
+          "8"
+        ],
+        "time": "120,2",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "12",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 8,
+        "pdfNr": "55",
+        "pdfCarNo": "53",
+        "pdfUnmappedHits": []
+      },
+      "50": {
+        "hits": [
+          "13"
+        ],
+        "time": "123,68",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 4,
+        "pdfNr": "56",
+        "pdfCarNo": "54",
+        "pdfUnmappedHits": []
+      },
+      "51": {
+        "hits": [
+          "5",
+          "8",
+          "10",
+          "11"
+        ],
+        "time": "132,97",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "13.99",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 9,
+        "pdfNr": "57",
+        "pdfCarNo": "55",
+        "pdfUnmappedHits": []
+      },
+      "52": {
+        "hits": [
+          "8",
+          "9"
+        ],
+        "time": "146,78",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "14.89",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 10,
+        "pdfNr": "58",
+        "pdfCarNo": "56",
+        "pdfUnmappedHits": []
+      },
+      "53": {
+        "hits": [
+          "11"
+        ],
+        "time": "134,42",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "5.71",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 6,
+        "pdfNr": "59",
+        "pdfCarNo": "57",
+        "pdfUnmappedHits": []
+      },
+      "54": {
+        "hits": [],
+        "time": "114,16",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "0",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 2,
+        "pdfNr": "60",
+        "pdfCarNo": "58",
+        "pdfUnmappedHits": []
+      }
+    },
+    "round2": {
+      "0": {
+        "hits": [
+          "8",
+          "12",
+          "14"
+        ],
+        "time": "166,62",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "15",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 7,
+        "pdfNr": "8",
+        "pdfCarNo": "1",
+        "pdfUnmappedHits": []
+      },
+      "1": {
+        "hits": [],
+        "time": "",
+        "base": 175,
+        "other": 0,
+        "status": "Feladta",
+        "total": "Feladta",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": null,
+        "pdfNr": "2",
+        "pdfCarNo": "2",
+        "pdfUnmappedHits": []
+      },
+      "2": {
+        "hits": [],
+        "time": "179,53",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "2.27",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 1,
+        "pdfNr": "6",
+        "pdfCarNo": "3",
+        "pdfUnmappedHits": []
+      },
+      "3": {
+        "hits": [],
+        "time": "175,16",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "6.08",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 6,
+        "pdfNr": "3",
+        "pdfCarNo": "4",
+        "pdfUnmappedHits": []
+      },
+      "4": {
+        "hits": [
+          "8",
+          "10"
+        ],
+        "time": "165,9",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "6",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 4,
+        "pdfNr": "7",
+        "pdfCarNo": "5",
+        "pdfUnmappedHits": []
+      },
+      "5": {
+        "hits": [
+          "5"
+        ],
+        "time": "167,48",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 2,
+        "pdfNr": "4",
+        "pdfCarNo": "6",
+        "pdfUnmappedHits": []
+      },
+      "6": {
+        "hits": [
+          "10"
+        ],
+        "time": "168,77",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "6",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 5,
+        "pdfNr": "1",
+        "pdfCarNo": "7",
+        "pdfUnmappedHits": []
+      },
+      "7": {
+        "hits": [],
+        "time": "181,36",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "3.18",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 3,
+        "pdfNr": "5",
+        "pdfCarNo": "8",
+        "pdfUnmappedHits": []
+      },
+      "8": {
+        "hits": [
+          "10",
+          "11"
+        ],
+        "time": "183",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "7.5",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 10,
+        "pdfNr": "19",
+        "pdfCarNo": "10",
+        "pdfUnmappedHits": []
+      },
+      "9": {
+        "hits": [
+          "11"
+        ],
+        "time": "188,96",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "7.48",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 9,
+        "pdfNr": "29",
+        "pdfCarNo": "11",
+        "pdfUnmappedHits": []
+      },
+      "10": {
+        "hits": [
+          "6",
+          "9",
+          "12"
+        ],
+        "time": "185,72",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "14.86",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 25,
+        "pdfNr": "38",
+        "pdfCarNo": "12",
+        "pdfUnmappedHits": []
+      },
+      "11": {
+        "hits": [
+          "8",
+          "9"
+        ],
+        "time": "193,2",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "12.6",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 21,
+        "pdfNr": "14",
+        "pdfCarNo": "13",
+        "pdfUnmappedHits": []
+      },
+      "12": {
+        "hits": [
+          "8",
+          "10"
+        ],
+        "time": "173,04",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "6",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 6,
+        "pdfNr": "28",
+        "pdfCarNo": "14",
+        "pdfUnmappedHits": []
+      },
+      "13": {
+        "hits": [
+          "8"
+        ],
+        "time": "179,64",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "9",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 14,
+        "pdfNr": "24",
+        "pdfCarNo": "15",
+        "pdfUnmappedHits": []
+      },
+      "14": {
+        "hits": [
+          "2",
+          "5",
+          "8"
+        ],
+        "time": "208,92",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "26.46",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 30,
+        "pdfNr": "12",
+        "pdfCarNo": "16",
+        "pdfUnmappedHits": []
+      },
+      "15": {
+        "hits": [
+          "2",
+          "10"
+        ],
+        "time": "161,9",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "9",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 13,
+        "pdfNr": "36",
+        "pdfCarNo": "17",
+        "pdfUnmappedHits": []
+      },
+      "16": {
+        "hits": [
+          "11"
+        ],
+        "time": "178,5",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "12",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 20,
+        "pdfNr": "26",
+        "pdfCarNo": "18",
+        "pdfUnmappedHits": []
+      },
+      "17": {
+        "hits": [
+          "5",
+          "11"
+        ],
+        "time": "180,48",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "18.24",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 27,
+        "pdfNr": "23",
+        "pdfCarNo": "19",
+        "pdfUnmappedHits": []
+      },
+      "18": {
+        "hits": [
+          "6"
+        ],
+        "time": "183,18",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "4.59",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 5,
+        "pdfNr": "16",
+        "pdfCarNo": "20",
+        "pdfUnmappedHits": []
+      },
+      "19": {
+        "hits": [
+          "4",
+          "8"
+        ],
+        "time": "187,82",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "9.91",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 17,
+        "pdfNr": "20",
+        "pdfCarNo": "21",
+        "pdfUnmappedHits": []
+      },
+      "20": {
+        "hits": [],
+        "time": "180,86",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "3.43",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 4,
+        "pdfNr": "31",
+        "pdfCarNo": "22",
+        "pdfUnmappedHits": []
+      },
+      "21": {
+        "hits": [
+          "8",
+          "10"
+        ],
+        "time": "190,16",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "14.08",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 24,
+        "pdfNr": "27",
+        "pdfCarNo": "23",
+        "pdfUnmappedHits": []
+      },
+      "22": {
+        "hits": [],
+        "time": "176,76",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 2,
+        "pdfNr": "33",
+        "pdfCarNo": "24",
+        "pdfUnmappedHits": []
+      },
+      "23": {
+        "hits": [
+          "9"
+        ],
+        "time": "181,14",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "9.57",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 16,
+        "pdfNr": "22",
+        "pdfCarNo": "25",
+        "pdfUnmappedHits": []
+      },
+      "24": {
+        "hits": [
+          "8",
+          "10",
+          "11",
+          "14"
+        ],
+        "time": "189,28",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "19.64",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 28,
+        "pdfNr": "34",
+        "pdfCarNo": "26",
+        "pdfUnmappedHits": []
+      },
+      "25": {
+        "hits": [],
+        "time": "178,16",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 3,
+        "pdfNr": "17",
+        "pdfCarNo": "27",
+        "pdfUnmappedHits": []
+      },
+      "26": {
+        "hits": [
+          "3",
+          "8",
+          "9"
+        ],
+        "time": "188,18",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "22.09",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 29,
+        "pdfNr": "15",
+        "pdfCarNo": "28",
+        "pdfUnmappedHits": []
+      },
+      "27": {
+        "hits": [
+          "9",
+          "12"
+        ],
+        "time": "174,6",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "12",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 19,
+        "pdfNr": "30",
+        "pdfCarNo": "29",
+        "pdfUnmappedHits": []
+      },
+      "28": {
+        "hits": [],
+        "time": "189,22",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "7.61",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 11,
+        "pdfNr": "39",
+        "pdfCarNo": "31",
+        "pdfUnmappedHits": []
+      },
+      "29": {
+        "hits": [],
+        "time": "178,46",
+        "base": "180",
+        "other": "0",
+        "status": "Normál",
+        "total": "0.00 pont",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 8,
+        "pdfNr": "40",
+        "pdfCarNo": "32",
+        "pdfUnmappedHits": []
+      },
+      "30": {
+        "hits": [
+          "1"
+        ],
+        "time": "190,89",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "8.44",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 12,
+        "pdfNr": "18",
+        "pdfCarNo": "33",
+        "pdfUnmappedHits": []
+      },
+      "31": {
+        "hits": [
+          "9"
+        ],
+        "time": "195,92",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "13.96",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 23,
+        "pdfNr": "32",
+        "pdfCarNo": "34",
+        "pdfUnmappedHits": []
+      },
+      "32": {
+        "hits": [
+          "3",
+          "10",
+          "13"
+        ],
+        "time": "173,72",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "18",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 26,
+        "pdfNr": "25",
+        "pdfCarNo": "35",
+        "pdfUnmappedHits": []
+      },
+      "33": {
+        "hits": [],
+        "time": "176,55",
+        "base": "180",
+        "other": "0",
+        "status": "Normál",
+        "total": "0.00 pont",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 1,
+        "pdfNr": "41",
+        "pdfCarNo": "36",
+        "pdfUnmappedHits": []
+      },
+      "34": {
+        "hits": [],
+        "time": "195,12",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "13.56",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 22,
+        "pdfNr": "21",
+        "pdfCarNo": "37",
+        "pdfUnmappedHits": []
+      },
+      "35": {
+        "hits": [],
+        "time": "192,04",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "9.02",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 15,
+        "pdfNr": "35",
+        "pdfCarNo": "38",
+        "pdfUnmappedHits": []
+      },
+      "36": {
+        "hits": [],
+        "time": "",
+        "base": 180,
+        "other": 0,
+        "status": "Feladta",
+        "total": "Feladta",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": null,
+        "pdfNr": "11",
+        "pdfCarNo": "39",
+        "pdfUnmappedHits": []
+      },
+      "37": {
+        "hits": [],
+        "time": "182,69",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "10.35",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": 18,
+        "pdfNr": "13",
+        "pdfCarNo": "40",
+        "pdfUnmappedHits": []
+      },
+      "38": {
+        "hits": [
+          "11",
+          "13"
+        ],
+        "time": "173,93",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "6",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 7,
+        "pdfNr": "37",
+        "pdfCarNo": "41",
+        "pdfUnmappedHits": []
+      },
+      "39": {
+        "hits": [],
+        "time": "",
+        "base": 180,
+        "other": 0,
+        "status": "Feladta",
+        "total": "Feladta",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.797Z",
+        "pdfPlace": null,
+        "pdfNr": "10",
+        "pdfCarNo": "42",
+        "pdfUnmappedHits": []
+      },
+      "40": {
+        "hits": [
+          "8"
+        ],
+        "time": "112,52",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 2,
+        "pdfNr": "44",
+        "pdfCarNo": "43",
+        "pdfUnmappedHits": []
+      },
+      "41": {
+        "hits": [
+          "3",
+          "8",
+          "11"
+        ],
+        "time": "125,42",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "10.21",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 5,
+        "pdfNr": "43",
+        "pdfCarNo": "44",
+        "pdfUnmappedHits": []
+      },
+      "42": {
+        "hits": [
+          "11",
+          "13"
+        ],
+        "time": "109,12",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "6",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 4,
+        "pdfNr": "45",
+        "pdfCarNo": "45",
+        "pdfUnmappedHits": []
+      },
+      "43": {
+        "hits": [
+          "10"
+        ],
+        "time": "121,14",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 3,
+        "pdfNr": "46",
+        "pdfCarNo": "46",
+        "pdfUnmappedHits": []
+      },
+      "44": {
+        "hits": [
+          "14"
+        ],
+        "time": "102,19",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 1,
+        "pdfNr": "42",
+        "pdfCarNo": "47",
+        "pdfUnmappedHits": []
+      },
+      "45": {
+        "hits": [
+          "11"
+        ],
+        "time": "110,64",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 3,
+        "pdfNr": "56",
+        "pdfCarNo": "48",
+        "pdfUnmappedHits": []
+      },
+      "46": {
+        "hits": [
+          "5"
+        ],
+        "time": "129,38",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "3.19",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 4,
+        "pdfNr": "50",
+        "pdfCarNo": "50",
+        "pdfUnmappedHits": []
+      },
+      "47": {
+        "hits": [
+          "10",
+          "11",
+          "12"
+        ],
+        "time": "118,98",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "9",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 6,
+        "pdfNr": "54",
+        "pdfCarNo": "51",
+        "pdfUnmappedHits": []
+      },
+      "48": {
+        "hits": [
+          "2",
+          "9",
+          "13"
+        ],
+        "time": "125,94",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "9",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 7,
+        "pdfNr": "52",
+        "pdfCarNo": "52",
+        "pdfUnmappedHits": []
+      },
+      "49": {
+        "hits": [
+          "2",
+          "8"
+        ],
+        "time": "117,9",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "9",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 5,
+        "pdfNr": "49",
+        "pdfCarNo": "53",
+        "pdfUnmappedHits": []
+      },
+      "50": {
+        "hits": [],
+        "time": "126,06",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "0",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 2,
+        "pdfNr": "53",
+        "pdfCarNo": "54",
+        "pdfUnmappedHits": []
+      },
+      "51": {
+        "hits": [
+          "11",
+          "13"
+        ],
+        "time": "132,64",
+        "base": 129,
+        "other": 3,
+        "status": "Normál",
+        "total": "10.82",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 9,
+        "pdfNr": "48",
+        "pdfCarNo": "55",
+        "pdfUnmappedHits": []
+      },
+      "52": {
+        "hits": [],
+        "time": "",
+        "base": 129,
+        "other": 0,
+        "status": "Feladta",
+        "total": "Feladta",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": null,
+        "pdfNr": "47",
+        "pdfCarNo": "56",
+        "pdfUnmappedHits": []
+      },
+      "53": {
+        "hits": [
+          "7",
+          "11",
+          "13"
+        ],
+        "time": "131,17",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "10.08",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 8,
+        "pdfNr": "51",
+        "pdfCarNo": "57",
+        "pdfUnmappedHits": []
+      },
+      "54": {
+        "hits": [],
+        "time": "114,86",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "0",
+        "importedFromPdf": "Pocsaj jegyzőkönyv II. ford..pdf",
+        "importedAt": "2026-12-14T12:49:12.798Z",
+        "pdfPlace": 1,
+        "pdfNr": "55",
+        "pdfCarNo": "58",
+        "pdfUnmappedHits": []
+      }
+    },
+    "tie": {
+      "29": {
+        "hits": [],
+        "time": "110,55",
+        "base": "118",
+        "other": "0",
+        "status": "Normál",
+        "total": "0.00 pont"
+      },
+      "33": {
+        "hits": [
+          "6"
+        ],
+        "time": "100,44",
+        "base": "118",
+        "other": "0",
+        "status": "Normál",
+        "total": "3.00 pont"
+      }
+    }
   },
   "roundOrders": {
-    "round1": [],
-    "round2": [],
-    "tie": []
+    "round1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "round2": [
+      1,
+      6,
+      3,
+      5,
+      7,
+      2,
+      4,
+      0,
+      36,
+      39,
+      14,
+      37,
+      11,
+      26,
+      25,
+      30,
+      8,
+      19,
+      34,
+      23,
+      17,
+      13,
+      32,
+      16,
+      21,
+      12,
+      9,
+      27,
+      20,
+      31,
+      22,
+      24,
+      18,
+      35,
+      15,
+      38,
+      10,
+      28,
+      29,
+      33,
+      44,
+      41,
+      40,
+      42,
+      43,
+      52,
+      51,
+      46,
+      49,
+      53,
+      47,
+      48,
+      50,
+      45,
+      54
+    ],
+    "tie": [
+      29,
+      33
+    ]
   },
   "startSchedule": {
-    "type": "obstacle",
+    "type": "two",
     "roundStartTimes": {
       "round1": "09:00",
       "round2": "09:00",
@@ -87,16 +3971,2975 @@
     "round2StartlistStatus": "Tervezett startlista"
   },
   "round2StartlistStatus": "Tervezett startlista",
-  "results": [],
-  "selectedResultStage": "round1",
+  "results": [
+    {
+      "entrant": {
+        "no": "48",
+        "name": "Futó András",
+        "club": "Pocsaji Lovasbarátok SE",
+        "ig": "56024",
+        "cat": "Kettesfogat CAN-D (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [],
+        "time": "110,98",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "0",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 1,
+        "pdfNr": "51",
+        "pdfCarNo": "48",
+        "pdfUnmappedHits": [
+          "19B",
+          "19C"
+        ]
+      }
+    },
+    {
+      "entrant": {
+        "no": "58",
+        "name": "Borsi Bendegúz Tibor",
+        "club": "Kovács-Major Sportegyesület",
+        "ig": "65613",
+        "cat": "Kettesfogat CAN-D (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [],
+        "time": "114,16",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "0",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 2,
+        "pdfNr": "60",
+        "pdfCarNo": "58",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "46",
+        "name": "Nagy Alexandra",
+        "club": "DHF SE Hajdúbösz.",
+        "ig": "68504",
+        "cat": "Póni kettesfogat CAN-D (P2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [],
+        "time": "114,7",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "0",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 1,
+        "pdfNr": "48",
+        "pdfCarNo": "46",
+        "pdfUnmappedHits": [
+          "19B",
+          "19C"
+        ]
+      }
+    },
+    {
+      "entrant": {
+        "no": "45",
+        "name": "Gáti István",
+        "club": "Hajdúszováti Lovasbarátok E",
+        "ig": "68017",
+        "cat": "Póni kettesfogat CAN-D (P2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [],
+        "time": "117,3",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "0",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 2,
+        "pdfNr": "47",
+        "pdfCarNo": "45",
+        "pdfUnmappedHits": [
+          "19B",
+          "19C"
+        ]
+      }
+    },
+    {
+      "entrant": {
+        "no": "36",
+        "name": "Kiss Sándor",
+        "club": "Vámosgyörki SE",
+        "ig": "41506",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [],
+        "time": "167,98",
+        "base": "180",
+        "other": "0",
+        "status": "Normál",
+        "total": "0.00 pont",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 1,
+        "pdfNr": "38",
+        "pdfCarNo": "36",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "32",
+        "name": "Kovács Lénárd",
+        "club": "Besenyőtelki LHE",
+        "ig": "50259",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [],
+        "time": "178,98",
+        "base": "180",
+        "other": "0",
+        "status": "Normál",
+        "total": "0.00 pont",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 2,
+        "pdfNr": "34",
+        "pdfCarNo": "32",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "51",
+        "name": "Pazurik Csilla",
+        "club": "Fülöpi HLE",
+        "ig": "68052",
+        "cat": "Kettesfogat CAN-D (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "8"
+        ],
+        "time": "115,88",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 3,
+        "pdfNr": "53",
+        "pdfCarNo": "51",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "43",
+        "name": "Rácz József",
+        "club": "Hajdúszováti Lovasbarátok E",
+        "ig": "68031",
+        "cat": "Póni kettesfogat CAN-D (P2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "10"
+        ],
+        "time": "118,86",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 3,
+        "pdfNr": "45",
+        "pdfCarNo": "43",
+        "pdfUnmappedHits": [
+          "19B",
+          "19C"
+        ]
+      }
+    },
+    {
+      "entrant": {
+        "no": "54",
+        "name": "Fróna Jázmin",
+        "club": "DHF SE Hajdúbösz.",
+        "ig": "68357",
+        "cat": "Kettesfogat CAN-D (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "13"
+        ],
+        "time": "123,68",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 4,
+        "pdfNr": "56",
+        "pdfCarNo": "54",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "52",
+        "name": "Hegyesi Zoltán",
+        "club": "Pocsaji Lovasbarátok SE",
+        "ig": "49747",
+        "cat": "Kettesfogat CAN-D (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "11"
+        ],
+        "time": "124,48",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "3",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 5,
+        "pdfNr": "54",
+        "pdfCarNo": "52",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "44",
+        "name": "Juhász Judit",
+        "club": "Hajdúszováti Lovasbarátok E",
+        "ig": "47009",
+        "cat": "Póni kettesfogat CAN-D (P2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [],
+        "time": "130,14",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "3.57",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 4,
+        "pdfNr": "46",
+        "pdfCarNo": "44",
+        "pdfUnmappedHits": [
+          "19B",
+          "19C"
+        ]
+      }
+    },
+    {
+      "entrant": {
+        "no": "31",
+        "name": "Futó Lara Dóra",
+        "club": "Pocsaji Lovasbarátok SE",
+        "ig": "65576",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "19C"
+        ],
+        "time": "183,04",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "4.52",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 3,
+        "pdfNr": "33",
+        "pdfCarNo": "31",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "12",
+        "name": "Papcsák András",
+        "club": "Napkori Hagyományőrző LK",
+        "ig": "46338",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "9"
+        ],
+        "time": "183,58",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "4.79",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 4,
+        "pdfNr": "15",
+        "pdfCarNo": "12",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "57",
+        "name": "Bálega Fanni",
+        "club": "Fülöpi HLE",
+        "ig": "58546",
+        "cat": "Kettesfogat CAN-D (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "11"
+        ],
+        "time": "134,42",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "5.71",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 6,
+        "pdfNr": "59",
+        "pdfCarNo": "57",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "1",
+        "name": "Gyöngyösi Zsigmond",
+        "club": "DHF SE Hajdúbösz.",
+        "ig": "65878",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [],
+        "time": "186,48",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "5.74",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 1,
+        "pdfNr": "1",
+        "pdfCarNo": "1",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "47",
+        "name": "Oláh Gyula",
+        "club": "Pocsaji Lovasbarátok SE",
+        "ig": "50018",
+        "cat": "Póni kettesfogat CAN-D (P2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "8",
+          "10"
+        ],
+        "time": "112,1",
+        "base": 123,
+        "other": 0,
+        "status": "Normál",
+        "total": "6",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 5,
+        "pdfNr": "49",
+        "pdfCarNo": "47",
+        "pdfUnmappedHits": [
+          "19B",
+          "19C"
+        ]
+      }
+    },
+    {
+      "entrant": {
+        "no": "41",
+        "name": "Pazurik István",
+        "club": "Fülöpi HLE",
+        "ig": "50377",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "3",
+          "10"
+        ],
+        "time": "173,67",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "6",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 5,
+        "pdfNr": "43",
+        "pdfCarNo": "41",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "17",
+        "name": "Dudits Pál",
+        "club": "Carmen Lovas SE",
+        "ig": "43950",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "1",
+          "19B"
+        ],
+        "time": "177,16",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "6",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 6,
+        "pdfNr": "20",
+        "pdfCarNo": "17",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "5",
+        "name": "Tóth Izabella",
+        "club": "Hajdúsági Hagyományőrző Lovas Klub",
+        "ig": "56188",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "8"
+        ],
+        "time": "181,4",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "6.2",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 2,
+        "pdfNr": "5",
+        "pdfCarNo": "5",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "38",
+        "name": "Antal Sándor",
+        "club": "Hajdúsági Hagyományőrző Lovas Klub",
+        "ig": "47101",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "15D"
+        ],
+        "time": "188,46",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "7.23",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 7,
+        "pdfNr": "40",
+        "pdfCarNo": "38",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "20",
+        "name": "Antal Máté",
+        "club": "Hajdúsági Hagyományőrző Lovas Klub",
+        "ig": "47753",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "11",
+          "19D"
+        ],
+        "time": "183,43",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "7.72",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 8,
+        "pdfNr": "23",
+        "pdfCarNo": "20",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "3",
+        "name": "Kádár Ádám",
+        "club": "Hajdúszováti Lovasbarátok E",
+        "ig": "65283",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [],
+        "time": "190,44",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "7.72",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 3,
+        "pdfNr": "3",
+        "pdfCarNo": "3",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "26",
+        "name": "Dudits Irma Luca",
+        "club": "Carmen Lovas SE",
+        "ig": "52463",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "5",
+          "10"
+        ],
+        "time": "183,79",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "7.9",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 9,
+        "pdfNr": "29",
+        "pdfCarNo": "26",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "8",
+        "name": "Gáti Csende",
+        "club": "Hajdúszováti Lovasbarátok E",
+        "ig": "60624",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "14"
+        ],
+        "time": "186,36",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "8.68",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 4,
+        "pdfNr": "8",
+        "pdfCarNo": "8",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "24",
+        "name": "Fridel Balázs Norbert",
+        "club": "Boldizsár Lovastanya Egyesület",
+        "ig": "50969",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "13",
+          "16",
+          "20"
+        ],
+        "time": "178,1",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "9",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 10,
+        "pdfNr": "27",
+        "pdfCarNo": "24",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "34",
+        "name": "Gulyás Zsolt Tamás",
+        "club": "Guido Lovaspark Egyesület",
+        "ig": "50750",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "10",
+          "15D"
+        ],
+        "time": "186,52",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "9.26",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 11,
+        "pdfNr": "36",
+        "pdfCarNo": "34",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "22",
+        "name": "Czirják Imre",
+        "club": "Arany Zabla LE",
+        "ig": "63181",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "9",
+          "13",
+          "15A"
+        ],
+        "time": "180,63",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "9.31",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 12,
+        "pdfNr": "25",
+        "pdfCarNo": "22",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "29",
+        "name": "Verdes Gábor",
+        "club": "Tiszatardosi Hagyományőrző LSE",
+        "ig": "67511",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "10",
+          "18",
+          "19D"
+        ],
+        "time": "181,88",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "9.94",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 13,
+        "pdfNr": "32",
+        "pdfCarNo": "29",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "11",
+        "name": "Lévai Zsombor",
+        "club": "ROU",
+        "ig": "K20513",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "4",
+          "15A"
+        ],
+        "time": "189,18",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "10.59",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 14,
+        "pdfNr": "14",
+        "pdfCarNo": "11",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "6",
+        "name": "Dobó Imre",
+        "club": "DHF SE Hajdúbösz.",
+        "ig": "47058",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "8",
+          "13",
+          "19B"
+        ],
+        "time": "178,49",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "10.75",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 5,
+        "pdfNr": "6",
+        "pdfCarNo": "6",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "14",
+        "name": "Fórizs István",
+        "club": "Tisza-Menti Lovas Sportkör",
+        "ig": "47429",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "11",
+          "19B"
+        ],
+        "time": "179,86",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "11",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 15,
+        "pdfNr": "17",
+        "pdfCarNo": "14",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "50",
+        "name": "Tóth József",
+        "club": "Pocsaji Lovasbarátok SE",
+        "ig": "52107",
+        "cat": "Kettesfogat CAN-D (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "5",
+          "9",
+          "10",
+          "13"
+        ],
+        "time": "118,01",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "12",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 7,
+        "pdfNr": "52",
+        "pdfCarNo": "50",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "53",
+        "name": "Buta Manuela",
+        "club": "ROU",
+        "ig": "K20549",
+        "cat": "Kettesfogat CAN-D (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "1",
+          "2",
+          "3",
+          "8"
+        ],
+        "time": "120,2",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "12",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 8,
+        "pdfNr": "55",
+        "pdfCarNo": "53",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "23",
+        "name": "Kalmár Péter",
+        "club": "Pocsaji Lovasbarátok SE",
+        "ig": "48363",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "3"
+        ],
+        "time": "198,5",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "12.25",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 16,
+        "pdfNr": "26",
+        "pdfCarNo": "23",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "18",
+        "name": "Sziki Sándor",
+        "club": "Lovas- és Fogat SZI SE",
+        "ig": "60771",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "11",
+          "15A",
+          "15D",
+          "19B"
+        ],
+        "time": "180,72",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "12.36",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 17,
+        "pdfNr": "21",
+        "pdfCarNo": "18",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "35",
+        "name": "Buta Attila",
+        "club": "ROU",
+        "ig": "K20548",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "4",
+          "9",
+          "11"
+        ],
+        "time": "189,34",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "13.67",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 18,
+        "pdfNr": "37",
+        "pdfCarNo": "35",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "15",
+        "name": "Fabók Péter Béla",
+        "club": "Gyula Farm Miskolc LSK",
+        "ig": "60794",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "9",
+          "10",
+          "17",
+          "18"
+        ],
+        "time": "183,64",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "13.82",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 19,
+        "pdfNr": "18",
+        "pdfCarNo": "15",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "19",
+        "name": "Beri Tibor",
+        "club": "Tiszatardosi Hagyományőrző LSE",
+        "ig": "47797",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "8",
+          "10",
+          "13",
+          "19C"
+        ],
+        "time": "183,66",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "13.83",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 20,
+        "pdfNr": "22",
+        "pdfCarNo": "19",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "55",
+        "name": "Kolozsvári Dániel",
+        "club": "ROU",
+        "ig": "K20539",
+        "cat": "Kettesfogat CAN-D (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "5",
+          "8",
+          "10",
+          "11"
+        ],
+        "time": "132,97",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "13.99",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 9,
+        "pdfNr": "57",
+        "pdfCarNo": "55",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "25",
+        "name": "Hevesi Sándor",
+        "club": "Pocsaji Lovasbarátok SE",
+        "ig": "50021",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "6",
+          "15B"
+        ],
+        "time": "196,16",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "14.08",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 21,
+        "pdfNr": "28",
+        "pdfCarNo": "25",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "37",
+        "name": "Fróna Antal",
+        "club": "DHF SE Hajdúbösz.",
+        "ig": "46358",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "3",
+          "8",
+          "12"
+        ],
+        "time": "190,37",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "14.19",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 22,
+        "pdfNr": "39",
+        "pdfCarNo": "37",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "4",
+        "name": "Péter Boglárka",
+        "club": "DHF SE Hajdúbösz.",
+        "ig": "63354",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "8",
+          "9"
+        ],
+        "time": "192,74",
+        "base": 175,
+        "other": 0,
+        "status": "Normál",
+        "total": "14.87",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 6,
+        "pdfNr": "4",
+        "pdfCarNo": "4",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "56",
+        "name": "Sziki Anna Alíz",
+        "club": "ROU",
+        "ig": "K20546",
+        "cat": "Kettesfogat CAN-D (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "8",
+          "9"
+        ],
+        "time": "146,78",
+        "base": 129,
+        "other": 0,
+        "status": "Normál",
+        "total": "14.89",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 10,
+        "pdfNr": "58",
+        "pdfCarNo": "56",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "21",
+        "name": "Kovács Bálint",
+        "club": "Tiszaföldvári Lovas Klub SE",
+        "ig": "52127",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "7",
+          "11"
+        ],
+        "time": "197,92",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "14.96",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 23,
+        "pdfNr": "24",
+        "pdfCarNo": "21",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "10",
+        "name": "Balogh Ferenc",
+        "club": "Nyírbátori Lovas E.",
+        "ig": "60783",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "10",
+          "11",
+          "15D",
+          "18",
+          "20"
+        ],
+        "time": "183,28",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "16.64",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 24,
+        "pdfNr": "13",
+        "pdfCarNo": "10",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "33",
+        "name": "Molnár Lajos",
+        "club": "DHF SE Hajdúbösz.",
+        "ig": "47697",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "8",
+          "19B",
+          "19C"
+        ],
+        "time": "196,34",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "17.17",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 25,
+        "pdfNr": "35",
+        "pdfCarNo": "33",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "27",
+        "name": "Domokos Sándor",
+        "club": "Pocsaji Lovasbarátok SE",
+        "ig": "47054",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "3",
+          "6",
+          "10",
+          "15A",
+          "15D"
+        ],
+        "time": "184,76",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "17.38",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 26,
+        "pdfNr": "30",
+        "pdfCarNo": "27",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "28",
+        "name": "Bede István Mihály",
+        "club": "ROU",
+        "ig": "K20215",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "9",
+          "10",
+          "19B"
+        ],
+        "time": "203,64",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "20.82",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 27,
+        "pdfNr": "31",
+        "pdfCarNo": "28",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "13",
+        "name": "ifj. Hegyesi Zoltán",
+        "club": "Pocsaji Lovasbarátok SE",
+        "ig": "50549",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "1",
+          "14",
+          "16"
+        ],
+        "time": "207,82",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "22.91",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 28,
+        "pdfNr": "16",
+        "pdfCarNo": "13",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "40",
+        "name": "Fodor István",
+        "club": "Pocsaji Lovasbarátok SE",
+        "ig": "50017",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "3",
+          "8",
+          "9",
+          "14",
+          "15B",
+          "15D",
+          "19B",
+          "20"
+        ],
+        "time": "168,1",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "24",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": 29,
+        "pdfNr": "42",
+        "pdfCarNo": "40",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "16",
+        "name": "Bálega Sándor",
+        "club": "Fülöpi HLE",
+        "ig": "58514",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "2",
+          "4",
+          "8",
+          "10",
+          "18"
+        ],
+        "time": "209,25",
+        "base": 180,
+        "other": 0,
+        "status": "Normál",
+        "total": "29.63",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": 30,
+        "pdfNr": "19",
+        "pdfCarNo": "16",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "2",
+        "name": "Lakatos Raymond",
+        "club": "ROU",
+        "ig": "K20538",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [],
+        "time": "",
+        "base": 175,
+        "other": 0,
+        "status": "Feladta",
+        "total": "Feladta",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": null,
+        "pdfNr": "2",
+        "pdfCarNo": "2",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "7",
+        "name": "Páska Nensi",
+        "club": "Hajdúszováti Lovasbarátok E",
+        "ig": "60315",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [],
+        "time": "",
+        "base": 175,
+        "other": 0,
+        "status": "Kizárt",
+        "total": "Kizárt",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.185Z",
+        "pdfPlace": null,
+        "pdfNr": "7",
+        "pdfCarNo": "7",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "39",
+        "name": "Tóth Zoltán",
+        "club": "Boldizsár Lovastanya Egyesület",
+        "ig": "69663",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [],
+        "time": "",
+        "base": 180,
+        "other": 0,
+        "status": "Feladta",
+        "total": "Feladta",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": null,
+        "pdfNr": "41",
+        "pdfCarNo": "39",
+        "pdfUnmappedHits": []
+      }
+    },
+    {
+      "entrant": {
+        "no": "42",
+        "name": "Borsi Tamás",
+        "club": "Kovács-Major Sportegyesület",
+        "ig": "41656",
+        "cat": "Kettesfogat CAN-C (H2)",
+        "vk": false
+      },
+      "score": {
+        "hits": [
+          "11",
+          "19B",
+          "19C"
+        ],
+        "time": "",
+        "base": 180,
+        "other": 0,
+        "status": "Feladta",
+        "total": "Feladta",
+        "importedFromPdf": "Pocsaj jegyzőkönyv I. ford..pdf",
+        "importedAt": "2026-12-14T11:42:13.186Z",
+        "pdfPlace": null,
+        "pdfNr": "44",
+        "pdfCarNo": "42",
+        "pdfUnmappedHits": []
+      }
+    }
+  ],
+  "selectedResultStage": "tie",
   "onlineFinalResults": {
     "source": "program-eredmeny-osszevetes-vegeredmeny",
-    "categories": []
+    "categories": [
+      {
+        "category": "Póni kettesfogat CAN-C (P2)",
+        "hasTie": false,
+        "rows": [
+          {
+            "overallPlace": 1,
+            "name": "Kádár Ádám",
+            "club": "Hajdúszováti Lovasbarátok E",
+            "round1": {
+              "status": "Normál",
+              "time": "190,44",
+              "total": "7.72",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "179,53",
+              "total": "2.27",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "369.97",
+              "total": "9.99",
+              "completedRounds": 2
+            },
+            "combinedPlace": 1,
+            "tie": null,
+            "finalPlace": 1
+          },
+          {
+            "overallPlace": 2,
+            "name": "Gáti Csende",
+            "club": "Hajdúszováti Lovasbarátok E",
+            "round1": {
+              "status": "Normál",
+              "time": "186,36",
+              "total": "8.68",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "181,36",
+              "total": "3.18",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "367.72",
+              "total": "11.86",
+              "completedRounds": 2
+            },
+            "combinedPlace": 2,
+            "tie": null,
+            "finalPlace": 2
+          },
+          {
+            "overallPlace": 3,
+            "name": "Tóth Izabella",
+            "club": "Hajdúsági Hagyományőrző Lovas Klub",
+            "round1": {
+              "status": "Normál",
+              "time": "181,4",
+              "total": "6.2",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "165,9",
+              "total": "6",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "347.30",
+              "total": "12.20",
+              "completedRounds": 2
+            },
+            "combinedPlace": 3,
+            "tie": null,
+            "finalPlace": 3
+          },
+          {
+            "overallPlace": 4,
+            "name": "Dobó Imre",
+            "club": "DHF SE Hajdúbösz.",
+            "round1": {
+              "status": "Normál",
+              "time": "178,49",
+              "total": "10.75",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "167,48",
+              "total": "3",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "345.97",
+              "total": "13.75",
+              "completedRounds": 2
+            },
+            "combinedPlace": 4,
+            "tie": null,
+            "finalPlace": 4
+          },
+          {
+            "overallPlace": 5,
+            "name": "Gyöngyösi Zsigmond",
+            "club": "DHF SE Hajdúbösz.",
+            "round1": {
+              "status": "Normál",
+              "time": "186,48",
+              "total": "5.74",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "166,62",
+              "total": "15",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "353.10",
+              "total": "20.74",
+              "completedRounds": 2
+            },
+            "combinedPlace": 5,
+            "tie": null,
+            "finalPlace": 5
+          },
+          {
+            "overallPlace": 6,
+            "name": "Péter Boglárka",
+            "club": "DHF SE Hajdúbösz.",
+            "round1": {
+              "status": "Normál",
+              "time": "192,74",
+              "total": "14.87",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "175,16",
+              "total": "6.08",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "367.90",
+              "total": "20.95",
+              "completedRounds": 2
+            },
+            "combinedPlace": 6,
+            "tie": null,
+            "finalPlace": 6
+          },
+          {
+            "overallPlace": null,
+            "name": "Páska Nensi",
+            "club": "Hajdúszováti Lovasbarátok E",
+            "round1": {
+              "status": "Kizárt",
+              "time": "",
+              "total": "Kizárt",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "168,77",
+              "total": "6",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Kizárt",
+              "time": null,
+              "total": null,
+              "completedRounds": 1
+            },
+            "combinedPlace": null,
+            "tie": null,
+            "finalPlace": null
+          },
+          {
+            "overallPlace": null,
+            "name": "Lakatos Raymond",
+            "club": "ROU",
+            "round1": {
+              "status": "Feladta",
+              "time": "",
+              "total": "Feladta",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Feladta",
+              "time": "",
+              "total": "Feladta",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Feladta",
+              "time": null,
+              "total": null,
+              "completedRounds": 0
+            },
+            "combinedPlace": null,
+            "tie": null,
+            "finalPlace": null
+          }
+        ]
+      },
+      {
+        "category": "Kettesfogat CAN-C (H2)",
+        "hasTie": true,
+        "rows": [
+          {
+            "overallPlace": 2,
+            "name": "Kovács Lénárd",
+            "club": "Besenyőtelki LHE",
+            "round1": {
+              "status": "Normál",
+              "time": "178,98",
+              "total": "0.00 pont",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "178,46",
+              "total": "0.00 pont",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "357.44",
+              "total": "0.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 2,
+            "tie": {
+              "status": "Normál",
+              "time": "110,55",
+              "total": "0.00 pont",
+              "completedRounds": 0
+            },
+            "finalPlace": 1
+          },
+          {
+            "overallPlace": 1,
+            "name": "Kiss Sándor",
+            "club": "Vámosgyörki SE",
+            "round1": {
+              "status": "Normál",
+              "time": "167,98",
+              "total": "0.00 pont",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "176,55",
+              "total": "0.00 pont",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "344.53",
+              "total": "0.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 1,
+            "tie": {
+              "status": "Normál",
+              "time": "100,44",
+              "total": "3.00 pont",
+              "completedRounds": 0
+            },
+            "finalPlace": 2
+          },
+          {
+            "overallPlace": 3,
+            "name": "Pazurik István",
+            "club": "Fülöpi HLE",
+            "round1": {
+              "status": "Normál",
+              "time": "173,67",
+              "total": "6",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "173,93",
+              "total": "6",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "347.60",
+              "total": "12.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 3,
+            "tie": null,
+            "finalPlace": 3
+          },
+          {
+            "overallPlace": 4,
+            "name": "Fridel Balázs Norbert",
+            "club": "Boldizsár Lovastanya Egyesület",
+            "round1": {
+              "status": "Normál",
+              "time": "178,1",
+              "total": "9",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "176,76",
+              "total": "3",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "354.86",
+              "total": "12.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 4,
+            "tie": null,
+            "finalPlace": 4
+          },
+          {
+            "overallPlace": 5,
+            "name": "Futó Lara Dóra",
+            "club": "Pocsaji Lovasbarátok SE",
+            "round1": {
+              "status": "Normál",
+              "time": "183,04",
+              "total": "4.52",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "189,22",
+              "total": "7.61",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "372.26",
+              "total": "12.13",
+              "completedRounds": 2
+            },
+            "combinedPlace": 5,
+            "tie": null,
+            "finalPlace": 5
+          },
+          {
+            "overallPlace": 6,
+            "name": "Antal Máté",
+            "club": "Hajdúsági Hagyományőrző Lovas Klub",
+            "round1": {
+              "status": "Normál",
+              "time": "183,43",
+              "total": "7.72",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "183,18",
+              "total": "4.59",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "366.61",
+              "total": "12.31",
+              "completedRounds": 2
+            },
+            "combinedPlace": 6,
+            "tie": null,
+            "finalPlace": 6
+          },
+          {
+            "overallPlace": 7,
+            "name": "Czirják Imre",
+            "club": "Arany Zabla LE",
+            "round1": {
+              "status": "Normál",
+              "time": "180,63",
+              "total": "9.31",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "180,86",
+              "total": "3.43",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "361.49",
+              "total": "12.74",
+              "completedRounds": 2
+            },
+            "combinedPlace": 7,
+            "tie": null,
+            "finalPlace": 7
+          },
+          {
+            "overallPlace": 8,
+            "name": "Dudits Pál",
+            "club": "Carmen Lovas SE",
+            "round1": {
+              "status": "Normál",
+              "time": "177,16",
+              "total": "6",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "161,9",
+              "total": "9",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "339.06",
+              "total": "15.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 8,
+            "tie": null,
+            "finalPlace": 8
+          },
+          {
+            "overallPlace": 9,
+            "name": "Antal Sándor",
+            "club": "Hajdúsági Hagyományőrző Lovas Klub",
+            "round1": {
+              "status": "Normál",
+              "time": "188,46",
+              "total": "7.23",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "192,04",
+              "total": "9.02",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "380.50",
+              "total": "16.25",
+              "completedRounds": 2
+            },
+            "combinedPlace": 9,
+            "tie": null,
+            "finalPlace": 9
+          },
+          {
+            "overallPlace": 10,
+            "name": "Fórizs István",
+            "club": "Tisza-Menti Lovas Sportkör",
+            "round1": {
+              "status": "Normál",
+              "time": "179,86",
+              "total": "11",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "173,04",
+              "total": "6",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "352.90",
+              "total": "17.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 10,
+            "tie": null,
+            "finalPlace": 10
+          },
+          {
+            "overallPlace": 11,
+            "name": "Lévai Zsombor",
+            "club": "ROU",
+            "round1": {
+              "status": "Normál",
+              "time": "189,18",
+              "total": "10.59",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "188,96",
+              "total": "7.48",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "378.14",
+              "total": "18.07",
+              "completedRounds": 2
+            },
+            "combinedPlace": 11,
+            "tie": null,
+            "finalPlace": 11
+          },
+          {
+            "overallPlace": 12,
+            "name": "Papcsák András",
+            "club": "Napkori Hagyományőrző LK",
+            "round1": {
+              "status": "Normál",
+              "time": "183,58",
+              "total": "4.79",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "185,72",
+              "total": "14.86",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "369.30",
+              "total": "19.65",
+              "completedRounds": 2
+            },
+            "combinedPlace": 12,
+            "tie": null,
+            "finalPlace": 12
+          },
+          {
+            "overallPlace": 13,
+            "name": "Domokos Sándor",
+            "club": "Pocsaji Lovasbarátok SE",
+            "round1": {
+              "status": "Normál",
+              "time": "184,76",
+              "total": "17.38",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "178,16",
+              "total": "3",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "362.92",
+              "total": "20.38",
+              "completedRounds": 2
+            },
+            "combinedPlace": 13,
+            "tie": null,
+            "finalPlace": 13
+          },
+          {
+            "overallPlace": 14,
+            "name": "Verdes Gábor",
+            "club": "Tiszatardosi Hagyományőrző LSE",
+            "round1": {
+              "status": "Normál",
+              "time": "181,88",
+              "total": "9.94",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "174,6",
+              "total": "12",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "356.48",
+              "total": "21.94",
+              "completedRounds": 2
+            },
+            "combinedPlace": 14,
+            "tie": null,
+            "finalPlace": 14
+          },
+          {
+            "overallPlace": 15,
+            "name": "Fabók Péter Béla",
+            "club": "Gyula Farm Miskolc LSK",
+            "round1": {
+              "status": "Normál",
+              "time": "183,64",
+              "total": "13.82",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "179,64",
+              "total": "9",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "363.28",
+              "total": "22.82",
+              "completedRounds": 2
+            },
+            "combinedPlace": 15,
+            "tie": null,
+            "finalPlace": 15
+          },
+          {
+            "overallPlace": 16,
+            "name": "Gulyás Zsolt Tamás",
+            "club": "Guido Lovaspark Egyesület",
+            "round1": {
+              "status": "Normál",
+              "time": "186,52",
+              "total": "9.26",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "195,92",
+              "total": "13.96",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "382.44",
+              "total": "23.22",
+              "completedRounds": 2
+            },
+            "combinedPlace": 16,
+            "tie": null,
+            "finalPlace": 16
+          },
+          {
+            "overallPlace": 17,
+            "name": "Hevesi Sándor",
+            "club": "Pocsaji Lovasbarátok SE",
+            "round1": {
+              "status": "Normál",
+              "time": "196,16",
+              "total": "14.08",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "181,14",
+              "total": "9.57",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "377.30",
+              "total": "23.65",
+              "completedRounds": 2
+            },
+            "combinedPlace": 17,
+            "tie": null,
+            "finalPlace": 17
+          },
+          {
+            "overallPlace": 18,
+            "name": "Balogh Ferenc",
+            "club": "Nyírbátori Lovas E.",
+            "round1": {
+              "status": "Normál",
+              "time": "183,28",
+              "total": "16.64",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "183",
+              "total": "7.5",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "366.28",
+              "total": "24.14",
+              "completedRounds": 2
+            },
+            "combinedPlace": 18,
+            "tie": null,
+            "finalPlace": 18
+          },
+          {
+            "overallPlace": 19,
+            "name": "Sziki Sándor",
+            "club": "Lovas- és Fogat SZI SE",
+            "round1": {
+              "status": "Normál",
+              "time": "180,72",
+              "total": "12.36",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "178,5",
+              "total": "12",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "359.22",
+              "total": "24.36",
+              "completedRounds": 2
+            },
+            "combinedPlace": 19,
+            "tie": null,
+            "finalPlace": 19
+          },
+          {
+            "overallPlace": 20,
+            "name": "Kovács Bálint",
+            "club": "Tiszaföldvári Lovas Klub SE",
+            "round1": {
+              "status": "Normál",
+              "time": "197,92",
+              "total": "14.96",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "187,82",
+              "total": "9.91",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "385.74",
+              "total": "24.87",
+              "completedRounds": 2
+            },
+            "combinedPlace": 20,
+            "tie": null,
+            "finalPlace": 20
+          },
+          {
+            "overallPlace": 21,
+            "name": "Molnár Lajos",
+            "club": "DHF SE Hajdúbösz.",
+            "round1": {
+              "status": "Normál",
+              "time": "196,34",
+              "total": "17.17",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "190,89",
+              "total": "8.44",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "387.23",
+              "total": "25.61",
+              "completedRounds": 2
+            },
+            "combinedPlace": 21,
+            "tie": null,
+            "finalPlace": 21
+          },
+          {
+            "overallPlace": 22,
+            "name": "Kalmár Péter",
+            "club": "Pocsaji Lovasbarátok SE",
+            "round1": {
+              "status": "Normál",
+              "time": "198,5",
+              "total": "12.25",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "190,16",
+              "total": "14.08",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "388.66",
+              "total": "26.33",
+              "completedRounds": 2
+            },
+            "combinedPlace": 22,
+            "tie": null,
+            "finalPlace": 22
+          },
+          {
+            "overallPlace": 23,
+            "name": "Dudits Irma Luca",
+            "club": "Carmen Lovas SE",
+            "round1": {
+              "status": "Normál",
+              "time": "183,79",
+              "total": "7.9",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "189,28",
+              "total": "19.64",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "373.07",
+              "total": "27.54",
+              "completedRounds": 2
+            },
+            "combinedPlace": 23,
+            "tie": null,
+            "finalPlace": 23
+          },
+          {
+            "overallPlace": 24,
+            "name": "Fróna Antal",
+            "club": "DHF SE Hajdúbösz.",
+            "round1": {
+              "status": "Normál",
+              "time": "190,37",
+              "total": "14.19",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "195,12",
+              "total": "13.56",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "385.49",
+              "total": "27.75",
+              "completedRounds": 2
+            },
+            "combinedPlace": 24,
+            "tie": null,
+            "finalPlace": 24
+          },
+          {
+            "overallPlace": 25,
+            "name": "Buta Attila",
+            "club": "ROU",
+            "round1": {
+              "status": "Normál",
+              "time": "189,34",
+              "total": "13.67",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "173,72",
+              "total": "18",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "363.06",
+              "total": "31.67",
+              "completedRounds": 2
+            },
+            "combinedPlace": 25,
+            "tie": null,
+            "finalPlace": 25
+          },
+          {
+            "overallPlace": 26,
+            "name": "Beri Tibor",
+            "club": "Tiszatardosi Hagyományőrző LSE",
+            "round1": {
+              "status": "Normál",
+              "time": "183,66",
+              "total": "13.83",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "180,48",
+              "total": "18.24",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "364.14",
+              "total": "32.07",
+              "completedRounds": 2
+            },
+            "combinedPlace": 26,
+            "tie": null,
+            "finalPlace": 26
+          },
+          {
+            "overallPlace": 27,
+            "name": "Fodor István",
+            "club": "Pocsaji Lovasbarátok SE",
+            "round1": {
+              "status": "Normál",
+              "time": "168,1",
+              "total": "24",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "182,69",
+              "total": "10.35",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "350.79",
+              "total": "34.35",
+              "completedRounds": 2
+            },
+            "combinedPlace": 27,
+            "tie": null,
+            "finalPlace": 27
+          },
+          {
+            "overallPlace": 28,
+            "name": "ifj. Hegyesi Zoltán",
+            "club": "Pocsaji Lovasbarátok SE",
+            "round1": {
+              "status": "Normál",
+              "time": "207,82",
+              "total": "22.91",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "193,2",
+              "total": "12.6",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "401.02",
+              "total": "35.51",
+              "completedRounds": 2
+            },
+            "combinedPlace": 28,
+            "tie": null,
+            "finalPlace": 28
+          },
+          {
+            "overallPlace": 29,
+            "name": "Bede István Mihály",
+            "club": "ROU",
+            "round1": {
+              "status": "Normál",
+              "time": "203,64",
+              "total": "20.82",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "188,18",
+              "total": "22.09",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "391.82",
+              "total": "42.91",
+              "completedRounds": 2
+            },
+            "combinedPlace": 29,
+            "tie": null,
+            "finalPlace": 29
+          },
+          {
+            "overallPlace": 30,
+            "name": "Bálega Sándor",
+            "club": "Fülöpi HLE",
+            "round1": {
+              "status": "Normál",
+              "time": "209,25",
+              "total": "29.63",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "208,92",
+              "total": "26.46",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "418.17",
+              "total": "56.09",
+              "completedRounds": 2
+            },
+            "combinedPlace": 30,
+            "tie": null,
+            "finalPlace": 30
+          },
+          {
+            "overallPlace": null,
+            "name": "Tóth Zoltán",
+            "club": "Boldizsár Lovastanya Egyesület",
+            "round1": {
+              "status": "Feladta",
+              "time": "",
+              "total": "Feladta",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Feladta",
+              "time": "",
+              "total": "Feladta",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Feladta",
+              "time": null,
+              "total": null,
+              "completedRounds": 0
+            },
+            "combinedPlace": null,
+            "tie": null,
+            "finalPlace": null
+          },
+          {
+            "overallPlace": null,
+            "name": "Borsi Tamás",
+            "club": "Kovács-Major Sportegyesület",
+            "round1": {
+              "status": "Feladta",
+              "time": "",
+              "total": "Feladta",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Feladta",
+              "time": "",
+              "total": "Feladta",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Feladta",
+              "time": null,
+              "total": null,
+              "completedRounds": 0
+            },
+            "combinedPlace": null,
+            "tie": null,
+            "finalPlace": null
+          }
+        ]
+      },
+      {
+        "category": "Póni kettesfogat CAN-D (P2)",
+        "hasTie": false,
+        "rows": [
+          {
+            "overallPlace": 1,
+            "name": "Nagy Alexandra",
+            "club": "DHF SE Hajdúbösz.",
+            "round1": {
+              "status": "Normál",
+              "time": "114,7",
+              "total": "0",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "121,14",
+              "total": "3",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "235.84",
+              "total": "3.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 1,
+            "tie": null,
+            "finalPlace": 1
+          },
+          {
+            "overallPlace": 2,
+            "name": "Gáti István",
+            "club": "Hajdúszováti Lovasbarátok E",
+            "round1": {
+              "status": "Normál",
+              "time": "117,3",
+              "total": "0",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "109,12",
+              "total": "6",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "226.42",
+              "total": "6.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 2,
+            "tie": null,
+            "finalPlace": 2
+          },
+          {
+            "overallPlace": 3,
+            "name": "Rácz József",
+            "club": "Hajdúszováti Lovasbarátok E",
+            "round1": {
+              "status": "Normál",
+              "time": "118,86",
+              "total": "3",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "112,52",
+              "total": "3",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "231.38",
+              "total": "6.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 3,
+            "tie": null,
+            "finalPlace": 3
+          },
+          {
+            "overallPlace": 4,
+            "name": "Oláh Gyula",
+            "club": "Pocsaji Lovasbarátok SE",
+            "round1": {
+              "status": "Normál",
+              "time": "112,1",
+              "total": "6",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "102,19",
+              "total": "3",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "214.29",
+              "total": "9.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 4,
+            "tie": null,
+            "finalPlace": 4
+          },
+          {
+            "overallPlace": 5,
+            "name": "Juhász Judit",
+            "club": "Hajdúszováti Lovasbarátok E",
+            "round1": {
+              "status": "Normál",
+              "time": "130,14",
+              "total": "3.57",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "125,42",
+              "total": "10.21",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "255.56",
+              "total": "13.78",
+              "completedRounds": 2
+            },
+            "combinedPlace": 5,
+            "tie": null,
+            "finalPlace": 5
+          }
+        ]
+      },
+      {
+        "category": "Kettesfogat CAN-D (H2)",
+        "hasTie": false,
+        "rows": [
+          {
+            "overallPlace": 1,
+            "name": "Borsi Bendegúz Tibor",
+            "club": "Kovács-Major Sportegyesület",
+            "round1": {
+              "status": "Normál",
+              "time": "114,16",
+              "total": "0",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "114,86",
+              "total": "0",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "229.02",
+              "total": "0.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 1,
+            "tie": null,
+            "finalPlace": 1
+          },
+          {
+            "overallPlace": 2,
+            "name": "Futó András",
+            "club": "Pocsaji Lovasbarátok SE",
+            "round1": {
+              "status": "Normál",
+              "time": "110,98",
+              "total": "0",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "110,64",
+              "total": "3",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "221.62",
+              "total": "3.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 2,
+            "tie": null,
+            "finalPlace": 2
+          },
+          {
+            "overallPlace": 3,
+            "name": "Fróna Jázmin",
+            "club": "DHF SE Hajdúbösz.",
+            "round1": {
+              "status": "Normál",
+              "time": "123,68",
+              "total": "3",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "126,06",
+              "total": "0",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "249.74",
+              "total": "3.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 3,
+            "tie": null,
+            "finalPlace": 3
+          },
+          {
+            "overallPlace": 4,
+            "name": "Pazurik Csilla",
+            "club": "Fülöpi HLE",
+            "round1": {
+              "status": "Normál",
+              "time": "115,88",
+              "total": "3",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "118,98",
+              "total": "9",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "234.86",
+              "total": "12.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 4,
+            "tie": null,
+            "finalPlace": 4
+          },
+          {
+            "overallPlace": 5,
+            "name": "Hegyesi Zoltán",
+            "club": "Pocsaji Lovasbarátok SE",
+            "round1": {
+              "status": "Normál",
+              "time": "124,48",
+              "total": "3",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "125,94",
+              "total": "9",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "250.42",
+              "total": "12.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 5,
+            "tie": null,
+            "finalPlace": 5
+          },
+          {
+            "overallPlace": 6,
+            "name": "Tóth József",
+            "club": "Pocsaji Lovasbarátok SE",
+            "round1": {
+              "status": "Normál",
+              "time": "118,01",
+              "total": "12",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "129,38",
+              "total": "3.19",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "247.39",
+              "total": "15.19",
+              "completedRounds": 2
+            },
+            "combinedPlace": 6,
+            "tie": null,
+            "finalPlace": 6
+          },
+          {
+            "overallPlace": 7,
+            "name": "Bálega Fanni",
+            "club": "Fülöpi HLE",
+            "round1": {
+              "status": "Normál",
+              "time": "134,42",
+              "total": "5.71",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "131,17",
+              "total": "10.08",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "265.59",
+              "total": "15.79",
+              "completedRounds": 2
+            },
+            "combinedPlace": 7,
+            "tie": null,
+            "finalPlace": 7
+          },
+          {
+            "overallPlace": 8,
+            "name": "Buta Manuela",
+            "club": "ROU",
+            "round1": {
+              "status": "Normál",
+              "time": "120,2",
+              "total": "12",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "117,9",
+              "total": "9",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "238.10",
+              "total": "21.00",
+              "completedRounds": 2
+            },
+            "combinedPlace": 8,
+            "tie": null,
+            "finalPlace": 8
+          },
+          {
+            "overallPlace": 9,
+            "name": "Kolozsvári Dániel",
+            "club": "ROU",
+            "round1": {
+              "status": "Normál",
+              "time": "132,97",
+              "total": "13.99",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "132,64",
+              "total": "10.82",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "265.61",
+              "total": "24.81",
+              "completedRounds": 2
+            },
+            "combinedPlace": 9,
+            "tie": null,
+            "finalPlace": 9
+          },
+          {
+            "overallPlace": null,
+            "name": "Sziki Anna Alíz",
+            "club": "ROU",
+            "round1": {
+              "status": "Normál",
+              "time": "146,78",
+              "total": "14.89",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Feladta",
+              "time": "",
+              "total": "Feladta",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Feladta",
+              "time": null,
+              "total": null,
+              "completedRounds": 1
+            },
+            "combinedPlace": null,
+            "tie": null,
+            "finalPlace": null
+          }
+        ]
+      }
+    ]
   },
   "online": {
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-22T13:15:21.045Z",
-  "publishedAt": "2026-12-22T13:15:21.045Z"
+  "updatedAt": "2026-12-22T13:17:04.431Z",
+  "publishedAt": "2026-12-22T13:17:04.431Z"
 }
