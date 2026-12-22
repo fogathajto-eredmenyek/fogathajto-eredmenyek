@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-22T07:02:19.696Z",
+  "createdAt": "2026-12-22T07:02:28.018Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -425,6 +425,14 @@
       "status": "Normál",
       "total": "0.78 pont"
     },
+    "2": {
+      "hits": [],
+      "time": "172,87",
+      "base": "173",
+      "other": "0",
+      "status": "Normál",
+      "total": "0.00 pont"
+    },
     "3": {
       "hits": [],
       "time": "177,88",
@@ -564,6 +572,14 @@
         "status": "Normál",
         "total": "0.78 pont"
       },
+      "2": {
+        "hits": [],
+        "time": "172,87",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "0.00 pont"
+      },
       "3": {
         "hits": [],
         "time": "177,88",
@@ -688,6 +704,25 @@
     },
     {
       "entrant": {
+        "no": "3",
+        "name": "Kádár Ádám",
+        "ig": "65283",
+        "club": "Hajdúszováti Lovasbarátok E",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null
+      },
+      "score": {
+        "hits": [],
+        "time": "172,87",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "0.00 pont"
+      }
+    },
+    {
+      "entrant": {
         "no": "2",
         "name": "Lakatos Raymond",
         "ig": "K20538",
@@ -772,6 +807,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-22T07:02:19.931Z",
-  "publishedAt": "2026-12-22T07:02:19.931Z"
+  "updatedAt": "2026-12-22T07:02:28.233Z",
+  "publishedAt": "2026-12-22T07:02:28.233Z"
 }
