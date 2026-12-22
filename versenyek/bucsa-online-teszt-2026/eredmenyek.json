@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-22T08:18:58.596Z",
+  "createdAt": "2026-12-22T08:23:03.266Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -733,7 +733,7 @@
       }
     }
   ],
-  "selectedResultStage": "tie",
+  "selectedResultStage": "total",
   "onlineFinalResults": {
     "source": "program-eredmeny-osszevetes-vegeredmeny",
     "categories": [
@@ -972,6 +972,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-22T08:18:58.880Z",
-  "publishedAt": "2026-12-22T08:18:58.880Z"
+  "updatedAt": "2026-12-22T08:23:03.560Z",
+  "publishedAt": "2026-12-22T08:23:03.560Z"
 }
