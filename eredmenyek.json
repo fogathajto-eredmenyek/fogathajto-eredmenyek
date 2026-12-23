@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-22T15:37:58.420Z",
+  "createdAt": "2026-12-23T09:02:23.678Z",
   "competition": {
     "competition": "Integrált tesztverseny",
     "venue": "Füzesgyarmat",
@@ -24,24 +24,6 @@
     "events": []
   },
   "events": [],
-  "multiEventModel": {
-    "version": 1,
-    "activeEventId": "legacy-event-obstacle",
-    "events": {
-      "legacy-event-obstacle": {
-        "id": "legacy-event-obstacle",
-        "type": "obstacle",
-        "name": "Akadályhajtás",
-        "categories": [
-          "H2-C",
-          "P2-C"
-        ],
-        "source": "legacy",
-        "entrantIds": [],
-        "data": null
-      }
-    }
-  },
   "course": {
     "byCategory": {
       "H2-C": {
@@ -115,6 +97,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-22T15:37:59.011Z",
-  "publishedAt": "2026-12-22T15:37:59.011Z"
+  "updatedAt": "2026-12-23T09:02:24.392Z",
+  "publishedAt": "2026-12-23T09:02:24.392Z"
 }
