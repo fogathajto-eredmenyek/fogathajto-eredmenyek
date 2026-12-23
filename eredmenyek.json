@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-23T09:14:21.657Z",
+  "createdAt": "2026-12-23T09:15:32.428Z",
   "competition": {
     "competition": "Online feltöltés TESZT",
     "venue": "Bucsa",
@@ -135,7 +135,7 @@
       "ig": "65878",
       "club": "DHF SE Hajdúbösz.",
       "cat": "Póni kettesfogat CAN-C (P2)",
-      "vk": true,
+      "vk": false,
       "trackWidth": null,
       "entrantUid": "entrant-mxyuzyzv-zqy3xrlx"
     },
@@ -397,7 +397,7 @@
       "ig": "65878",
       "club": "DHF SE Hajdúbösz.",
       "cat": "Póni kettesfogat CAN-C (P2)",
-      "vk": true,
+      "vk": false,
       "trackWidth": null,
       "entrantUid": "entrant-mxyuzyzv-zqy3xrlx"
     },
@@ -1211,6 +1211,29 @@
     },
     {
       "entrant": {
+        "no": "1",
+        "name": "Gyöngyösi Zsigmond",
+        "ig": "65878",
+        "club": "DHF SE Hajdúbösz.",
+        "cat": "Póni kettesfogat CAN-C (P2)",
+        "vk": false,
+        "trackWidth": null,
+        "entrantUid": "entrant-mxyuzyzv-zqy3xrlx"
+      },
+      "score": {
+        "hits": [
+          "3",
+          "5"
+        ],
+        "time": "182,23",
+        "base": "173",
+        "other": "0",
+        "status": "Normál",
+        "total": "10.61 pont"
+      }
+    },
+    {
+      "entrant": {
         "no": "9",
         "name": "Balogh Gyula",
         "ig": "47796",
@@ -1432,6 +1455,32 @@
           },
           {
             "overallPlace": 6,
+            "name": "Gyöngyösi Zsigmond",
+            "club": "DHF SE Hajdúbösz.",
+            "round1": {
+              "status": "Normál",
+              "time": "182,23",
+              "total": "10.61 pont",
+              "completedRounds": 0
+            },
+            "round2": {
+              "status": "Normál",
+              "time": "167,23",
+              "total": "6.00 pont",
+              "completedRounds": 0
+            },
+            "combined": {
+              "status": "Normál",
+              "time": "349.46",
+              "total": "16.61",
+              "completedRounds": 2
+            },
+            "combinedPlace": 6,
+            "tie": null,
+            "finalPlace": 6
+          },
+          {
+            "overallPlace": 7,
             "name": "Tóth Izabella",
             "club": "Hajdúsági Hagyományőrző Lovas Klub",
             "round1": {
@@ -1452,9 +1501,9 @@
               "total": "17.78",
               "completedRounds": 2
             },
-            "combinedPlace": 6,
+            "combinedPlace": 7,
             "tie": null,
-            "finalPlace": 6
+            "finalPlace": 7
           },
           {
             "overallPlace": null,
@@ -1490,6 +1539,6 @@
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-23T09:14:22.319Z",
-  "publishedAt": "2026-12-23T09:14:22.319Z"
+  "updatedAt": "2026-12-23T09:15:33.107Z",
+  "publishedAt": "2026-12-23T09:15:33.107Z"
 }
