@@ -1,6 +1,6 @@
 {
   "schema": "fogathajto-integrated-test-1.0",
-  "createdAt": "2026-12-23T10:26:42.442Z",
+  "createdAt": "2026-12-30T09:45:54.989Z",
   "competition": {
     "competition": "Integrált tesztverseny",
     "venue": "Füzesgyarmat",
@@ -83,6 +83,7 @@
     "round2": [],
     "tie": []
   },
+  "obstacleTieDecisions": {},
   "startSchedule": {
     "type": "obstacle",
     "roundStartTimes": {
@@ -108,13 +109,13 @@
   "results": [],
   "selectedResultStage": "round1",
   "onlineFinalResults": {
-    "source": "program-eredmeny-osszevetes-vegeredmeny",
+    "source": "program-egyfordulos-akadalyhajtas-vegeredmeny",
     "categories": []
   },
   "online": {
     "status": "export-only",
     "note": "GitHub sync to be connected after existing repository schema verification"
   },
-  "updatedAt": "2026-12-23T10:26:43.128Z",
-  "publishedAt": "2026-12-23T10:26:43.128Z"
+  "updatedAt": "2026-12-30T09:45:58.467Z",
+  "publishedAt": "2026-12-30T09:45:58.467Z"
 }
